@@ -1,6 +1,6 @@
-# DSH 生态精选
+# DSH 生态精选与客观雷达
 
-一份持续整理的 DeepSeek Harness 生态信源。你自己的 Agent 负责按偏好阅读、整理和投递。
+一份持续整理的 DeepSeek Harness 生态公共信源（**X 社区精选 `feed.json` + 自动刷新的客观生态快照 `radar.json`**）。你自己的 Agent 负责按偏好阅读、整理、上卡和投递。
 
 **不需要安装 DSH 插件、绑定微信或重建抓取管道。** 把下面一段话交给能联网的 Personal Agent，即可先得到一份简报。
 
@@ -20,17 +20,18 @@
 
 ## 这份源提供什么
 
-- `feed.json`：机器可读的精选索引，包含标题、理由、动态标签、原链接、稳定 ID 和日期。
+- `feed.json`：机器可读的 X 社区精选索引，包含标题、理由、动态标签、原链接、稳定 ID 和日期。
+- `radar.json`：由 GitHub Actions 每日定时自动抓取的客观生态快照，覆盖 npm `@deepseek-ai/dsh`、`deepseek-ai` 默认分支真实提交、DeepSeek API 与官网新闻、以及 `awesome-dsh-plugin.com` 插件总量与近 7 日独立新星。详见 [RADAR-SCHEMA.md](RADAR-SCHEMA.md)。
 - `days/YYYY-MM-DD.md`：按日人读正文。一条索引可能聚合多个同主题链接，正文链接数不等于 item 数。
-- [schema.md](schema.md)：字段契约；[PROJECT.md](PROJECT.md)：源与消费端的分工。
+- [schema.md](schema.md)：`feed.json` 字段契约；[PROJECT.md](PROJECT.md)：源与消费端的分工；[examples/dsh-dot-microcard.md](examples/dsh-dot-microcard.md)：一键生成 DSH Dot 手机生态雷达微卡片的提示词模板。
 
-当前覆盖从 2026-10-25 起的部分公开资料，并非全量历史。真实范围、条数和新鲜度以 `coverage`、`latest_day`、`updated_at` 为准。首次公开快照为 80 条，最近一期 2026-11-04 有 13 条。生产端已回报将发布步骤接入现有工作日晚间灌库任务，手动执行已通过本机回执与公网哈希核对；首次定时运行仍待观察。本地写库与公网更新分别核验，不能混称完成。
+当前精选覆盖自 2026-10-25 起的公开社区资料，实际范围、条数与新鲜度以 `feed.json` 的 `coverage`、`latest_day`、`updated_at` 及 `radar.json` 的 `updated_at` 为准；`radar.json` 通过 `.github/workflows/refresh-radar.yml` 每日两次自动校准刷新，与 `feed.json` 解耦维护。
 
 ## 可以怎样用
 
-“只看创作者实践，每次三条”“每周给我一份英文摘要”“在我已经连接的消息渠道里更新”都由订阅者自己的 Agent 处理。维护方集中做发现、筛选与出处整理，订阅者无需自己的 X 登录或抓取服务。
+“只看创作者实践，每次三条”“每周给我一份英文摘要”“直接合成 DSH Dot 手机生态微卡片”“在我已经连接的消息渠道里更新”都由订阅者自己的 Agent 处理。维护方集中做发现、筛选与出处整理，订阅者无需自己的 X 登录或抓取服务。
 
-DSH 插件是可选阅读界面；微信、小报和网页是可选呈现方式。它们复用同一份源，不另建事实库。
+DSH Dot 手机端、DSH 插件、微信、小报和网页是可选呈现方式，复用同一份公共信源，不另建两套真值库。
 
 ## 维护与归属
 

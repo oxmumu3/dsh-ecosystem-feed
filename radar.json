@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "name": "dsh-ecosystem-radar",
+  "timezone": "Asia/Shanghai",
+  "updated_at": "2026-12-03T22:19:37+08:00",
+  "source_status": {
+    "dsh_host": {
+      "ok": true,
+      "fallbackUsed": false
+    },
+    "deepseek_opensource": {
+      "ok": true,
+      "fallbackUsed": false
+    },
+    "deepseek_official": {
+      "ok": true,
+      "fallbackUsed": false
+    },
+    "awesome_dsh": {
+      "ok": true,
+      "fallbackUsed": false
+    }
+  },
+  "dsh_host": {
+    "package": "@deepseek-ai/dsh",
+    "repo": "deepseek-ai/deepseek-harness",
+    "github_stars": 290500,
+    "npm_latest": "0.2.2-rc.5",
+    "npm_latest_at": "2026-11-18T13:17:23.604Z",
+    "npm_alpha": "0.2.3-alpha.3",
+    "npm_alpha_at": "2026-11-28T12:35:25.749Z",
+    "releases": [
+      {
+        "tag": "dsh-v0.2.3-alpha.3",
+        "name": "v0.2.3-alpha.3",
+        "published_at": "2026-11-28T12:36:49Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+        "summary": "[中文](#cn-v0.2.3-alpha.3) | [English](#en-v0.2.3-alpha.3)"
+      },
+      {
+        "tag": "dsh-v0.2.3-alpha.2",
+        "name": "v0.2.3-alpha.2",
+        "published_at": "2026-11-22T11:00:39Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.2",
+        "summary": "[中文](#cn-v0.2.3-alpha.2) | [English](#en-v0.2.3-alpha.2)"
+      },
+      {
+        "tag": "dsh-v0.2.3-alpha.1",
+        "name": "v0.2.3-alpha.1",
+        "published_at": "2026-11-22T03:19:36Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.1",
+        "summary": "[中文](#cn-v0.2.3-alpha.1) | [English](#en-v0.2.3-alpha.1)"
+      },
+      {
+        "tag": "dsh-v0.2.2-rc.5",
+        "name": "v0.2.2-rc.5",
+        "published_at": "2026-11-18T12:51:39Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.5",
+        "summary": "[中文](#cn-v0.2.2-rc.5) | [English](#en-v0.2.2-rc.5)"
+      },
+      {
+        "tag": "dsh-v0.2.2-rc.4",
+        "name": "v0.2.2-rc.4",
+        "published_at": "2026-11-17T17:53:41Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.4",
+        "summary": "[中文](#cn-v0.2.2-rc.4) | [English](#en-v0.2.2-rc.4)"
+      },
+      {
+        "tag": "dsh-v0.2.2-rc.3",
+        "name": "v0.2.2-rc.3",
+        "published_at": "2026-11-13T07:56:55Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.3",
+        "summary": "[中文](#cn-v0.2.2-rc.3) | [English](#en-v0.2.2-rc.3)"
+      }
+    ]
+  },
+  "deepseek_opensource": {
+    "org": "deepseek-ai",
+    "repos": [
+      {
+        "name": "FlashMLA",
+        "stars": 13336,
+        "default_branch": "main",
+        "pushed_at": "2026-12-02T08:27:58Z",
+        "default_branch_commit_at": "2026-12-02T08:27:57Z",
+        "commit_message": "Fix the Ascend sparse prefill when topk_length is 0 (#258)",
+        "commit_sha": "98cea92",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepInfer",
+        "stars": 27634,
+        "default_branch": "main",
+        "pushed_at": "2026-12-02T03:30:57Z",
+        "default_branch_commit_at": "2026-12-02T03:25:51Z",
+        "commit_message": "fix: disable NPU task queue during initialization",
+        "commit_sha": "68f0edb",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "dsh-libreoffice-kit",
+        "stars": 242,
+        "default_branch": "master",
+        "pushed_at": "2026-12-01T06:44:31Z",
+        "default_branch_commit_at": "2026-12-01T05:06:16Z",
+        "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
+        "commit_sha": "103dba4",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "deepseek-harness",
+        "stars": 290500,
+        "default_branch": "master",
+        "pushed_at": "2026-11-28T12:36:09Z",
+        "default_branch_commit_at": "2026-11-28T11:40:37Z",
+        "commit_message": "Merge pull request #9462 from deepseek-harness/worktree-release-dsh-0.2.3-alpha.3",
+        "commit_sha": "841f76d",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "3FS",
+        "stars": 10538,
+        "default_branch": "main",
+        "pushed_at": "2026-11-28T08:23:35Z",
+        "default_branch_commit_at": "2026-11-28T08:23:35Z",
+        "commit_message": "fix(chunk_engine): size syncing overwrites by payload length and zero-pad aligned tails (#468)",
+        "commit_sha": "e23f2af",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "TileKernels",
+        "stars": 2112,
+        "default_branch": "main",
+        "pushed_at": "2026-11-27T09:19:50Z",
+        "default_branch_commit_at": "2026-11-27T09:19:50Z",
+        "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
+        "commit_sha": "370fc7f",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepEP-Ascend",
+        "stars": 368,
+        "default_branch": "main",
+        "pushed_at": "2026-11-27T09:01:56Z",
+        "default_branch_commit_at": "2026-11-27T09:01:56Z",
+        "commit_message": "Merge pull request #32 from deepseek-ai/v1.1",
+        "commit_sha": "f5ea304",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepJIT",
+        "stars": 484,
+        "default_branch": "main",
+        "pushed_at": "2026-12-03T09:34:15Z",
+        "default_branch_commit_at": "2026-11-24T05:13:08Z",
+        "commit_message": "Migrate Ascend stream query to PyTorch 2.13+ stable ABI (#53)",
+        "commit_sha": "c1d103f",
+        "is_ref_only_push": true
+      }
+    ]
+  },
+  "deepseek_official": {
+    "api_updates": [
+      {
+        "date": "2026-11-13",
+        "title": "发布全家桶应用 API",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates#%E5%8F%91%E5%B8%83%E5%85%A8%E5%AE%B6%E6%A1%B6%E5%BA%94%E7%94%A8-api"
+      },
+      {
+        "date": "2026-10-17",
+        "title": "开放自研搜索 API",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates#%E5%BC%80%E6%94%BE%E8%87%AA%E7%A0%94%E6%90%9C%E7%B4%A2-api"
+      },
+      {
+        "date": "2026-10-17",
+        "title": "DeepSeek-V4.1-Flash-1017 更新",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-1017-%E6%9B%B4%E6%96%B0"
+      },
+      {
+        "date": "2026-09-10",
+        "title": "DeepSeek-V4.1-Flash 发布",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-%E5%8F%91%E5%B8%83"
+      },
+      {
+        "date": "2026-08-21",
+        "title": "DeepSeek-V4-Flash-Vision-Exp 发布",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-vision-exp-%E5%8F%91%E5%B8%83"
+      }
+    ],
+    "official_news": [
+      {
+        "title": "DeepSeek V4.1",
+        "url": "https://www.deepseek.com/news/deepseek-v4-1-flash/"
+      },
+      {
+        "title": "DeepSeek V4",
+        "url": "https://www.deepseek.com/news/v4-preview/"
+      },
+      {
+        "title": "DeepSeek V3.2",
+        "url": "https://www.deepseek.com/news/deepseek-v3-2/"
+      },
+      {
+        "title": "DeepSeek V3.1",
+        "url": "https://www.deepseek.com/news/deepseek-v3-1/"
+      },
+      {
+        "title": "DeepSeek R1",
+        "url": "https://www.deepseek.com/news/r1-0528/"
+      }
+    ]
+  },
+  "awesome_dsh": {
+    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
+    "updated": "2026-12-02",
+    "total_count": 14434,
+    "top_categories": [
+      {
+        "category": "ui",
+        "count": 2866
+      },
+      {
+        "category": "tools",
+        "count": 2126
+      },
+      {
+        "category": "session",
+        "count": 1135
+      },
+      {
+        "category": "workflow",
+        "count": 907
+      },
+      {
+        "category": "dev",
+        "count": 774
+      },
+      {
+        "category": "usage",
+        "count": 758
+      }
+    ],
+    "daily_added_7d": {
+      "dates": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "counts": [
+        169,
+        136,
+        176,
+        173,
+        183,
+        174,
+        155
+      ],
+      "sum_7d": 1166,
+      "avg_7d": 167,
+      "peak": {
+        "date": "2026-11-30",
+        "count": 183
+      }
+    },
+    "rising_standalone_7d": [
+      {
+        "name": "dsh-world",
+        "owner": "chenkezhen480",
+        "added": "2026-11-30",
+        "stars": 566,
+        "downloads": 18229,
+        "category": "agi",
+        "summary_zh": "面向陪伴场景的 DSH Personal Agent：自唤醒主动世界线、记忆架构、配套压缩策略、人设卡、3D 小屋、微信/QQ 渠道、多世界实例与自进化界面操作，附有 docs/test/ 实验评测…",
+        "url": "https://github.com/chenkezhen480/dsh-world",
+        "page": "https://awesome-dsh-plugin.com/p/chenkezhen480/dsh-world/"
+      },
+      {
+        "name": "dsh-sd-bridge-guard",
+        "owner": "savinglighting",
+        "added": "2026-11-26",
+        "stars": 282,
+        "downloads": 1229,
+        "category": "vision",
+        "summary_zh": "把 DeepSeek Harness 接到本机已装的 Stable Diffusion WebUI（A1111）——9 个 sd_* 工具覆盖文生图、图生图、蒙版重绘、可复现的 PowerShell…",
+        "url": "https://github.com/savinglighting/dsh-sd-bridge-guard",
+        "page": "https://awesome-dsh-plugin.com/p/savinglighting/dsh-sd-bridge-guard/"
+      },
+      {
+        "name": "dsh-reading-inbox",
+        "owner": "bit0620",
+        "added": "2026-11-29",
+        "stars": 0,
+        "downloads": 12977,
+        "category": "tools",
+        "summary_zh": "DeepSeek Harness 的本地阅读收件箱：网页剪藏、Markdown/HTML 存档、标签及来源、检索语法/视图、划线批注、文本采集/导入导出、浏览器书签导入、离线图片与 provenan…",
+        "url": "https://github.com/bit0620/dsh-reading-inbox",
+        "page": "https://awesome-dsh-plugin.com/p/bit0620/dsh-reading-inbox/"
+      },
+      {
+        "name": "dsh-flash-presets",
+        "owner": "LarryE135",
+        "added": "2026-12-02",
+        "stars": 252,
+        "downloads": 9338,
+        "category": "workflow",
+        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
+        "url": "https://github.com/LarryE135/dsh-flash-presets",
+        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
+      },
+      {
+        "name": "agent-team-playbook",
+        "owner": "ChongCyrus",
+        "added": "2026-11-28",
+        "stars": 7,
+        "downloads": 9470,
+        "category": "workflow",
+        "summary_zh": "反馈驱动的多智能体协作规程：总纲把每一轮工作都变成一次自我进化——持续获取反馈（负面、正向、优化方向等），据此消除或减弱障碍、调整做法，并把有效的固化下来；对象同时是「项目本身」与「工作流本身」。它…",
+        "url": "https://github.com/ChongCyrus/agent-team-playbook",
+        "page": "https://awesome-dsh-plugin.com/p/ChongCyrus/agent-team-playbook/"
+      },
+      {
+        "name": "dsh-workbench",
+        "owner": "wm-1688",
+        "added": "2026-12-02",
+        "stars": 233,
+        "downloads": null,
+        "category": "workflow",
+        "summary_zh": "公众号创作工作台：选题、写稿、审稿、排版、配图、发布全流程，另带 369 种绘画风格的绘图工作台和 50 个随包技能。",
+        "url": "https://github.com/wm-1688/dsh-workbench",
+        "page": "https://awesome-dsh-plugin.com/p/wm-1688/dsh-workbench/"
+      }
+    ]
+  }
+}
