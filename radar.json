@@ -2,9 +2,13 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-03T22:19:37+08:00",
+  "updated_at": "2026-12-04T21:29:21+08:00",
   "source_status": {
     "dsh_host": {
+      "ok": true,
+      "fallbackUsed": false
+    },
+    "awesome_dsh": {
       "ok": true,
       "fallbackUsed": false
     },
@@ -15,16 +19,12 @@
     "deepseek_official": {
       "ok": true,
       "fallbackUsed": false
-    },
-    "awesome_dsh": {
-      "ok": true,
-      "fallbackUsed": false
     }
   },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 290500,
+    "github_stars": 290860,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
     "npm_alpha": "0.2.3-alpha.3",
@@ -80,12 +80,137 @@
       }
     ]
   },
+  "awesome_dsh": {
+    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
+    "updated": "2026-12-03",
+    "total_count": 14585,
+    "top_categories": [
+      {
+        "category": "ui",
+        "count": 2891
+      },
+      {
+        "category": "tools",
+        "count": 2150
+      },
+      {
+        "category": "session",
+        "count": 1145
+      },
+      {
+        "category": "workflow",
+        "count": 922
+      },
+      {
+        "category": "dev",
+        "count": 782
+      },
+      {
+        "category": "usage",
+        "count": 766
+      }
+    ],
+    "daily_added_7d": {
+      "dates": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "counts": [
+        137,
+        176,
+        173,
+        183,
+        173,
+        155,
+        152
+      ],
+      "sum_7d": 1149,
+      "avg_7d": 164,
+      "peak": {
+        "date": "2026-11-30",
+        "count": 183
+      }
+    },
+    "rising_standalone_7d": [
+      {
+        "name": "dsh-world",
+        "owner": "chenkezhen480",
+        "added": "2026-11-30",
+        "stars": 582,
+        "downloads": 18679,
+        "category": "agi",
+        "summary_zh": "面向陪伴场景的 DSH Personal Agent：自唤醒主动世界线、记忆架构、配套压缩策略、人设卡、3D 小屋、微信/QQ 渠道、多世界实例与自进化界面操作，附有 docs/test/ 实验评测…",
+        "url": "https://github.com/chenkezhen480/dsh-world",
+        "page": "https://awesome-dsh-plugin.com/p/chenkezhen480/dsh-world/"
+      },
+      {
+        "name": "dsh-spirit",
+        "owner": "drscrewdriver",
+        "added": "2026-12-03",
+        "stars": 2,
+        "downloads": 28864,
+        "category": "memory",
+        "summary_zh": "给你的 agent 一份会成长、会淡忘的人格。dsh-spirit 往系统提示里注入人格区——她是谁、怎么说话、在意什么——把生涯记忆编到同一条时间轴上并带温度衰减（近事还热着、远事快淡忘），再依据…",
+        "url": "https://github.com/drscrewdriver/dsh-spirit",
+        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
+      },
+      {
+        "name": "dsh-flash-presets",
+        "owner": "LarryE135",
+        "added": "2026-12-02",
+        "stars": 258,
+        "downloads": 9315,
+        "category": "workflow",
+        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
+        "url": "https://github.com/LarryE135/dsh-flash-presets",
+        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
+      },
+      {
+        "name": "dsh-workbench",
+        "owner": "wm-1688",
+        "added": "2026-12-02",
+        "stars": 236,
+        "downloads": null,
+        "category": "workflow",
+        "summary_zh": "公众号创作工作台：选题、写稿、审稿、排版、配图、发布全流程，另带 369 种绘画风格的绘图工作台和 50 个随包技能。",
+        "url": "https://github.com/wm-1688/dsh-workbench",
+        "page": "https://awesome-dsh-plugin.com/p/wm-1688/dsh-workbench/"
+      },
+      {
+        "name": "dsh-reading-inbox",
+        "owner": "bit0620",
+        "added": "2026-11-29",
+        "stars": 0,
+        "downloads": 14432,
+        "category": "tools",
+        "summary_zh": "DeepSeek Harness 的本地阅读收件箱：网页剪藏、Markdown/HTML 存档、标签及来源、检索语法/视图、划线批注、文本采集/导入导出、浏览器书签导入、离线图片与 provenan…",
+        "url": "https://github.com/bit0620/dsh-reading-inbox",
+        "page": "https://awesome-dsh-plugin.com/p/bit0620/dsh-reading-inbox/"
+      },
+      {
+        "name": "google-trends-for-agent",
+        "owner": "meka-im",
+        "added": "2026-11-28",
+        "stars": 187,
+        "downloads": 3206,
+        "category": "tools",
+        "summary_zh": "免费开源（MIT）的 Google Trends 插件与 pytrends 替代品，提供 4 个原生工具与侧边栏仪表盘，基于 59 个 Google Ads 锚点校准真实日搜索量，支持本机直连与开源…",
+        "url": "https://github.com/meka-im/google-trends-for-agent",
+        "page": "https://awesome-dsh-plugin.com/p/meka-im/google-trends-for-agent/"
+      }
+    ]
+  },
   "deepseek_opensource": {
     "org": "deepseek-ai",
     "repos": [
       {
         "name": "FlashMLA",
-        "stars": 13336,
+        "stars": 13340,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -95,7 +220,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 27634,
+        "stars": 27752,
         "default_branch": "main",
         "pushed_at": "2026-12-02T03:30:57Z",
         "default_branch_commit_at": "2026-12-02T03:25:51Z",
@@ -115,7 +240,7 @@
       },
       {
         "name": "deepseek-harness",
-        "stars": 290500,
+        "stars": 290860,
         "default_branch": "master",
         "pushed_at": "2026-11-28T12:36:09Z",
         "default_branch_commit_at": "2026-11-28T11:40:37Z",
@@ -125,7 +250,7 @@
       },
       {
         "name": "3FS",
-        "stars": 10538,
+        "stars": 10539,
         "default_branch": "main",
         "pushed_at": "2026-11-28T08:23:35Z",
         "default_branch_commit_at": "2026-11-28T08:23:35Z",
@@ -135,7 +260,7 @@
       },
       {
         "name": "TileKernels",
-        "stars": 2112,
+        "stars": 2111,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:19:50Z",
         "default_branch_commit_at": "2026-11-27T09:19:50Z",
@@ -145,7 +270,7 @@
       },
       {
         "name": "DeepEP-Ascend",
-        "stars": 368,
+        "stars": 369,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:01:56Z",
         "default_branch_commit_at": "2026-11-27T09:01:56Z",
@@ -155,9 +280,9 @@
       },
       {
         "name": "DeepJIT",
-        "stars": 484,
+        "stars": 488,
         "default_branch": "main",
-        "pushed_at": "2026-12-03T09:34:15Z",
+        "pushed_at": "2026-12-04T09:01:59Z",
         "default_branch_commit_at": "2026-11-24T05:13:08Z",
         "commit_message": "Migrate Ascend stream query to PyTorch 2.13+ stable ABI (#53)",
         "commit_sha": "c1d103f",
@@ -213,131 +338,6 @@
       {
         "title": "DeepSeek R1",
         "url": "https://www.deepseek.com/news/r1-0528/"
-      }
-    ]
-  },
-  "awesome_dsh": {
-    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-02",
-    "total_count": 14434,
-    "top_categories": [
-      {
-        "category": "ui",
-        "count": 2866
-      },
-      {
-        "category": "tools",
-        "count": 2126
-      },
-      {
-        "category": "session",
-        "count": 1135
-      },
-      {
-        "category": "workflow",
-        "count": 907
-      },
-      {
-        "category": "dev",
-        "count": 774
-      },
-      {
-        "category": "usage",
-        "count": 758
-      }
-    ],
-    "daily_added_7d": {
-      "dates": [
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-28",
-        "2026-11-29",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02"
-      ],
-      "counts": [
-        169,
-        136,
-        176,
-        173,
-        183,
-        174,
-        155
-      ],
-      "sum_7d": 1166,
-      "avg_7d": 167,
-      "peak": {
-        "date": "2026-11-30",
-        "count": 183
-      }
-    },
-    "rising_standalone_7d": [
-      {
-        "name": "dsh-world",
-        "owner": "chenkezhen480",
-        "added": "2026-11-30",
-        "stars": 566,
-        "downloads": 18229,
-        "category": "agi",
-        "summary_zh": "面向陪伴场景的 DSH Personal Agent：自唤醒主动世界线、记忆架构、配套压缩策略、人设卡、3D 小屋、微信/QQ 渠道、多世界实例与自进化界面操作，附有 docs/test/ 实验评测…",
-        "url": "https://github.com/chenkezhen480/dsh-world",
-        "page": "https://awesome-dsh-plugin.com/p/chenkezhen480/dsh-world/"
-      },
-      {
-        "name": "dsh-sd-bridge-guard",
-        "owner": "savinglighting",
-        "added": "2026-11-26",
-        "stars": 282,
-        "downloads": 1229,
-        "category": "vision",
-        "summary_zh": "把 DeepSeek Harness 接到本机已装的 Stable Diffusion WebUI（A1111）——9 个 sd_* 工具覆盖文生图、图生图、蒙版重绘、可复现的 PowerShell…",
-        "url": "https://github.com/savinglighting/dsh-sd-bridge-guard",
-        "page": "https://awesome-dsh-plugin.com/p/savinglighting/dsh-sd-bridge-guard/"
-      },
-      {
-        "name": "dsh-reading-inbox",
-        "owner": "bit0620",
-        "added": "2026-11-29",
-        "stars": 0,
-        "downloads": 12977,
-        "category": "tools",
-        "summary_zh": "DeepSeek Harness 的本地阅读收件箱：网页剪藏、Markdown/HTML 存档、标签及来源、检索语法/视图、划线批注、文本采集/导入导出、浏览器书签导入、离线图片与 provenan…",
-        "url": "https://github.com/bit0620/dsh-reading-inbox",
-        "page": "https://awesome-dsh-plugin.com/p/bit0620/dsh-reading-inbox/"
-      },
-      {
-        "name": "dsh-flash-presets",
-        "owner": "LarryE135",
-        "added": "2026-12-02",
-        "stars": 252,
-        "downloads": 9338,
-        "category": "workflow",
-        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
-        "url": "https://github.com/LarryE135/dsh-flash-presets",
-        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
-      },
-      {
-        "name": "agent-team-playbook",
-        "owner": "ChongCyrus",
-        "added": "2026-11-28",
-        "stars": 7,
-        "downloads": 9470,
-        "category": "workflow",
-        "summary_zh": "反馈驱动的多智能体协作规程：总纲把每一轮工作都变成一次自我进化——持续获取反馈（负面、正向、优化方向等），据此消除或减弱障碍、调整做法，并把有效的固化下来；对象同时是「项目本身」与「工作流本身」。它…",
-        "url": "https://github.com/ChongCyrus/agent-team-playbook",
-        "page": "https://awesome-dsh-plugin.com/p/ChongCyrus/agent-team-playbook/"
-      },
-      {
-        "name": "dsh-workbench",
-        "owner": "wm-1688",
-        "added": "2026-12-02",
-        "stars": 233,
-        "downloads": null,
-        "category": "workflow",
-        "summary_zh": "公众号创作工作台：选题、写稿、审稿、排版、配图、发布全流程，另带 369 种绘画风格的绘图工作台和 50 个随包技能。",
-        "url": "https://github.com/wm-1688/dsh-workbench",
-        "page": "https://awesome-dsh-plugin.com/p/wm-1688/dsh-workbench/"
       }
     ]
   }
