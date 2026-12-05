@@ -2,13 +2,13 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-05T16:28:40+08:00",
+  "updated_at": "2026-12-06T03:32:01+08:00",
   "source_status": {
-    "awesome_dsh": {
+    "dsh_host": {
       "ok": true,
       "fallbackUsed": false
     },
-    "dsh_host": {
+    "awesome_dsh": {
       "ok": true,
       "fallbackUsed": false
     },
@@ -20,6 +20,65 @@
       "ok": true,
       "fallbackUsed": false
     }
+  },
+  "dsh_host": {
+    "package": "@deepseek-ai/dsh",
+    "repo": "deepseek-ai/deepseek-harness",
+    "github_stars": 291240,
+    "npm_latest": "0.2.2-rc.5",
+    "npm_latest_at": "2026-11-18T13:17:23.604Z",
+    "npm_alpha": "0.2.3-alpha.4",
+    "npm_alpha_at": "2026-12-05T14:21:08.798Z",
+    "releases": [
+      {
+        "tag": "dsh-v0.2.3-alpha.4",
+        "name": "v0.2.3-alpha.4",
+        "published_at": "2026-12-05T14:16:33Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
+        "summary": "[中文](#cn-v0.2.3-alpha.4) | [English](#en-v0.2.3-alpha.4)"
+      },
+      {
+        "tag": "dsh-v0.2.3-alpha.3",
+        "name": "v0.2.3-alpha.3",
+        "published_at": "2026-11-28T12:36:49Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+        "summary": "[中文](#cn-v0.2.3-alpha.3) | [English](#en-v0.2.3-alpha.3)"
+      },
+      {
+        "tag": "dsh-v0.2.3-alpha.2",
+        "name": "v0.2.3-alpha.2",
+        "published_at": "2026-11-22T11:00:39Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.2",
+        "summary": "[中文](#cn-v0.2.3-alpha.2) | [English](#en-v0.2.3-alpha.2)"
+      },
+      {
+        "tag": "dsh-v0.2.3-alpha.1",
+        "name": "v0.2.3-alpha.1",
+        "published_at": "2026-11-22T03:19:36Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.1",
+        "summary": "[中文](#cn-v0.2.3-alpha.1) | [English](#en-v0.2.3-alpha.1)"
+      },
+      {
+        "tag": "dsh-v0.2.2-rc.5",
+        "name": "v0.2.2-rc.5",
+        "published_at": "2026-11-18T12:51:39Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.5",
+        "summary": "[中文](#cn-v0.2.2-rc.5) | [English](#en-v0.2.2-rc.5)"
+      },
+      {
+        "tag": "dsh-v0.2.2-rc.4",
+        "name": "v0.2.2-rc.4",
+        "published_at": "2026-11-17T17:53:41Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.4",
+        "summary": "[中文](#cn-v0.2.2-rc.4) | [English](#en-v0.2.2-rc.4)"
+      }
+    ]
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
@@ -146,68 +205,19 @@
       }
     ]
   },
-  "dsh_host": {
-    "package": "@deepseek-ai/dsh",
-    "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 291075,
-    "npm_latest": "0.2.2-rc.5",
-    "npm_latest_at": "2026-11-18T13:17:23.604Z",
-    "npm_alpha": "0.2.3-alpha.3",
-    "npm_alpha_at": "2026-11-28T12:35:25.749Z",
-    "releases": [
-      {
-        "tag": "dsh-v0.2.3-alpha.3",
-        "name": "v0.2.3-alpha.3",
-        "published_at": "2026-11-28T12:36:49Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
-        "summary": "[中文](#cn-v0.2.3-alpha.3) | [English](#en-v0.2.3-alpha.3)"
-      },
-      {
-        "tag": "dsh-v0.2.3-alpha.2",
-        "name": "v0.2.3-alpha.2",
-        "published_at": "2026-11-22T11:00:39Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.2",
-        "summary": "[中文](#cn-v0.2.3-alpha.2) | [English](#en-v0.2.3-alpha.2)"
-      },
-      {
-        "tag": "dsh-v0.2.3-alpha.1",
-        "name": "v0.2.3-alpha.1",
-        "published_at": "2026-11-22T03:19:36Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.1",
-        "summary": "[中文](#cn-v0.2.3-alpha.1) | [English](#en-v0.2.3-alpha.1)"
-      },
-      {
-        "tag": "dsh-v0.2.2-rc.5",
-        "name": "v0.2.2-rc.5",
-        "published_at": "2026-11-18T12:51:39Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.5",
-        "summary": "[中文](#cn-v0.2.2-rc.5) | [English](#en-v0.2.2-rc.5)"
-      },
-      {
-        "tag": "dsh-v0.2.2-rc.4",
-        "name": "v0.2.2-rc.4",
-        "published_at": "2026-11-17T17:53:41Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.4",
-        "summary": "[中文](#cn-v0.2.2-rc.4) | [English](#en-v0.2.2-rc.4)"
-      },
-      {
-        "tag": "dsh-v0.2.2-rc.3",
-        "name": "v0.2.2-rc.3",
-        "published_at": "2026-11-13T07:56:55Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.3",
-        "summary": "[中文](#cn-v0.2.2-rc.3) | [English](#en-v0.2.2-rc.3)"
-      }
-    ]
-  },
   "deepseek_opensource": {
     "org": "deepseek-ai",
     "repos": [
+      {
+        "name": "deepseek-harness",
+        "stars": 291240,
+        "default_branch": "master",
+        "pushed_at": "2026-12-05T14:05:59Z",
+        "default_branch_commit_at": "2026-12-05T12:54:56Z",
+        "commit_message": "Merge pull request #9900 from deepseek-harness/worktree-release-dsh-0.2.3-alpha.4",
+        "commit_sha": "da0d984",
+        "is_ref_only_push": false
+      },
       {
         "name": "FlashMLA",
         "stars": 13342,
@@ -220,7 +230,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 27788,
+        "stars": 27812,
         "default_branch": "main",
         "pushed_at": "2026-12-02T03:30:57Z",
         "default_branch_commit_at": "2026-12-02T03:25:51Z",
@@ -230,22 +240,12 @@
       },
       {
         "name": "dsh-libreoffice-kit",
-        "stars": 244,
+        "stars": 245,
         "default_branch": "master",
         "pushed_at": "2026-12-01T06:44:31Z",
         "default_branch_commit_at": "2026-12-01T05:06:16Z",
         "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
         "commit_sha": "103dba4",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "deepseek-harness",
-        "stars": 291075,
-        "default_branch": "master",
-        "pushed_at": "2026-11-28T12:36:09Z",
-        "default_branch_commit_at": "2026-11-28T11:40:37Z",
-        "commit_message": "Merge pull request #9462 from deepseek-harness/worktree-release-dsh-0.2.3-alpha.3",
-        "commit_sha": "841f76d",
         "is_ref_only_push": false
       },
       {
@@ -260,7 +260,7 @@
       },
       {
         "name": "TileKernels",
-        "stars": 2111,
+        "stars": 2112,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:19:50Z",
         "default_branch_commit_at": "2026-11-27T09:19:50Z",
@@ -270,7 +270,7 @@
       },
       {
         "name": "DeepEP-Ascend",
-        "stars": 369,
+        "stars": 370,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:01:56Z",
         "default_branch_commit_at": "2026-11-27T09:01:56Z",
