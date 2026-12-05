@@ -2,8 +2,12 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-05T03:55:06+08:00",
+  "updated_at": "2026-12-05T16:28:40+08:00",
   "source_status": {
+    "awesome_dsh": {
+      "ok": true,
+      "fallbackUsed": false
+    },
     "dsh_host": {
       "ok": true,
       "fallbackUsed": false
@@ -12,19 +16,140 @@
       "ok": true,
       "fallbackUsed": false
     },
-    "awesome_dsh": {
-      "ok": true,
-      "fallbackUsed": false
-    },
     "deepseek_official": {
       "ok": true,
       "fallbackUsed": false
     }
   },
+  "awesome_dsh": {
+    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
+    "updated": "2026-12-04",
+    "total_count": 14730,
+    "top_categories": [
+      {
+        "category": "ui",
+        "count": 2917
+      },
+      {
+        "category": "tools",
+        "count": 2175
+      },
+      {
+        "category": "session",
+        "count": 1153
+      },
+      {
+        "category": "workflow",
+        "count": 934
+      },
+      {
+        "category": "dev",
+        "count": 790
+      },
+      {
+        "category": "usage",
+        "count": 775
+      }
+    ],
+    "daily_added_7d": {
+      "dates": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "counts": [
+        176,
+        173,
+        183,
+        171,
+        157,
+        152,
+        145
+      ],
+      "sum_7d": 1157,
+      "avg_7d": 165,
+      "peak": {
+        "date": "2026-11-30",
+        "count": 183
+      }
+    },
+    "rising_standalone_7d": [
+      {
+        "name": "dsh-world",
+        "owner": "chenkezhen480",
+        "added": "2026-11-30",
+        "stars": 594,
+        "downloads": 18581,
+        "category": "agi",
+        "summary_zh": "面向陪伴场景的 DSH Personal Agent：自唤醒主动世界线、记忆架构、配套压缩策略、人设卡、3D 小屋、微信/QQ 渠道、多世界实例与自进化界面操作，附有 docs/test/ 实验评测…",
+        "url": "https://github.com/chenkezhen480/dsh-world",
+        "page": "https://awesome-dsh-plugin.com/p/chenkezhen480/dsh-world/"
+      },
+      {
+        "name": "dsh-windows-parallel-mcp",
+        "owner": "drscrewdriver",
+        "added": "2026-12-04",
+        "stars": 2,
+        "downloads": 54872,
+        "category": "tools",
+        "summary_zh": "Windows 上的 Computer Use（电脑操作），由代理自己驱动。一个工具、十一种动作（windows、status、click、type、focus、snapshot、screensho…",
+        "url": "https://github.com/drscrewdriver/dsh-windows-parallel-mcp",
+        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-windows-parallel-mcp/"
+      },
+      {
+        "name": "dsh-flash-presets",
+        "owner": "LarryE135",
+        "added": "2026-12-02",
+        "stars": 266,
+        "downloads": 9393,
+        "category": "workflow",
+        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
+        "url": "https://github.com/LarryE135/dsh-flash-presets",
+        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
+      },
+      {
+        "name": "dsh-spirit",
+        "owner": "drscrewdriver",
+        "added": "2026-12-03",
+        "stars": 3,
+        "downloads": 30651,
+        "category": "memory",
+        "summary_zh": "给你的 agent 一份会成长、会淡忘的人格。dsh-spirit 往系统提示里注入人格区——她是谁、怎么说话、在意什么——把生涯记忆编到同一条时间轴上并带温度衰减（近事还热着、远事快淡忘），再依据…",
+        "url": "https://github.com/drscrewdriver/dsh-spirit",
+        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
+      },
+      {
+        "name": "dsh-workbench",
+        "owner": "wm-1688",
+        "added": "2026-12-02",
+        "stars": 239,
+        "downloads": null,
+        "category": "workflow",
+        "summary_zh": "公众号创作工作台：选题、写稿、审稿、排版、配图、发布全流程，另带 369 种绘画风格的绘图工作台和 50 个随包技能。",
+        "url": "https://github.com/wm-1688/dsh-workbench",
+        "page": "https://awesome-dsh-plugin.com/p/wm-1688/dsh-workbench/"
+      },
+      {
+        "name": "dsh-reading-inbox",
+        "owner": "bit0620",
+        "added": "2026-11-29",
+        "stars": 1,
+        "downloads": 23597,
+        "category": "tools",
+        "summary_zh": "DeepSeek Harness 的本地阅读收件箱：网页剪藏、Markdown/HTML 存档、标签及来源、检索语法/视图、划线批注、文本采集/导入导出、浏览器书签导入、离线图片与 provenan…",
+        "url": "https://github.com/bit0620/dsh-reading-inbox",
+        "page": "https://awesome-dsh-plugin.com/p/bit0620/dsh-reading-inbox/"
+      }
+    ]
+  },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 290950,
+    "github_stars": 291075,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
     "npm_alpha": "0.2.3-alpha.3",
@@ -85,7 +210,7 @@
     "repos": [
       {
         "name": "FlashMLA",
-        "stars": 13341,
+        "stars": 13342,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -95,7 +220,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 27767,
+        "stars": 27788,
         "default_branch": "main",
         "pushed_at": "2026-12-02T03:30:57Z",
         "default_branch_commit_at": "2026-12-02T03:25:51Z",
@@ -105,7 +230,7 @@
       },
       {
         "name": "dsh-libreoffice-kit",
-        "stars": 242,
+        "stars": 244,
         "default_branch": "master",
         "pushed_at": "2026-12-01T06:44:31Z",
         "default_branch_commit_at": "2026-12-01T05:06:16Z",
@@ -115,7 +240,7 @@
       },
       {
         "name": "deepseek-harness",
-        "stars": 290950,
+        "stars": 291075,
         "default_branch": "master",
         "pushed_at": "2026-11-28T12:36:09Z",
         "default_branch_commit_at": "2026-11-28T11:40:37Z",
@@ -155,138 +280,13 @@
       },
       {
         "name": "DeepJIT",
-        "stars": 488,
+        "stars": 490,
         "default_branch": "main",
         "pushed_at": "2026-12-04T09:01:59Z",
         "default_branch_commit_at": "2026-11-24T05:13:08Z",
         "commit_message": "Migrate Ascend stream query to PyTorch 2.13+ stable ABI (#53)",
         "commit_sha": "c1d103f",
         "is_ref_only_push": true
-      }
-    ]
-  },
-  "awesome_dsh": {
-    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-04",
-    "total_count": 14690,
-    "top_categories": [
-      {
-        "category": "ui",
-        "count": 2912
-      },
-      {
-        "category": "tools",
-        "count": 2165
-      },
-      {
-        "category": "session",
-        "count": 1150
-      },
-      {
-        "category": "workflow",
-        "count": 931
-      },
-      {
-        "category": "dev",
-        "count": 788
-      },
-      {
-        "category": "usage",
-        "count": 769
-      }
-    ],
-    "daily_added_7d": {
-      "dates": [
-        "2026-11-28",
-        "2026-11-29",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04"
-      ],
-      "counts": [
-        176,
-        173,
-        183,
-        171,
-        157,
-        152,
-        105
-      ],
-      "sum_7d": 1117,
-      "avg_7d": 160,
-      "peak": {
-        "date": "2026-11-30",
-        "count": 183
-      }
-    },
-    "rising_standalone_7d": [
-      {
-        "name": "dsh-world",
-        "owner": "chenkezhen480",
-        "added": "2026-11-30",
-        "stars": 582,
-        "downloads": 18679,
-        "category": "agi",
-        "summary_zh": "面向陪伴场景的 DSH Personal Agent：自唤醒主动世界线、记忆架构、配套压缩策略、人设卡、3D 小屋、微信/QQ 渠道、多世界实例与自进化界面操作，附有 docs/test/ 实验评测…",
-        "url": "https://github.com/chenkezhen480/dsh-world",
-        "page": "https://awesome-dsh-plugin.com/p/chenkezhen480/dsh-world/"
-      },
-      {
-        "name": "dsh-spirit",
-        "owner": "drscrewdriver",
-        "added": "2026-12-03",
-        "stars": 2,
-        "downloads": 28864,
-        "category": "memory",
-        "summary_zh": "给你的 agent 一份会成长、会淡忘的人格。dsh-spirit 往系统提示里注入人格区——她是谁、怎么说话、在意什么——把生涯记忆编到同一条时间轴上并带温度衰减（近事还热着、远事快淡忘），再依据…",
-        "url": "https://github.com/drscrewdriver/dsh-spirit",
-        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
-      },
-      {
-        "name": "dsh-flash-presets",
-        "owner": "LarryE135",
-        "added": "2026-12-02",
-        "stars": 258,
-        "downloads": 9315,
-        "category": "workflow",
-        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
-        "url": "https://github.com/LarryE135/dsh-flash-presets",
-        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
-      },
-      {
-        "name": "dsh-workbench",
-        "owner": "wm-1688",
-        "added": "2026-12-02",
-        "stars": 236,
-        "downloads": null,
-        "category": "workflow",
-        "summary_zh": "公众号创作工作台：选题、写稿、审稿、排版、配图、发布全流程，另带 369 种绘画风格的绘图工作台和 50 个随包技能。",
-        "url": "https://github.com/wm-1688/dsh-workbench",
-        "page": "https://awesome-dsh-plugin.com/p/wm-1688/dsh-workbench/"
-      },
-      {
-        "name": "dsh-reading-inbox",
-        "owner": "bit0620",
-        "added": "2026-11-29",
-        "stars": 0,
-        "downloads": 14432,
-        "category": "tools",
-        "summary_zh": "DeepSeek Harness 的本地阅读收件箱：网页剪藏、Markdown/HTML 存档、标签及来源、检索语法/视图、划线批注、文本采集/导入导出、浏览器书签导入、离线图片与 provenan…",
-        "url": "https://github.com/bit0620/dsh-reading-inbox",
-        "page": "https://awesome-dsh-plugin.com/p/bit0620/dsh-reading-inbox/"
-      },
-      {
-        "name": "google-trends-for-agent",
-        "owner": "meka-im",
-        "added": "2026-11-28",
-        "stars": 187,
-        "downloads": 3206,
-        "category": "tools",
-        "summary_zh": "免费开源（MIT）的 Google Trends 插件与 pytrends 替代品，提供 4 个原生工具与侧边栏仪表盘，基于 59 个 Google Ads 锚点校准真实日搜索量，支持本机直连与开源…",
-        "url": "https://github.com/meka-im/google-trends-for-agent",
-        "page": "https://awesome-dsh-plugin.com/p/meka-im/google-trends-for-agent/"
       }
     ]
   },
