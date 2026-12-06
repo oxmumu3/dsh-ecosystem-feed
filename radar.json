@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-06T16:13:49+08:00",
+  "updated_at": "2026-12-07T03:30:33+08:00",
   "source_status": {
     "awesome_dsh": {
       "ok": true,
@@ -149,7 +149,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 291372,
+    "github_stars": 291546,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
     "npm_alpha": "0.2.3-alpha.4",
@@ -210,7 +210,7 @@
     "repos": [
       {
         "name": "deepseek-harness",
-        "stars": 291372,
+        "stars": 291546,
         "default_branch": "master",
         "pushed_at": "2026-12-05T14:05:59Z",
         "default_branch_commit_at": "2026-12-05T12:54:56Z",
@@ -220,7 +220,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13342,
+        "stars": 13344,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -230,7 +230,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 27817,
+        "stars": 27829,
         "default_branch": "main",
         "pushed_at": "2026-12-02T03:30:57Z",
         "default_branch_commit_at": "2026-12-02T03:25:51Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "3FS",
-        "stars": 10539,
+        "stars": 10540,
         "default_branch": "main",
         "pushed_at": "2026-11-28T08:23:35Z",
         "default_branch_commit_at": "2026-11-28T08:23:35Z",
