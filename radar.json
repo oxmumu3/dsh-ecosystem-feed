@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-07T03:30:33+08:00",
+  "updated_at": "2026-12-07T16:58:20+08:00",
   "source_status": {
     "awesome_dsh": {
       "ok": true,
@@ -82,8 +82,8 @@
         "name": "dsh-world",
         "owner": "chenkezhen480",
         "added": "2026-11-30",
-        "stars": 606,
-        "downloads": 18912,
+        "stars": 614,
+        "downloads": 19273,
         "category": "agi",
         "summary_zh": "面向陪伴场景的 DSH Personal Agent：自唤醒主动世界线、记忆架构、配套压缩策略、人设卡、3D 小屋、微信/QQ 渠道、多世界实例与自进化界面操作，附有 docs/test/ 实验评测…",
         "url": "https://github.com/chenkezhen480/dsh-world",
@@ -94,62 +94,62 @@
         "owner": "drscrewdriver",
         "added": "2026-12-04",
         "stars": 2,
-        "downloads": 69946,
+        "downloads": 96674,
         "category": "tools",
         "summary_zh": "Windows 上的 Computer Use（电脑操作），由代理自己驱动。一个工具、十一种动作（windows、status、click、type、focus、snapshot、screensho…",
         "url": "https://github.com/drscrewdriver/dsh-windows-parallel-mcp",
         "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-windows-parallel-mcp/"
       },
       {
-        "name": "dsh-flash-presets",
-        "owner": "LarryE135",
-        "added": "2026-12-02",
-        "stars": 274,
-        "downloads": 9390,
-        "category": "workflow",
-        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
-        "url": "https://github.com/LarryE135/dsh-flash-presets",
-        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
-      },
-      {
-        "name": "dsh-spirit",
-        "owner": "drscrewdriver",
-        "added": "2026-12-03",
-        "stars": 4,
-        "downloads": 33074,
-        "category": "memory",
-        "summary_zh": "给你的 agent 一份会成长、会淡忘的人格。dsh-spirit 往系统提示里注入人格区——她是谁、怎么说话、在意什么——把生涯记忆编到同一条时间轴上并带温度衰减（近事还热着、远事快淡忘），再依据…",
-        "url": "https://github.com/drscrewdriver/dsh-spirit",
-        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
-      },
-      {
         "name": "google-trends-for-agent",
         "owner": "meka-im",
         "added": "2026-11-28",
-        "stars": 272,
-        "downloads": 4518,
+        "stars": 317,
+        "downloads": 4903,
         "category": "tools",
         "summary_zh": "免费开源（MIT）的 Google Trends 插件与 pytrends 替代品，提供 4 个原生工具与侧边栏仪表盘，基于 59 个 Google Ads 锚点校准真实日搜索量，支持本机直连与开源…",
         "url": "https://github.com/meka-im/google-trends-for-agent",
         "page": "https://awesome-dsh-plugin.com/p/meka-im/google-trends-for-agent/"
       },
       {
-        "name": "dsh-reading-inbox",
-        "owner": "bit0620",
-        "added": "2026-11-29",
+        "name": "dsh-spirit",
+        "owner": "drscrewdriver",
+        "added": "2026-12-03",
+        "stars": 4,
+        "downloads": 35068,
+        "category": "memory",
+        "summary_zh": "给你的 agent 一份会成长、会淡忘的人格。dsh-spirit 往系统提示里注入人格区——她是谁、怎么说话、在意什么——把生涯记忆编到同一条时间轴上并带温度衰减（近事还热着、远事快淡忘），再依据…",
+        "url": "https://github.com/drscrewdriver/dsh-spirit",
+        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
+      },
+      {
+        "name": "dsh-flash-presets",
+        "owner": "LarryE135",
+        "added": "2026-12-02",
+        "stars": 286,
+        "downloads": 9155,
+        "category": "workflow",
+        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
+        "url": "https://github.com/LarryE135/dsh-flash-presets",
+        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
+      },
+      {
+        "name": "dsh-progress-union",
+        "owner": "drscrewdriver",
+        "added": "2026-12-04",
         "stars": 1,
-        "downloads": 26179,
-        "category": "tools",
-        "summary_zh": "DeepSeek Harness 的本地阅读收件箱：网页剪藏、Markdown/HTML 存档、标签及来源、检索语法/视图、划线批注、文本采集/导入导出、浏览器书签导入、离线图片与 provenan…",
-        "url": "https://github.com/bit0620/dsh-reading-inbox",
-        "page": "https://awesome-dsh-plugin.com/p/bit0620/dsh-reading-inbox/"
+        "downloads": 28179,
+        "category": "workflow",
+        "summary_zh": "长程会话的可解释进度板 × 事件时间引擎。进度板可编辑、自带解释：每个槽位有 title/status/percent 加 current/next 两行说明，走 revision-diff-ack…",
+        "url": "https://github.com/drscrewdriver/dsh-progress-union",
+        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-progress-union/"
       }
     ]
   },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 291546,
+    "github_stars": 291746,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
     "npm_alpha": "0.2.3-alpha.4",
@@ -210,7 +210,7 @@
     "repos": [
       {
         "name": "deepseek-harness",
-        "stars": 291546,
+        "stars": 291746,
         "default_branch": "master",
         "pushed_at": "2026-12-05T14:05:59Z",
         "default_branch_commit_at": "2026-12-05T12:54:56Z",
@@ -220,7 +220,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13344,
+        "stars": 13347,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -230,7 +230,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 27829,
+        "stars": 27856,
         "default_branch": "main",
         "pushed_at": "2026-12-02T03:30:57Z",
         "default_branch_commit_at": "2026-12-02T03:25:51Z",
@@ -240,7 +240,7 @@
       },
       {
         "name": "dsh-libreoffice-kit",
-        "stars": 245,
+        "stars": 244,
         "default_branch": "master",
         "pushed_at": "2026-12-01T06:44:31Z",
         "default_branch_commit_at": "2026-12-01T05:06:16Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "3FS",
-        "stars": 10540,
+        "stars": 10544,
         "default_branch": "main",
         "pushed_at": "2026-11-28T08:23:35Z",
         "default_branch_commit_at": "2026-11-28T08:23:35Z",
@@ -260,7 +260,7 @@
       },
       {
         "name": "TileKernels",
-        "stars": 2112,
+        "stars": 2113,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:19:50Z",
         "default_branch_commit_at": "2026-11-27T09:19:50Z",
@@ -270,7 +270,7 @@
       },
       {
         "name": "DeepEP-Ascend",
-        "stars": 371,
+        "stars": 373,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:01:56Z",
         "default_branch_commit_at": "2026-11-27T09:01:56Z",
@@ -280,7 +280,7 @@
       },
       {
         "name": "DeepJIT",
-        "stars": 490,
+        "stars": 492,
         "default_branch": "main",
         "pushed_at": "2026-12-05T21:32:00Z",
         "default_branch_commit_at": "2026-11-24T05:13:08Z",
