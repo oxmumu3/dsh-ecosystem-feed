@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-08T08:48:42+08:00",
+  "updated_at": "2026-12-08T19:18:02+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 291941,
+    "github_stars": 292198,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
     "npm_alpha": "0.2.3-alpha.4",
@@ -138,70 +138,70 @@
     },
     "rising_standalone_7d": [
       {
-        "name": "dsh-world",
-        "owner": "chenkezhen480",
-        "added": "2026-11-30",
-        "stars": 614,
-        "downloads": 19273,
-        "category": "agi",
-        "summary_zh": "面向陪伴场景的 DSH Personal Agent：自唤醒主动世界线、记忆架构、配套压缩策略、人设卡、3D 小屋、微信/QQ 渠道、多世界实例与自进化界面操作，附有 docs/test/ 实验评测…",
-        "url": "https://github.com/chenkezhen480/dsh-world",
-        "page": "https://awesome-dsh-plugin.com/p/chenkezhen480/dsh-world/"
+        "name": "dsh-qqbot",
+        "owner": "tencent-connect",
+        "added": "2026-12-07",
+        "stars": 652,
+        "downloads": 32986,
+        "category": "remote",
+        "summary_zh": "QQ 官方 DeepSeek Harness 通道插件（QQ 开放平台团队出品）：扫码一次绑定机器人，即可在 QQ 私聊和群聊中与 agent 对话——私聊流式回复、群聊 @ 触发、分类型访问控制，…",
+        "url": "https://github.com/tencent-connect/dsh-qqbot",
+        "page": "https://awesome-dsh-plugin.com/p/tencent-connect/dsh-qqbot/"
       },
       {
         "name": "dsh-windows-parallel-mcp",
         "owner": "drscrewdriver",
         "added": "2026-12-04",
-        "stars": 2,
-        "downloads": 96674,
+        "stars": 3,
+        "downloads": 120282,
         "category": "tools",
         "summary_zh": "Windows 上的 Computer Use（电脑操作），由代理自己驱动。一个工具、十一种动作（windows、status、click、type、focus、snapshot、screensho…",
         "url": "https://github.com/drscrewdriver/dsh-windows-parallel-mcp",
         "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-windows-parallel-mcp/"
       },
       {
-        "name": "dsh-flash-presets",
-        "owner": "LarryE135",
-        "added": "2026-12-02",
-        "stars": 286,
-        "downloads": 9155,
-        "category": "workflow",
-        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
-        "url": "https://github.com/LarryE135/dsh-flash-presets",
-        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
+        "name": "dsh-world",
+        "owner": "chenkezhen480",
+        "added": "2026-11-30",
+        "stars": 616,
+        "downloads": 19250,
+        "category": "agi",
+        "summary_zh": "面向陪伴场景的 DSH Personal Agent：自唤醒主动世界线、记忆架构、配套压缩策略、人设卡、3D 小屋、微信/QQ 渠道、多世界实例与自进化界面操作，附有 docs/test/ 实验评测…",
+        "url": "https://github.com/chenkezhen480/dsh-world",
+        "page": "https://awesome-dsh-plugin.com/p/chenkezhen480/dsh-world/"
       },
       {
         "name": "dsh-spirit",
         "owner": "drscrewdriver",
         "added": "2026-12-03",
         "stars": 4,
-        "downloads": 35068,
+        "downloads": 37098,
         "category": "memory",
         "summary_zh": "给你的 agent 一份会成长、会淡忘的人格。dsh-spirit 往系统提示里注入人格区——她是谁、怎么说话、在意什么——把生涯记忆编到同一条时间轴上并带温度衰减（近事还热着、远事快淡忘），再依据…",
         "url": "https://github.com/drscrewdriver/dsh-spirit",
         "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
       },
       {
+        "name": "dsh-flash-presets",
+        "owner": "LarryE135",
+        "added": "2026-12-02",
+        "stars": 292,
+        "downloads": 8966,
+        "category": "workflow",
+        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
+        "url": "https://github.com/LarryE135/dsh-flash-presets",
+        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
+      },
+      {
         "name": "dsh-workbench",
         "owner": "wm-1688",
         "added": "2026-12-02",
-        "stars": 241,
+        "stars": 243,
         "downloads": null,
         "category": "workflow",
         "summary_zh": "公众号创作工作台：选题、写稿、审稿、排版、配图、发布全流程，另带 369 种绘画风格的绘图工作台和 50 个随包技能。",
         "url": "https://github.com/wm-1688/dsh-workbench",
         "page": "https://awesome-dsh-plugin.com/p/wm-1688/dsh-workbench/"
-      },
-      {
-        "name": "dsh-progress-union",
-        "owner": "drscrewdriver",
-        "added": "2026-12-04",
-        "stars": 1,
-        "downloads": 28179,
-        "category": "workflow",
-        "summary_zh": "长程会话的可解释进度板 × 事件时间引擎。进度板可编辑、自带解释：每个槽位有 title/status/percent 加 current/next 两行说明，走 revision-diff-ack…",
-        "url": "https://github.com/drscrewdriver/dsh-progress-union",
-        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-progress-union/"
       }
     ]
   },
@@ -210,7 +210,7 @@
     "repos": [
       {
         "name": "deepseek-harness",
-        "stars": 291941,
+        "stars": 292198,
         "default_branch": "master",
         "pushed_at": "2026-12-05T14:05:59Z",
         "default_branch_commit_at": "2026-12-05T12:54:56Z",
@@ -220,7 +220,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13348,
+        "stars": 13352,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -230,7 +230,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 27878,
+        "stars": 27908,
         "default_branch": "main",
         "pushed_at": "2026-12-02T03:30:57Z",
         "default_branch_commit_at": "2026-12-02T03:25:51Z",
@@ -240,7 +240,7 @@
       },
       {
         "name": "dsh-libreoffice-kit",
-        "stars": 246,
+        "stars": 247,
         "default_branch": "master",
         "pushed_at": "2026-12-01T06:44:31Z",
         "default_branch_commit_at": "2026-12-01T05:06:16Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "3FS",
-        "stars": 10545,
+        "stars": 10547,
         "default_branch": "main",
         "pushed_at": "2026-11-28T08:23:35Z",
         "default_branch_commit_at": "2026-11-28T08:23:35Z",
@@ -260,7 +260,7 @@
       },
       {
         "name": "TileKernels",
-        "stars": 2113,
+        "stars": 2115,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:19:50Z",
         "default_branch_commit_at": "2026-11-27T09:19:50Z",
@@ -270,7 +270,7 @@
       },
       {
         "name": "DeepEP-Ascend",
-        "stars": 373,
+        "stars": 375,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:01:56Z",
         "default_branch_commit_at": "2026-11-27T09:01:56Z",
