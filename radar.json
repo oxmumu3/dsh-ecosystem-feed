@@ -2,29 +2,154 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-09T06:39:25+08:00",
+  "updated_at": "2026-12-09T20:00:34+08:00",
   "source_status": {
-    "dsh_host": {
-      "ok": true,
-      "fallbackUsed": false
-    },
     "awesome_dsh": {
       "ok": true,
       "fallbackUsed": false
     },
-    "deepseek_opensource": {
+    "dsh_host": {
       "ok": true,
       "fallbackUsed": false
     },
     "deepseek_official": {
       "ok": true,
       "fallbackUsed": false
+    },
+    "deepseek_opensource": {
+      "ok": true,
+      "fallbackUsed": false
     }
+  },
+  "awesome_dsh": {
+    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
+    "updated": "2026-12-08",
+    "total_count": 15188,
+    "top_categories": [
+      {
+        "category": "ui",
+        "count": 3021
+      },
+      {
+        "category": "tools",
+        "count": 2234
+      },
+      {
+        "category": "session",
+        "count": 1176
+      },
+      {
+        "category": "workflow",
+        "count": 977
+      },
+      {
+        "category": "dev",
+        "count": 808
+      },
+      {
+        "category": "usage",
+        "count": 801
+      }
+    ],
+    "daily_added_7d": {
+      "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "counts": [
+        172,
+        156,
+        151,
+        145,
+        1,
+        352,
+        111
+      ],
+      "sum_7d": 1088,
+      "avg_7d": 155,
+      "peak": {
+        "date": "2026-12-07",
+        "count": 352
+      }
+    },
+    "rising_standalone_7d": [
+      {
+        "name": "dsh-qqbot",
+        "owner": "tencent-connect",
+        "added": "2026-12-07",
+        "stars": 653,
+        "downloads": 76356,
+        "category": "remote",
+        "summary_zh": "QQ 官方 DeepSeek Harness 通道插件（QQ 开放平台团队出品）：扫码一次绑定机器人，即可在 QQ 私聊和群聊中与 agent 对话——私聊流式回复、群聊 @ 触发、分类型访问控制，…",
+        "url": "https://github.com/tencent-connect/dsh-qqbot",
+        "page": "https://awesome-dsh-plugin.com/p/tencent-connect/dsh-qqbot/"
+      },
+      {
+        "name": "dsh-windows-parallel-mcp",
+        "owner": "drscrewdriver",
+        "added": "2026-12-04",
+        "stars": 3,
+        "downloads": 145439,
+        "category": "tools",
+        "summary_zh": "Windows 上的 Computer Use（电脑操作），由代理自己驱动。一个工具、十一种动作（windows、status、click、type、focus、snapshot、screensho…",
+        "url": "https://github.com/drscrewdriver/dsh-windows-parallel-mcp",
+        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-windows-parallel-mcp/"
+      },
+      {
+        "name": "dsh-flash-presets",
+        "owner": "LarryE135",
+        "added": "2026-12-02",
+        "stars": 296,
+        "downloads": 18410,
+        "category": "workflow",
+        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
+        "url": "https://github.com/LarryE135/dsh-flash-presets",
+        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
+      },
+      {
+        "name": "dsh-workbench",
+        "owner": "wm-1688",
+        "added": "2026-12-02",
+        "stars": 246,
+        "downloads": null,
+        "category": "workflow",
+        "summary_zh": "公众号创作工作台：选题、写稿、审稿、排版、配图、发布全流程，另带 369 种绘画风格的绘图工作台和 50 个随包技能。",
+        "url": "https://github.com/wm-1688/dsh-workbench",
+        "page": "https://awesome-dsh-plugin.com/p/wm-1688/dsh-workbench/"
+      },
+      {
+        "name": "dsh-spirit",
+        "owner": "drscrewdriver",
+        "added": "2026-12-03",
+        "stars": 5,
+        "downloads": 39512,
+        "category": "memory",
+        "summary_zh": "给你的 agent 一份会成长、会淡忘的人格。dsh-spirit 往系统提示里注入人格区——她是谁、怎么说话、在意什么——把生涯记忆编到同一条时间轴上并带温度衰减（近事还热着、远事快淡忘），再依据…",
+        "url": "https://github.com/drscrewdriver/dsh-spirit",
+        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
+      },
+      {
+        "name": "dsh-tree",
+        "owner": "sunmingqi-1",
+        "added": "2026-12-01",
+        "stars": 101,
+        "downloads": null,
+        "category": "session",
+        "summary_zh": "在同一个 DSH 会话中从任意回答分支追问，在画布上整理对话、Markdown 笔记和代码卡片。",
+        "url": "https://github.com/sunmingqi-1/dsh-tree",
+        "page": "https://awesome-dsh-plugin.com/p/sunmingqi-1/dsh-tree/"
+      }
+    ]
   },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 292329,
+    "github_stars": 292599,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
     "npm_alpha": "0.2.3-alpha.4",
@@ -80,216 +205,6 @@
       }
     ]
   },
-  "awesome_dsh": {
-    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-08",
-    "total_count": 15167,
-    "top_categories": [
-      {
-        "category": "ui",
-        "count": 3015
-      },
-      {
-        "category": "tools",
-        "count": 2232
-      },
-      {
-        "category": "session",
-        "count": 1174
-      },
-      {
-        "category": "workflow",
-        "count": 974
-      },
-      {
-        "category": "dev",
-        "count": 807
-      },
-      {
-        "category": "usage",
-        "count": 801
-      }
-    ],
-    "daily_added_7d": {
-      "dates": [
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-05",
-        "2026-12-07",
-        "2026-12-08"
-      ],
-      "counts": [
-        172,
-        156,
-        151,
-        145,
-        1,
-        353,
-        89
-      ],
-      "sum_7d": 1067,
-      "avg_7d": 152,
-      "peak": {
-        "date": "2026-12-07",
-        "count": 353
-      }
-    },
-    "rising_standalone_7d": [
-      {
-        "name": "dsh-qqbot",
-        "owner": "tencent-connect",
-        "added": "2026-12-07",
-        "stars": 652,
-        "downloads": 79256,
-        "category": "remote",
-        "summary_zh": "QQ 官方 DeepSeek Harness 通道插件（QQ 开放平台团队出品）：扫码一次绑定机器人，即可在 QQ 私聊和群聊中与 agent 对话——私聊流式回复、群聊 @ 触发、分类型访问控制，…",
-        "url": "https://github.com/tencent-connect/dsh-qqbot",
-        "page": "https://awesome-dsh-plugin.com/p/tencent-connect/dsh-qqbot/"
-      },
-      {
-        "name": "dsh-windows-parallel-mcp",
-        "owner": "drscrewdriver",
-        "added": "2026-12-04",
-        "stars": 3,
-        "downloads": 122177,
-        "category": "tools",
-        "summary_zh": "Windows 上的 Computer Use（电脑操作），由代理自己驱动。一个工具、十一种动作（windows、status、click、type、focus、snapshot、screensho…",
-        "url": "https://github.com/drscrewdriver/dsh-windows-parallel-mcp",
-        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-windows-parallel-mcp/"
-      },
-      {
-        "name": "dsh-flash-presets",
-        "owner": "LarryE135",
-        "added": "2026-12-02",
-        "stars": 292,
-        "downloads": 18439,
-        "category": "workflow",
-        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
-        "url": "https://github.com/LarryE135/dsh-flash-presets",
-        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
-      },
-      {
-        "name": "dsh-workbench",
-        "owner": "wm-1688",
-        "added": "2026-12-02",
-        "stars": 243,
-        "downloads": null,
-        "category": "workflow",
-        "summary_zh": "公众号创作工作台：选题、写稿、审稿、排版、配图、发布全流程，另带 369 种绘画风格的绘图工作台和 50 个随包技能。",
-        "url": "https://github.com/wm-1688/dsh-workbench",
-        "page": "https://awesome-dsh-plugin.com/p/wm-1688/dsh-workbench/"
-      },
-      {
-        "name": "dsh-spirit",
-        "owner": "drscrewdriver",
-        "added": "2026-12-03",
-        "stars": 4,
-        "downloads": 37820,
-        "category": "memory",
-        "summary_zh": "给你的 agent 一份会成长、会淡忘的人格。dsh-spirit 往系统提示里注入人格区——她是谁、怎么说话、在意什么——把生涯记忆编到同一条时间轴上并带温度衰减（近事还热着、远事快淡忘），再依据…",
-        "url": "https://github.com/drscrewdriver/dsh-spirit",
-        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
-      },
-      {
-        "name": "dsh-tree",
-        "owner": "sunmingqi-1",
-        "added": "2026-12-01",
-        "stars": 101,
-        "downloads": null,
-        "category": "session",
-        "summary_zh": "在同一个 DSH 会话中从任意回答分支追问，在画布上整理对话、Markdown 笔记和代码卡片。",
-        "url": "https://github.com/sunmingqi-1/dsh-tree",
-        "page": "https://awesome-dsh-plugin.com/p/sunmingqi-1/dsh-tree/"
-      }
-    ]
-  },
-  "deepseek_opensource": {
-    "org": "deepseek-ai",
-    "repos": [
-      {
-        "name": "deepseek-harness",
-        "stars": 292329,
-        "default_branch": "master",
-        "pushed_at": "2026-12-05T14:05:59Z",
-        "default_branch_commit_at": "2026-12-05T12:54:56Z",
-        "commit_message": "Merge pull request #9900 from deepseek-harness/worktree-release-dsh-0.2.3-alpha.4",
-        "commit_sha": "da0d984",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "FlashMLA",
-        "stars": 13352,
-        "default_branch": "main",
-        "pushed_at": "2026-12-02T08:27:58Z",
-        "default_branch_commit_at": "2026-12-02T08:27:57Z",
-        "commit_message": "Fix the Ascend sparse prefill when topk_length is 0 (#258)",
-        "commit_sha": "98cea92",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepInfer",
-        "stars": 27922,
-        "default_branch": "main",
-        "pushed_at": "2026-12-02T03:30:57Z",
-        "default_branch_commit_at": "2026-12-02T03:25:51Z",
-        "commit_message": "fix: disable NPU task queue during initialization",
-        "commit_sha": "68f0edb",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "dsh-libreoffice-kit",
-        "stars": 247,
-        "default_branch": "master",
-        "pushed_at": "2026-12-01T06:44:31Z",
-        "default_branch_commit_at": "2026-12-01T05:06:16Z",
-        "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
-        "commit_sha": "103dba4",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "3FS",
-        "stars": 10548,
-        "default_branch": "main",
-        "pushed_at": "2026-11-28T08:23:35Z",
-        "default_branch_commit_at": "2026-11-28T08:23:35Z",
-        "commit_message": "fix(chunk_engine): size syncing overwrites by payload length and zero-pad aligned tails (#468)",
-        "commit_sha": "e23f2af",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "TileKernels",
-        "stars": 2115,
-        "default_branch": "main",
-        "pushed_at": "2026-11-27T09:19:50Z",
-        "default_branch_commit_at": "2026-11-27T09:19:50Z",
-        "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
-        "commit_sha": "370fc7f",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepEP-Ascend",
-        "stars": 375,
-        "default_branch": "main",
-        "pushed_at": "2026-11-27T09:01:56Z",
-        "default_branch_commit_at": "2026-11-27T09:01:56Z",
-        "commit_message": "Merge pull request #32 from deepseek-ai/v1.1",
-        "commit_sha": "f5ea304",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepJIT",
-        "stars": 493,
-        "default_branch": "main",
-        "pushed_at": "2026-12-05T21:32:00Z",
-        "default_branch_commit_at": "2026-11-24T05:13:08Z",
-        "commit_message": "Migrate Ascend stream query to PyTorch 2.13+ stable ABI (#53)",
-        "commit_sha": "c1d103f",
-        "is_ref_only_push": true
-      }
-    ]
-  },
   "deepseek_official": {
     "api_updates": [
       {
@@ -338,6 +253,91 @@
       {
         "title": "DeepSeek R1",
         "url": "https://www.deepseek.com/news/r1-0528/"
+      }
+    ]
+  },
+  "deepseek_opensource": {
+    "org": "deepseek-ai",
+    "repos": [
+      {
+        "name": "deepseek-harness",
+        "stars": 292599,
+        "default_branch": "master",
+        "pushed_at": "2026-12-05T14:05:59Z",
+        "default_branch_commit_at": "2026-12-05T12:54:56Z",
+        "commit_message": "Merge pull request #9900 from deepseek-harness/worktree-release-dsh-0.2.3-alpha.4",
+        "commit_sha": "da0d984",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "FlashMLA",
+        "stars": 13353,
+        "default_branch": "main",
+        "pushed_at": "2026-12-02T08:27:58Z",
+        "default_branch_commit_at": "2026-12-02T08:27:57Z",
+        "commit_message": "Fix the Ascend sparse prefill when topk_length is 0 (#258)",
+        "commit_sha": "98cea92",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepInfer",
+        "stars": 27943,
+        "default_branch": "main",
+        "pushed_at": "2026-12-02T03:30:57Z",
+        "default_branch_commit_at": "2026-12-02T03:25:51Z",
+        "commit_message": "fix: disable NPU task queue during initialization",
+        "commit_sha": "68f0edb",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "dsh-libreoffice-kit",
+        "stars": 247,
+        "default_branch": "master",
+        "pushed_at": "2026-12-01T06:44:31Z",
+        "default_branch_commit_at": "2026-12-01T05:06:16Z",
+        "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
+        "commit_sha": "103dba4",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "3FS",
+        "stars": 10550,
+        "default_branch": "main",
+        "pushed_at": "2026-11-28T08:23:35Z",
+        "default_branch_commit_at": "2026-11-28T08:23:35Z",
+        "commit_message": "fix(chunk_engine): size syncing overwrites by payload length and zero-pad aligned tails (#468)",
+        "commit_sha": "e23f2af",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "TileKernels",
+        "stars": 2116,
+        "default_branch": "main",
+        "pushed_at": "2026-11-27T09:19:50Z",
+        "default_branch_commit_at": "2026-11-27T09:19:50Z",
+        "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
+        "commit_sha": "370fc7f",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepEP-Ascend",
+        "stars": 375,
+        "default_branch": "main",
+        "pushed_at": "2026-11-27T09:01:56Z",
+        "default_branch_commit_at": "2026-11-27T09:01:56Z",
+        "commit_message": "Merge pull request #32 from deepseek-ai/v1.1",
+        "commit_sha": "f5ea304",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepJIT",
+        "stars": 494,
+        "default_branch": "main",
+        "pushed_at": "2026-12-05T21:32:00Z",
+        "default_branch_commit_at": "2026-11-24T05:13:08Z",
+        "commit_message": "Migrate Ascend stream query to PyTorch 2.13+ stable ABI (#53)",
+        "commit_sha": "c1d103f",
+        "is_ref_only_push": true
       }
     ]
   }
