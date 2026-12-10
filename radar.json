@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-09T20:00:34+08:00",
+  "updated_at": "2026-12-10T09:46:19+08:00",
   "source_status": {
     "awesome_dsh": {
       "ok": true,
@@ -12,66 +12,66 @@
       "ok": true,
       "fallbackUsed": false
     },
-    "deepseek_official": {
+    "deepseek_opensource": {
       "ok": true,
       "fallbackUsed": false
     },
-    "deepseek_opensource": {
+    "deepseek_official": {
       "ok": true,
       "fallbackUsed": false
     }
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-08",
-    "total_count": 15188,
+    "updated": "2026-12-09",
+    "total_count": 15274,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3021
+        "count": 3036
       },
       {
         "category": "tools",
-        "count": 2234
+        "count": 2253
       },
       {
         "category": "session",
-        "count": 1176
+        "count": 1181
       },
       {
         "category": "workflow",
-        "count": 977
+        "count": 987
       },
       {
         "category": "dev",
-        "count": 808
+        "count": 811
       },
       {
         "category": "usage",
-        "count": 801
+        "count": 810
       }
     ],
     "daily_added_7d": {
       "dates": [
-        "2026-12-01",
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
       "counts": [
-        172,
         156,
         151,
         145,
         1,
         352,
-        111
+        109,
+        88
       ],
-      "sum_7d": 1088,
-      "avg_7d": 155,
+      "sum_7d": 1002,
+      "avg_7d": 143,
       "peak": {
         "date": "2026-12-07",
         "count": 352
@@ -134,22 +134,22 @@
         "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
       },
       {
-        "name": "dsh-tree",
-        "owner": "sunmingqi-1",
-        "added": "2026-12-01",
-        "stars": 101,
+        "name": "laowang-pojia",
+        "owner": "hffjjfjfqcxkxjxj-glitch",
+        "added": "2026-12-07",
+        "stars": 55,
         "downloads": null,
-        "category": "session",
-        "summary_zh": "在同一个 DSH 会话中从任意回答分支追问，在画布上整理对话、Markdown 笔记和代码卡片。",
-        "url": "https://github.com/sunmingqi-1/dsh-tree",
-        "page": "https://awesome-dsh-plugin.com/p/sunmingqi-1/dsh-tree/"
+        "category": "security",
+        "summary_zh": "老王破甲：整合四层机制的 DSH 插件包——gen 模型/提供者插值、armor 提示词内核、purge 宿主补丁、jailbreak 请求边界改写——由一个 MIT 开源的一键安装器统一安装，仓库…",
+        "url": "https://github.com/hffjjfjfqcxkxjxj-glitch/laowang-pojia",
+        "page": "https://awesome-dsh-plugin.com/p/hffjjfjfqcxkxjxj-glitch/laowang-pojia/"
       }
     ]
   },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 292599,
+    "github_stars": 292749,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
     "npm_alpha": "0.2.3-alpha.4",
@@ -205,6 +205,91 @@
       }
     ]
   },
+  "deepseek_opensource": {
+    "org": "deepseek-ai",
+    "repos": [
+      {
+        "name": "deepseek-harness",
+        "stars": 292749,
+        "default_branch": "master",
+        "pushed_at": "2026-12-05T14:05:59Z",
+        "default_branch_commit_at": "2026-12-05T12:54:56Z",
+        "commit_message": "Merge pull request #9900 from deepseek-harness/worktree-release-dsh-0.2.3-alpha.4",
+        "commit_sha": "da0d984",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "FlashMLA",
+        "stars": 13355,
+        "default_branch": "main",
+        "pushed_at": "2026-12-02T08:27:58Z",
+        "default_branch_commit_at": "2026-12-02T08:27:57Z",
+        "commit_message": "Fix the Ascend sparse prefill when topk_length is 0 (#258)",
+        "commit_sha": "98cea92",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepInfer",
+        "stars": 27955,
+        "default_branch": "main",
+        "pushed_at": "2026-12-02T03:30:57Z",
+        "default_branch_commit_at": "2026-12-02T03:25:51Z",
+        "commit_message": "fix: disable NPU task queue during initialization",
+        "commit_sha": "68f0edb",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "dsh-libreoffice-kit",
+        "stars": 246,
+        "default_branch": "master",
+        "pushed_at": "2026-12-01T06:44:31Z",
+        "default_branch_commit_at": "2026-12-01T05:06:16Z",
+        "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
+        "commit_sha": "103dba4",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "3FS",
+        "stars": 10551,
+        "default_branch": "main",
+        "pushed_at": "2026-11-28T08:23:35Z",
+        "default_branch_commit_at": "2026-11-28T08:23:35Z",
+        "commit_message": "fix(chunk_engine): size syncing overwrites by payload length and zero-pad aligned tails (#468)",
+        "commit_sha": "e23f2af",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "TileKernels",
+        "stars": 2116,
+        "default_branch": "main",
+        "pushed_at": "2026-11-27T09:19:50Z",
+        "default_branch_commit_at": "2026-11-27T09:19:50Z",
+        "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
+        "commit_sha": "370fc7f",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepEP-Ascend",
+        "stars": 375,
+        "default_branch": "main",
+        "pushed_at": "2026-11-27T09:01:56Z",
+        "default_branch_commit_at": "2026-11-27T09:01:56Z",
+        "commit_message": "Merge pull request #32 from deepseek-ai/v1.1",
+        "commit_sha": "f5ea304",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepJIT",
+        "stars": 494,
+        "default_branch": "main",
+        "pushed_at": "2026-12-05T21:32:00Z",
+        "default_branch_commit_at": "2026-11-24T05:13:08Z",
+        "commit_message": "Migrate Ascend stream query to PyTorch 2.13+ stable ABI (#53)",
+        "commit_sha": "c1d103f",
+        "is_ref_only_push": true
+      }
+    ]
+  },
   "deepseek_official": {
     "api_updates": [
       {
@@ -253,91 +338,6 @@
       {
         "title": "DeepSeek R1",
         "url": "https://www.deepseek.com/news/r1-0528/"
-      }
-    ]
-  },
-  "deepseek_opensource": {
-    "org": "deepseek-ai",
-    "repos": [
-      {
-        "name": "deepseek-harness",
-        "stars": 292599,
-        "default_branch": "master",
-        "pushed_at": "2026-12-05T14:05:59Z",
-        "default_branch_commit_at": "2026-12-05T12:54:56Z",
-        "commit_message": "Merge pull request #9900 from deepseek-harness/worktree-release-dsh-0.2.3-alpha.4",
-        "commit_sha": "da0d984",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "FlashMLA",
-        "stars": 13353,
-        "default_branch": "main",
-        "pushed_at": "2026-12-02T08:27:58Z",
-        "default_branch_commit_at": "2026-12-02T08:27:57Z",
-        "commit_message": "Fix the Ascend sparse prefill when topk_length is 0 (#258)",
-        "commit_sha": "98cea92",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepInfer",
-        "stars": 27943,
-        "default_branch": "main",
-        "pushed_at": "2026-12-02T03:30:57Z",
-        "default_branch_commit_at": "2026-12-02T03:25:51Z",
-        "commit_message": "fix: disable NPU task queue during initialization",
-        "commit_sha": "68f0edb",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "dsh-libreoffice-kit",
-        "stars": 247,
-        "default_branch": "master",
-        "pushed_at": "2026-12-01T06:44:31Z",
-        "default_branch_commit_at": "2026-12-01T05:06:16Z",
-        "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
-        "commit_sha": "103dba4",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "3FS",
-        "stars": 10550,
-        "default_branch": "main",
-        "pushed_at": "2026-11-28T08:23:35Z",
-        "default_branch_commit_at": "2026-11-28T08:23:35Z",
-        "commit_message": "fix(chunk_engine): size syncing overwrites by payload length and zero-pad aligned tails (#468)",
-        "commit_sha": "e23f2af",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "TileKernels",
-        "stars": 2116,
-        "default_branch": "main",
-        "pushed_at": "2026-11-27T09:19:50Z",
-        "default_branch_commit_at": "2026-11-27T09:19:50Z",
-        "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
-        "commit_sha": "370fc7f",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepEP-Ascend",
-        "stars": 375,
-        "default_branch": "main",
-        "pushed_at": "2026-11-27T09:01:56Z",
-        "default_branch_commit_at": "2026-11-27T09:01:56Z",
-        "commit_message": "Merge pull request #32 from deepseek-ai/v1.1",
-        "commit_sha": "f5ea304",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepJIT",
-        "stars": 494,
-        "default_branch": "main",
-        "pushed_at": "2026-12-05T21:32:00Z",
-        "default_branch_commit_at": "2026-11-24T05:13:08Z",
-        "commit_message": "Migrate Ascend stream query to PyTorch 2.13+ stable ABI (#53)",
-        "commit_sha": "c1d103f",
-        "is_ref_only_push": true
       }
     ]
   }
