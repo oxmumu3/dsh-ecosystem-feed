@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-11T12:47:50+08:00",
+  "updated_at": "2026-12-11T23:49:53+08:00",
   "source_status": {
     "awesome_dsh": {
       "ok": true,
@@ -82,8 +82,8 @@
         "name": "dsh-qqbot",
         "owner": "tencent-connect",
         "added": "2026-12-07",
-        "stars": 655,
-        "downloads": 74744,
+        "stars": 659,
+        "downloads": 73079,
         "category": "remote",
         "summary_zh": "QQ 官方 DeepSeek Harness 通道插件（QQ 开放平台团队出品）：扫码一次绑定机器人，即可在 QQ 私聊和群聊中与 agent 对话——私聊流式回复、群聊 @ 触发、分类型访问控制，…",
         "url": "https://github.com/tencent-connect/dsh-qqbot",
@@ -94,11 +94,22 @@
         "owner": "drscrewdriver",
         "added": "2026-12-04",
         "stars": 6,
-        "downloads": 171547,
+        "downloads": 196732,
         "category": "tools",
         "summary_zh": "Windows 上的 Computer Use（电脑操作），由代理自己驱动。一个工具、十一种动作（windows、status、click、type、focus、snapshot、screensho…",
         "url": "https://github.com/drscrewdriver/dsh-windows-parallel-mcp",
         "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-windows-parallel-mcp/"
+      },
+      {
+        "name": "horon",
+        "owner": "Dataojitori",
+        "added": "2026-12-10",
+        "stars": 248,
+        "downloads": 1599,
+        "category": "memory",
+        "summary_zh": "给智能体的长期记忆：本地知识图谱，通过 horon 工具读写；钩子在记录过的情境出现时注入提醒或拦下工具调用。首次加载用 uv 自动配好 Python 环境，并带设置页，可选填云端 key。",
+        "url": "https://github.com/Dataojitori/horon",
+        "page": "https://awesome-dsh-plugin.com/p/Dataojitori/horon/"
       },
       {
         "name": "laowang-pojia",
@@ -112,49 +123,46 @@
         "page": "https://awesome-dsh-plugin.com/p/hffjjfjfqcxkxjxj-glitch/laowang-pojia/"
       },
       {
-        "name": "dsh-comsol",
-        "owner": "wzmstudio",
-        "added": "2026-12-07",
-        "stars": 28,
-        "downloads": null,
-        "category": "tools",
-        "summary_zh": "在 Windows 上为 COMSOL Multiphysics 6.1 提供 MCP 工具和侧栏，可编辑模型、启动求解并查看结果。",
-        "url": "https://github.com/wzmstudio/dsh-comsol",
-        "page": "https://awesome-dsh-plugin.com/p/wzmstudio/dsh-comsol/"
-      },
-      {
         "name": "dsh-spirit",
         "owner": "drscrewdriver",
         "added": "2026-12-03",
         "stars": 5,
-        "downloads": 42542,
+        "downloads": 46191,
         "category": "memory",
         "summary_zh": "给你的 agent 一份会成长、会淡忘的人格。dsh-spirit 往系统提示里注入人格区——她是谁、怎么说话、在意什么——把生涯记忆编到同一条时间轴上并带温度衰减（近事还热着、远事快淡忘），再依据…",
         "url": "https://github.com/drscrewdriver/dsh-spirit",
         "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
       },
       {
-        "name": "dsh-plugin-wsl-env",
-        "owner": "Big-Dao",
+        "name": "dsh-comsol",
+        "owner": "wzmstudio",
         "added": "2026-12-07",
-        "stars": 16,
-        "downloads": 7720,
-        "category": "wsl",
-        "summary_zh": "让 Windows 版 DeepSeek Harness 桌面端会话直接在 WSL 2 发行版内运行，提供原生 ext4 文件读写、GUI 终端、bubblewrap 沙箱隔离、denyReads…",
-        "url": "https://github.com/Big-Dao/dsh-plugin-wsl-env",
-        "page": "https://awesome-dsh-plugin.com/p/Big-Dao/dsh-plugin-wsl-env/"
+        "stars": 28,
+        "downloads": 288,
+        "category": "tools",
+        "summary_zh": "在 Windows 上为 COMSOL Multiphysics 6.1 提供 MCP 工具和侧栏，可编辑模型、启动求解并查看结果。",
+        "url": "https://github.com/wzmstudio/dsh-comsol",
+        "page": "https://awesome-dsh-plugin.com/p/wzmstudio/dsh-comsol/"
       }
     ]
   },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 293250,
+    "github_stars": 293486,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
-    "npm_alpha": "0.2.3-alpha.4",
-    "npm_alpha_at": "2026-12-05T14:21:08.798Z",
+    "npm_alpha": "0.3.0-alpha.1",
+    "npm_alpha_at": "2026-12-11T14:07:07.898Z",
     "releases": [
+      {
+        "tag": "dsh-v0.3.0-alpha.1",
+        "name": "v0.3.0-alpha.1",
+        "published_at": "2026-12-11T13:42:33Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
+        "summary": "[中文](#cn-v0.3.0-alpha.1) | [English](#en-v0.3.0-alpha.1)"
+      },
       {
         "tag": "dsh-v0.2.3-alpha.4",
         "name": "v0.2.3-alpha.4",
@@ -194,14 +202,6 @@
         "prerelease": true,
         "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.5",
         "summary": "[中文](#cn-v0.2.2-rc.5) | [English](#en-v0.2.2-rc.5)"
-      },
-      {
-        "tag": "dsh-v0.2.2-rc.4",
-        "name": "v0.2.2-rc.4",
-        "published_at": "2026-11-17T17:53:41Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.4",
-        "summary": "[中文](#cn-v0.2.2-rc.4) | [English](#en-v0.2.2-rc.4)"
       }
     ]
   },
@@ -209,8 +209,18 @@
     "org": "deepseek-ai",
     "repos": [
       {
+        "name": "deepseek-harness",
+        "stars": 293486,
+        "default_branch": "master",
+        "pushed_at": "2026-12-11T13:38:09Z",
+        "default_branch_commit_at": "2026-12-11T12:59:15Z",
+        "commit_message": "Merge pull request #10340 from deepseek-harness/worktree-release-dsh-0.3.0-alpha.1",
+        "commit_sha": "741a7ae",
+        "is_ref_only_push": false
+      },
+      {
         "name": "DeepInfer",
-        "stars": 27978,
+        "stars": 27986,
         "default_branch": "main",
         "pushed_at": "2026-12-10T03:53:47Z",
         "default_branch_commit_at": "2026-12-10T03:53:47Z",
@@ -219,18 +229,8 @@
         "is_ref_only_push": false
       },
       {
-        "name": "deepseek-harness",
-        "stars": 293250,
-        "default_branch": "master",
-        "pushed_at": "2026-12-05T14:05:59Z",
-        "default_branch_commit_at": "2026-12-05T12:54:56Z",
-        "commit_message": "Merge pull request #9900 from deepseek-harness/worktree-release-dsh-0.2.3-alpha.4",
-        "commit_sha": "da0d984",
-        "is_ref_only_push": false
-      },
-      {
         "name": "FlashMLA",
-        "stars": 13357,
+        "stars": 13360,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -260,7 +260,7 @@
       },
       {
         "name": "TileKernels",
-        "stars": 2118,
+        "stars": 2120,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:19:50Z",
         "default_branch_commit_at": "2026-11-27T09:19:50Z",
@@ -270,7 +270,7 @@
       },
       {
         "name": "DeepEP-Ascend",
-        "stars": 375,
+        "stars": 376,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:01:56Z",
         "default_branch_commit_at": "2026-11-27T09:01:56Z",
@@ -280,7 +280,7 @@
       },
       {
         "name": "DeepJIT",
-        "stars": 495,
+        "stars": 496,
         "default_branch": "main",
         "pushed_at": "2026-12-05T21:32:00Z",
         "default_branch_commit_at": "2026-11-24T05:13:08Z",
