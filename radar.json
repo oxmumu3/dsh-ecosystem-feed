@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-10T22:52:44+08:00",
+  "updated_at": "2026-12-11T12:47:50+08:00",
   "source_status": {
     "awesome_dsh": {
       "ok": true,
@@ -23,55 +23,55 @@
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-09",
-    "total_count": 15274,
+    "updated": "2026-12-10",
+    "total_count": 15381,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3036
+        "count": 3066
       },
       {
         "category": "tools",
-        "count": 2253
+        "count": 2270
       },
       {
         "category": "session",
-        "count": 1181
+        "count": 1192
       },
       {
         "category": "workflow",
-        "count": 987
+        "count": 998
       },
       {
         "category": "dev",
-        "count": 811
+        "count": 822
       },
       {
         "category": "usage",
-        "count": 810
+        "count": 811
       }
     ],
     "daily_added_7d": {
       "dates": [
-        "2026-12-02",
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "counts": [
-        156,
-        151,
+        150,
         145,
         1,
         352,
         109,
-        88
+        88,
+        110
       ],
-      "sum_7d": 1002,
-      "avg_7d": 143,
+      "sum_7d": 955,
+      "avg_7d": 136,
       "peak": {
         "date": "2026-12-07",
         "count": 352
@@ -101,26 +101,26 @@
         "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-windows-parallel-mcp/"
       },
       {
-        "name": "dsh-flash-presets",
-        "owner": "LarryE135",
-        "added": "2026-12-02",
-        "stars": 304,
-        "downloads": 18494,
-        "category": "workflow",
-        "summary_zh": "面向 DeepSeek V4.1 Flash 的精简预设与运行时插件包：提供两套低消耗 PTC 预设（flash-lean-ptc-v3 与 balance）及压缩/裁剪调优、常驻内存 PTC 运行…",
-        "url": "https://github.com/LarryE135/dsh-flash-presets",
-        "page": "https://awesome-dsh-plugin.com/p/LarryE135/dsh-flash-presets/"
+        "name": "laowang-pojia",
+        "owner": "hffjjfjfqcxkxjxj-glitch",
+        "added": "2026-12-07",
+        "stars": 58,
+        "downloads": null,
+        "category": "security",
+        "summary_zh": "老王破甲：整合四层机制的 DSH 插件包——gen 模型/提供者插值、armor 提示词内核、purge 宿主补丁、jailbreak 请求边界改写——由一个 MIT 开源的一键安装器统一安装，仓库…",
+        "url": "https://github.com/hffjjfjfqcxkxjxj-glitch/laowang-pojia",
+        "page": "https://awesome-dsh-plugin.com/p/hffjjfjfqcxkxjxj-glitch/laowang-pojia/"
       },
       {
-        "name": "dsh-workbench",
-        "owner": "wm-1688",
-        "added": "2026-12-02",
-        "stars": 251,
+        "name": "dsh-comsol",
+        "owner": "wzmstudio",
+        "added": "2026-12-07",
+        "stars": 28,
         "downloads": null,
-        "category": "workflow",
-        "summary_zh": "公众号创作工作台：选题、写稿、审稿、排版、配图、发布全流程，另带 369 种绘画风格的绘图工作台和 50 个随包技能。",
-        "url": "https://github.com/wm-1688/dsh-workbench",
-        "page": "https://awesome-dsh-plugin.com/p/wm-1688/dsh-workbench/"
+        "category": "tools",
+        "summary_zh": "在 Windows 上为 COMSOL Multiphysics 6.1 提供 MCP 工具和侧栏，可编辑模型、启动求解并查看结果。",
+        "url": "https://github.com/wzmstudio/dsh-comsol",
+        "page": "https://awesome-dsh-plugin.com/p/wzmstudio/dsh-comsol/"
       },
       {
         "name": "dsh-spirit",
@@ -134,22 +134,22 @@
         "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
       },
       {
-        "name": "laowang-pojia",
-        "owner": "hffjjfjfqcxkxjxj-glitch",
+        "name": "dsh-plugin-wsl-env",
+        "owner": "Big-Dao",
         "added": "2026-12-07",
-        "stars": 58,
-        "downloads": null,
-        "category": "security",
-        "summary_zh": "老王破甲：整合四层机制的 DSH 插件包——gen 模型/提供者插值、armor 提示词内核、purge 宿主补丁、jailbreak 请求边界改写——由一个 MIT 开源的一键安装器统一安装，仓库…",
-        "url": "https://github.com/hffjjfjfqcxkxjxj-glitch/laowang-pojia",
-        "page": "https://awesome-dsh-plugin.com/p/hffjjfjfqcxkxjxj-glitch/laowang-pojia/"
+        "stars": 16,
+        "downloads": 7720,
+        "category": "wsl",
+        "summary_zh": "让 Windows 版 DeepSeek Harness 桌面端会话直接在 WSL 2 发行版内运行，提供原生 ext4 文件读写、GUI 终端、bubblewrap 沙箱隔离、denyReads…",
+        "url": "https://github.com/Big-Dao/dsh-plugin-wsl-env",
+        "page": "https://awesome-dsh-plugin.com/p/Big-Dao/dsh-plugin-wsl-env/"
       }
     ]
   },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 293008,
+    "github_stars": 293250,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
     "npm_alpha": "0.2.3-alpha.4",
@@ -210,7 +210,7 @@
     "repos": [
       {
         "name": "DeepInfer",
-        "stars": 27977,
+        "stars": 27978,
         "default_branch": "main",
         "pushed_at": "2026-12-10T03:53:47Z",
         "default_branch_commit_at": "2026-12-10T03:53:47Z",
@@ -220,7 +220,7 @@
       },
       {
         "name": "deepseek-harness",
-        "stars": 293008,
+        "stars": 293250,
         "default_branch": "master",
         "pushed_at": "2026-12-05T14:05:59Z",
         "default_branch_commit_at": "2026-12-05T12:54:56Z",
@@ -240,7 +240,7 @@
       },
       {
         "name": "dsh-libreoffice-kit",
-        "stars": 246,
+        "stars": 247,
         "default_branch": "master",
         "pushed_at": "2026-12-01T06:44:31Z",
         "default_branch_commit_at": "2026-12-01T05:06:16Z",
