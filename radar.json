@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-11T23:49:53+08:00",
+  "updated_at": "2026-12-12T12:32:54+08:00",
   "source_status": {
     "awesome_dsh": {
       "ok": true,
@@ -23,55 +23,55 @@
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-10",
-    "total_count": 15381,
+    "updated": "2026-12-11",
+    "total_count": 15449,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3066
+        "count": 3077
       },
       {
         "category": "tools",
-        "count": 2270
+        "count": 2284
       },
       {
         "category": "session",
-        "count": 1192
+        "count": 1196
       },
       {
         "category": "workflow",
-        "count": 998
+        "count": 1000
       },
       {
         "category": "dev",
-        "count": 822
+        "count": 825
       },
       {
         "category": "usage",
-        "count": 811
+        "count": 813
       }
     ],
     "daily_added_7d": {
       "dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "counts": [
-        150,
         145,
         1,
         352,
         109,
-        88,
-        110
+        87,
+        111,
+        68
       ],
-      "sum_7d": 955,
-      "avg_7d": 136,
+      "sum_7d": 873,
+      "avg_7d": 125,
       "peak": {
         "date": "2026-12-07",
         "count": 352
@@ -123,15 +123,15 @@
         "page": "https://awesome-dsh-plugin.com/p/hffjjfjfqcxkxjxj-glitch/laowang-pojia/"
       },
       {
-        "name": "dsh-spirit",
+        "name": "dsh-skill-harbor",
         "owner": "drscrewdriver",
-        "added": "2026-12-03",
-        "stars": 5,
-        "downloads": 46191,
-        "category": "memory",
-        "summary_zh": "给你的 agent 一份会成长、会淡忘的人格。dsh-spirit 往系统提示里注入人格区——她是谁、怎么说话、在意什么——把生涯记忆编到同一条时间轴上并带温度衰减（近事还热着、远事快淡忘），再依据…",
-        "url": "https://github.com/drscrewdriver/dsh-spirit",
-        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-spirit/"
+        "added": "2026-12-04",
+        "stars": 2,
+        "downloads": 44543,
+        "category": "skill",
+        "summary_zh": "DSH 的技能中枢 / 技能中心。在设置里直接管理本地 DSH 技能——列技能、读某个技能、启用/禁用/删除——并只读查看公共 Agent 技能。它回答 DSH 本身没说清的问题：某个技能在哪个根、…",
+        "url": "https://github.com/drscrewdriver/dsh-skill-harbor",
+        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-skill-harbor/"
       },
       {
         "name": "dsh-comsol",
@@ -149,7 +149,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 293486,
+    "github_stars": 293639,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
     "npm_alpha": "0.3.0-alpha.1",
@@ -210,7 +210,7 @@
     "repos": [
       {
         "name": "deepseek-harness",
-        "stars": 293486,
+        "stars": 293639,
         "default_branch": "master",
         "pushed_at": "2026-12-11T13:38:09Z",
         "default_branch_commit_at": "2026-12-11T12:59:15Z",
@@ -220,7 +220,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 27986,
+        "stars": 27995,
         "default_branch": "main",
         "pushed_at": "2026-12-10T03:53:47Z",
         "default_branch_commit_at": "2026-12-10T03:53:47Z",
@@ -240,7 +240,7 @@
       },
       {
         "name": "dsh-libreoffice-kit",
-        "stars": 247,
+        "stars": 248,
         "default_branch": "master",
         "pushed_at": "2026-12-01T06:44:31Z",
         "default_branch_commit_at": "2026-12-01T05:06:16Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "3FS",
-        "stars": 10554,
+        "stars": 10555,
         "default_branch": "main",
         "pushed_at": "2026-11-28T08:23:35Z",
         "default_branch_commit_at": "2026-11-28T08:23:35Z",
@@ -270,7 +270,7 @@
       },
       {
         "name": "DeepEP-Ascend",
-        "stars": 376,
+        "stars": 377,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:01:56Z",
         "default_branch_commit_at": "2026-11-27T09:01:56Z",
