@@ -2,13 +2,13 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-12T12:32:54+08:00",
+  "updated_at": "2026-12-12T23:06:26+08:00",
   "source_status": {
-    "awesome_dsh": {
+    "dsh_host": {
       "ok": true,
       "fallbackUsed": false
     },
-    "dsh_host": {
+    "awesome_dsh": {
       "ok": true,
       "fallbackUsed": false
     },
@@ -20,6 +20,65 @@
       "ok": true,
       "fallbackUsed": false
     }
+  },
+  "dsh_host": {
+    "package": "@deepseek-ai/dsh",
+    "repo": "deepseek-ai/deepseek-harness",
+    "github_stars": 293855,
+    "npm_latest": "0.2.2-rc.5",
+    "npm_latest_at": "2026-11-18T13:17:23.604Z",
+    "npm_alpha": "0.3.0-alpha.1",
+    "npm_alpha_at": "2026-12-11T14:07:07.898Z",
+    "releases": [
+      {
+        "tag": "dsh-v0.3.0-rc.1",
+        "name": "v0.3.0-rc.1",
+        "published_at": "2026-12-12T12:06:13Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+        "summary": "[中文](#cn-v0.3.0-rc.1) | [English](#en-v0.3.0-rc.1)"
+      },
+      {
+        "tag": "dsh-v0.3.0-alpha.1",
+        "name": "v0.3.0-alpha.1",
+        "published_at": "2026-12-11T13:42:33Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
+        "summary": "[中文](#cn-v0.3.0-alpha.1) | [English](#en-v0.3.0-alpha.1)"
+      },
+      {
+        "tag": "dsh-v0.2.3-alpha.4",
+        "name": "v0.2.3-alpha.4",
+        "published_at": "2026-12-05T14:16:33Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
+        "summary": "[中文](#cn-v0.2.3-alpha.4) | [English](#en-v0.2.3-alpha.4)"
+      },
+      {
+        "tag": "dsh-v0.2.3-alpha.3",
+        "name": "v0.2.3-alpha.3",
+        "published_at": "2026-11-28T12:36:49Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+        "summary": "[中文](#cn-v0.2.3-alpha.3) | [English](#en-v0.2.3-alpha.3)"
+      },
+      {
+        "tag": "dsh-v0.2.3-alpha.2",
+        "name": "v0.2.3-alpha.2",
+        "published_at": "2026-11-22T11:00:39Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.2",
+        "summary": "[中文](#cn-v0.2.3-alpha.2) | [English](#en-v0.2.3-alpha.2)"
+      },
+      {
+        "tag": "dsh-v0.2.3-alpha.1",
+        "name": "v0.2.3-alpha.1",
+        "published_at": "2026-11-22T03:19:36Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.1",
+        "summary": "[中文](#cn-v0.2.3-alpha.1) | [English](#en-v0.2.3-alpha.1)"
+      }
+    ]
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
@@ -82,8 +141,8 @@
         "name": "dsh-qqbot",
         "owner": "tencent-connect",
         "added": "2026-12-07",
-        "stars": 659,
-        "downloads": 73079,
+        "stars": 663,
+        "downloads": 71294,
         "category": "remote",
         "summary_zh": "QQ 官方 DeepSeek Harness 通道插件（QQ 开放平台团队出品）：扫码一次绑定机器人，即可在 QQ 私聊和群聊中与 agent 对话——私聊流式回复、群聊 @ 触发、分类型访问控制，…",
         "url": "https://github.com/tencent-connect/dsh-qqbot",
@@ -94,7 +153,7 @@
         "owner": "drscrewdriver",
         "added": "2026-12-04",
         "stars": 6,
-        "downloads": 196732,
+        "downloads": 222492,
         "category": "tools",
         "summary_zh": "Windows 上的 Computer Use（电脑操作），由代理自己驱动。一个工具、十一种动作（windows、status、click、type、focus、snapshot、screensho…",
         "url": "https://github.com/drscrewdriver/dsh-windows-parallel-mcp",
@@ -104,8 +163,8 @@
         "name": "horon",
         "owner": "Dataojitori",
         "added": "2026-12-10",
-        "stars": 248,
-        "downloads": 1599,
+        "stars": 253,
+        "downloads": 1625,
         "category": "memory",
         "summary_zh": "给智能体的长期记忆：本地知识图谱，通过 horon 工具读写；钩子在记录过的情境出现时注入提醒或拦下工具调用。首次加载用 uv 自动配好 Python 环境，并带设置页，可选填云端 key。",
         "url": "https://github.com/Dataojitori/horon",
@@ -115,7 +174,7 @@
         "name": "laowang-pojia",
         "owner": "hffjjfjfqcxkxjxj-glitch",
         "added": "2026-12-07",
-        "stars": 58,
+        "stars": 59,
         "downloads": null,
         "category": "security",
         "summary_zh": "老王破甲：整合四层机制的 DSH 插件包——gen 模型/提供者插值、armor 提示词内核、purge 宿主补丁、jailbreak 请求边界改写——由一个 MIT 开源的一键安装器统一安装，仓库…",
@@ -126,8 +185,8 @@
         "name": "dsh-skill-harbor",
         "owner": "drscrewdriver",
         "added": "2026-12-04",
-        "stars": 2,
-        "downloads": 44543,
+        "stars": 3,
+        "downloads": 49244,
         "category": "skill",
         "summary_zh": "DSH 的技能中枢 / 技能中心。在设置里直接管理本地 DSH 技能——列技能、读某个技能、启用/禁用/删除——并只读查看公共 Agent 技能。它回答 DSH 本身没说清的问题：某个技能在哪个根、…",
         "url": "https://github.com/drscrewdriver/dsh-skill-harbor",
@@ -138,70 +197,11 @@
         "owner": "wzmstudio",
         "added": "2026-12-07",
         "stars": 28,
-        "downloads": 288,
+        "downloads": 340,
         "category": "tools",
         "summary_zh": "在 Windows 上为 COMSOL Multiphysics 6.1 提供 MCP 工具和侧栏，可编辑模型、启动求解并查看结果。",
         "url": "https://github.com/wzmstudio/dsh-comsol",
         "page": "https://awesome-dsh-plugin.com/p/wzmstudio/dsh-comsol/"
-      }
-    ]
-  },
-  "dsh_host": {
-    "package": "@deepseek-ai/dsh",
-    "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 293639,
-    "npm_latest": "0.2.2-rc.5",
-    "npm_latest_at": "2026-11-18T13:17:23.604Z",
-    "npm_alpha": "0.3.0-alpha.1",
-    "npm_alpha_at": "2026-12-11T14:07:07.898Z",
-    "releases": [
-      {
-        "tag": "dsh-v0.3.0-alpha.1",
-        "name": "v0.3.0-alpha.1",
-        "published_at": "2026-12-11T13:42:33Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
-        "summary": "[中文](#cn-v0.3.0-alpha.1) | [English](#en-v0.3.0-alpha.1)"
-      },
-      {
-        "tag": "dsh-v0.2.3-alpha.4",
-        "name": "v0.2.3-alpha.4",
-        "published_at": "2026-12-05T14:16:33Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
-        "summary": "[中文](#cn-v0.2.3-alpha.4) | [English](#en-v0.2.3-alpha.4)"
-      },
-      {
-        "tag": "dsh-v0.2.3-alpha.3",
-        "name": "v0.2.3-alpha.3",
-        "published_at": "2026-11-28T12:36:49Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
-        "summary": "[中文](#cn-v0.2.3-alpha.3) | [English](#en-v0.2.3-alpha.3)"
-      },
-      {
-        "tag": "dsh-v0.2.3-alpha.2",
-        "name": "v0.2.3-alpha.2",
-        "published_at": "2026-11-22T11:00:39Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.2",
-        "summary": "[中文](#cn-v0.2.3-alpha.2) | [English](#en-v0.2.3-alpha.2)"
-      },
-      {
-        "tag": "dsh-v0.2.3-alpha.1",
-        "name": "v0.2.3-alpha.1",
-        "published_at": "2026-11-22T03:19:36Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.1",
-        "summary": "[中文](#cn-v0.2.3-alpha.1) | [English](#en-v0.2.3-alpha.1)"
-      },
-      {
-        "tag": "dsh-v0.2.2-rc.5",
-        "name": "v0.2.2-rc.5",
-        "published_at": "2026-11-18T12:51:39Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.5",
-        "summary": "[中文](#cn-v0.2.2-rc.5) | [English](#en-v0.2.2-rc.5)"
       }
     ]
   },
@@ -210,17 +210,17 @@
     "repos": [
       {
         "name": "deepseek-harness",
-        "stars": 293639,
+        "stars": 293855,
         "default_branch": "master",
-        "pushed_at": "2026-12-11T13:38:09Z",
-        "default_branch_commit_at": "2026-12-11T12:59:15Z",
-        "commit_message": "Merge pull request #10340 from deepseek-harness/worktree-release-dsh-0.3.0-alpha.1",
-        "commit_sha": "741a7ae",
+        "pushed_at": "2026-12-12T11:33:26Z",
+        "default_branch_commit_at": "2026-12-12T10:18:00Z",
+        "commit_message": "Merge pull request #10360 from deepseek-harness/worktree-release-dsh-0.3.0-rc.1",
+        "commit_sha": "bb6cdc3",
         "is_ref_only_push": false
       },
       {
         "name": "DeepInfer",
-        "stars": 27995,
+        "stars": 28004,
         "default_branch": "main",
         "pushed_at": "2026-12-10T03:53:47Z",
         "default_branch_commit_at": "2026-12-10T03:53:47Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "3FS",
-        "stars": 10555,
+        "stars": 10556,
         "default_branch": "main",
         "pushed_at": "2026-11-28T08:23:35Z",
         "default_branch_commit_at": "2026-11-28T08:23:35Z",
