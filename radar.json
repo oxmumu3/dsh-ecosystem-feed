@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-13T11:20:36+08:00",
+  "updated_at": "2026-12-13T21:54:11+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 294088,
+    "github_stars": 294312,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
     "npm_alpha": "0.3.0-alpha.1",
@@ -141,8 +141,8 @@
         "name": "dsh-qqbot",
         "owner": "tencent-connect",
         "added": "2026-12-07",
-        "stars": 663,
-        "downloads": 71294,
+        "stars": 669,
+        "downloads": 69689,
         "category": "remote",
         "summary_zh": "QQ 官方 DeepSeek Harness 通道插件（QQ 开放平台团队出品）：扫码一次绑定机器人，即可在 QQ 私聊和群聊中与 agent 对话——私聊流式回复、群聊 @ 触发、分类型访问控制，…",
         "url": "https://github.com/tencent-connect/dsh-qqbot",
@@ -153,28 +153,28 @@
         "owner": "Dataojitori",
         "added": "2026-12-10",
         "stars": 253,
-        "downloads": 1625,
+        "downloads": 1673,
         "category": "memory",
         "summary_zh": "给智能体的长期记忆：本地知识图谱，通过 horon 工具读写；钩子在记录过的情境出现时注入提醒或拦下工具调用。首次加载用 uv 自动配好 Python 环境，并带设置页，可选填云端 key。",
         "url": "https://github.com/Dataojitori/horon",
         "page": "https://awesome-dsh-plugin.com/p/Dataojitori/horon/"
       },
       {
-        "name": "dsh-tavern-v3",
-        "owner": "chen731215-dev",
-        "added": "2026-12-07",
-        "stars": 8,
-        "downloads": 12419,
-        "category": "fun",
-        "summary_zh": "DeepSeek Harness 角色扮演工作台（支持桌面/网页与 dsh-go 原生移动端面板）：将 SillyTavern 角色卡、世界书、写作预设（含 SPreset 工具流、ChatSqua…",
-        "url": "https://github.com/chen731215-dev/dsh-tavern-v3",
-        "page": "https://awesome-dsh-plugin.com/p/chen731215-dev/dsh-tavern-v3/"
+        "name": "dsh-auto-archive-cleaner",
+        "owner": "dafeiyu-dev-coder",
+        "added": "2026-12-10",
+        "stars": 0,
+        "downloads": 18008,
+        "category": "session",
+        "summary_zh": "定时删除已归档的 DSH 会话：每 10 分钟检查归档集合，过期后删会话目录、清归档注册表与投影缓存，并收走空分组。支持 dryRun 与 24 小时后悔期，绝不碰活跃或未归档会话。面板 HTTP…",
+        "url": "https://github.com/dafeiyu-dev-coder/dsh-auto-archive-cleaner",
+        "page": "https://awesome-dsh-plugin.com/p/dafeiyu-dev-coder/dsh-auto-archive-cleaner/"
       },
       {
         "name": "laowang-pojia",
         "owner": "hffjjfjfqcxkxjxj-glitch",
         "added": "2026-12-07",
-        "stars": 59,
+        "stars": 61,
         "downloads": null,
         "category": "security",
         "summary_zh": "老王破甲：整合四层机制的 DSH 插件包——gen 模型/提供者插值、armor 提示词内核、purge 宿主补丁、jailbreak 请求边界改写——由一个 MIT 开源的一键安装器统一安装，仓库…",
@@ -182,26 +182,26 @@
         "page": "https://awesome-dsh-plugin.com/p/hffjjfjfqcxkxjxj-glitch/laowang-pojia/"
       },
       {
-        "name": "dsh-plugin-ledger",
-        "owner": "lingda-ai",
-        "added": "2026-12-09",
-        "stars": 0,
-        "downloads": 7663,
-        "category": "usage",
-        "summary_zh": "右侧栏会话成本账本，按轮显示 token、费用与缓存命中率，带可选预算守卫，并提供 agent 可自行调用的 ledger_query 工具。",
-        "url": "https://github.com/lingda-ai/dsh-plugin-ledger",
-        "page": "https://awesome-dsh-plugin.com/p/lingda-ai/dsh-plugin-ledger/"
+        "name": "dsh-tavern-v3",
+        "owner": "chen731215-dev",
+        "added": "2026-12-07",
+        "stars": 9,
+        "downloads": 12764,
+        "category": "fun",
+        "summary_zh": "DeepSeek Harness 角色扮演工作台（支持桌面/网页与 dsh-go 原生移动端面板）：将 SillyTavern 角色卡、世界书、写作预设（含 SPreset 工具流、ChatSqua…",
+        "url": "https://github.com/chen731215-dev/dsh-tavern-v3",
+        "page": "https://awesome-dsh-plugin.com/p/chen731215-dev/dsh-tavern-v3/"
       },
       {
-        "name": "dsh-comsol",
-        "owner": "wzmstudio",
-        "added": "2026-12-07",
-        "stars": 28,
-        "downloads": 340,
-        "category": "tools",
-        "summary_zh": "在 Windows 上为 COMSOL Multiphysics 6.1 提供 MCP 工具和侧栏，可编辑模型、启动求解并查看结果。",
-        "url": "https://github.com/wzmstudio/dsh-comsol",
-        "page": "https://awesome-dsh-plugin.com/p/wzmstudio/dsh-comsol/"
+        "name": "dsh-memory-bond",
+        "owner": "PersistentJZH",
+        "added": "2026-12-08",
+        "stars": 34,
+        "downloads": 1690,
+        "category": "memory",
+        "summary_zh": "看得见的记忆，守得住的上下文——Memory Bond 为 DeepSeek Harness 提供本地优先的分层记忆，在新会话中按上下文预算带回相关偏好和项目约定。你可以查看每轮模型收到了哪些记忆，…",
+        "url": "https://github.com/PersistentJZH/dsh-memory-bond",
+        "page": "https://awesome-dsh-plugin.com/p/PersistentJZH/dsh-memory-bond/"
       }
     ]
   },
@@ -210,7 +210,7 @@
     "repos": [
       {
         "name": "DeepInfer",
-        "stars": 28014,
+        "stars": 28020,
         "default_branch": "main",
         "pushed_at": "2026-12-12T18:50:26Z",
         "default_branch_commit_at": "2026-12-12T18:49:36Z",
@@ -220,7 +220,7 @@
       },
       {
         "name": "deepseek-harness",
-        "stars": 294088,
+        "stars": 294312,
         "default_branch": "master",
         "pushed_at": "2026-12-12T11:33:26Z",
         "default_branch_commit_at": "2026-12-12T10:18:00Z",
@@ -230,7 +230,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13360,
+        "stars": 13362,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "3FS",
-        "stars": 10557,
+        "stars": 10558,
         "default_branch": "main",
         "pushed_at": "2026-11-28T08:23:35Z",
         "default_branch_commit_at": "2026-11-28T08:23:35Z",
@@ -270,7 +270,7 @@
       },
       {
         "name": "DeepEP-Ascend",
-        "stars": 377,
+        "stars": 378,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:01:56Z",
         "default_branch_commit_at": "2026-11-27T09:01:56Z",
