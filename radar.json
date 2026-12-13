@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-12T23:06:26+08:00",
+  "updated_at": "2026-12-13T11:20:36+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 293855,
+    "github_stars": 294088,
     "npm_latest": "0.2.2-rc.5",
     "npm_latest_at": "2026-11-18T13:17:23.604Z",
     "npm_alpha": "0.3.0-alpha.1",
@@ -82,55 +82,55 @@
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-11",
-    "total_count": 15449,
+    "updated": "2026-12-12",
+    "total_count": 15523,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3077
+        "count": 3091
       },
       {
         "category": "tools",
-        "count": 2284
+        "count": 2296
       },
       {
         "category": "session",
-        "count": 1196
+        "count": 1207
       },
       {
         "category": "workflow",
-        "count": 1000
+        "count": 1005
       },
       {
         "category": "dev",
-        "count": 825
+        "count": 826
       },
       {
         "category": "usage",
-        "count": 813
+        "count": 819
       }
     ],
     "daily_added_7d": {
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
       "counts": [
-        145,
         1,
         352,
         109,
         87,
         111,
-        68
+        66,
+        77
       ],
-      "sum_7d": 873,
-      "avg_7d": 125,
+      "sum_7d": 803,
+      "avg_7d": 115,
       "peak": {
         "date": "2026-12-07",
         "count": 352
@@ -149,17 +149,6 @@
         "page": "https://awesome-dsh-plugin.com/p/tencent-connect/dsh-qqbot/"
       },
       {
-        "name": "dsh-windows-parallel-mcp",
-        "owner": "drscrewdriver",
-        "added": "2026-12-04",
-        "stars": 6,
-        "downloads": 222492,
-        "category": "tools",
-        "summary_zh": "Windows 上的 Computer Use（电脑操作），由代理自己驱动。一个工具、十一种动作（windows、status、click、type、focus、snapshot、screensho…",
-        "url": "https://github.com/drscrewdriver/dsh-windows-parallel-mcp",
-        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-windows-parallel-mcp/"
-      },
-      {
         "name": "horon",
         "owner": "Dataojitori",
         "added": "2026-12-10",
@@ -169,6 +158,17 @@
         "summary_zh": "给智能体的长期记忆：本地知识图谱，通过 horon 工具读写；钩子在记录过的情境出现时注入提醒或拦下工具调用。首次加载用 uv 自动配好 Python 环境，并带设置页，可选填云端 key。",
         "url": "https://github.com/Dataojitori/horon",
         "page": "https://awesome-dsh-plugin.com/p/Dataojitori/horon/"
+      },
+      {
+        "name": "dsh-tavern-v3",
+        "owner": "chen731215-dev",
+        "added": "2026-12-07",
+        "stars": 8,
+        "downloads": 12419,
+        "category": "fun",
+        "summary_zh": "DeepSeek Harness 角色扮演工作台（支持桌面/网页与 dsh-go 原生移动端面板）：将 SillyTavern 角色卡、世界书、写作预设（含 SPreset 工具流、ChatSqua…",
+        "url": "https://github.com/chen731215-dev/dsh-tavern-v3",
+        "page": "https://awesome-dsh-plugin.com/p/chen731215-dev/dsh-tavern-v3/"
       },
       {
         "name": "laowang-pojia",
@@ -182,15 +182,15 @@
         "page": "https://awesome-dsh-plugin.com/p/hffjjfjfqcxkxjxj-glitch/laowang-pojia/"
       },
       {
-        "name": "dsh-skill-harbor",
-        "owner": "drscrewdriver",
-        "added": "2026-12-04",
-        "stars": 3,
-        "downloads": 49244,
-        "category": "skill",
-        "summary_zh": "DSH 的技能中枢 / 技能中心。在设置里直接管理本地 DSH 技能——列技能、读某个技能、启用/禁用/删除——并只读查看公共 Agent 技能。它回答 DSH 本身没说清的问题：某个技能在哪个根、…",
-        "url": "https://github.com/drscrewdriver/dsh-skill-harbor",
-        "page": "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-skill-harbor/"
+        "name": "dsh-plugin-ledger",
+        "owner": "lingda-ai",
+        "added": "2026-12-09",
+        "stars": 0,
+        "downloads": 7663,
+        "category": "usage",
+        "summary_zh": "右侧栏会话成本账本，按轮显示 token、费用与缓存命中率，带可选预算守卫，并提供 agent 可自行调用的 ledger_query 工具。",
+        "url": "https://github.com/lingda-ai/dsh-plugin-ledger",
+        "page": "https://awesome-dsh-plugin.com/p/lingda-ai/dsh-plugin-ledger/"
       },
       {
         "name": "dsh-comsol",
@@ -209,23 +209,23 @@
     "org": "deepseek-ai",
     "repos": [
       {
+        "name": "DeepInfer",
+        "stars": 28014,
+        "default_branch": "main",
+        "pushed_at": "2026-12-12T18:50:26Z",
+        "default_branch_commit_at": "2026-12-12T18:49:36Z",
+        "commit_message": "feat(examples): support model downloads from ModelScope",
+        "commit_sha": "5393484",
+        "is_ref_only_push": false
+      },
+      {
         "name": "deepseek-harness",
-        "stars": 293855,
+        "stars": 294088,
         "default_branch": "master",
         "pushed_at": "2026-12-12T11:33:26Z",
         "default_branch_commit_at": "2026-12-12T10:18:00Z",
         "commit_message": "Merge pull request #10360 from deepseek-harness/worktree-release-dsh-0.3.0-rc.1",
         "commit_sha": "bb6cdc3",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepInfer",
-        "stars": 28004,
-        "default_branch": "main",
-        "pushed_at": "2026-12-10T03:53:47Z",
-        "default_branch_commit_at": "2026-12-10T03:53:47Z",
-        "commit_message": "chore(eval): answer extraction and rollout scoring (#397)",
-        "commit_sha": "f894829",
         "is_ref_only_push": false
       },
       {
@@ -250,7 +250,7 @@
       },
       {
         "name": "3FS",
-        "stars": 10556,
+        "stars": 10557,
         "default_branch": "main",
         "pushed_at": "2026-11-28T08:23:35Z",
         "default_branch_commit_at": "2026-11-28T08:23:35Z",
