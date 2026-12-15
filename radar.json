@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-15T16:57:32+08:00",
+  "updated_at": "2026-12-16T03:51:33+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 295331,
+    "github_stars": 295548,
     "npm_latest": "0.3.0-rc.2",
     "npm_latest_at": "2026-12-14T08:54:51.188Z",
     "npm_alpha": "0.3.0-alpha.1",
@@ -82,55 +82,55 @@
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-14",
-    "total_count": 15714,
+    "updated": "2026-12-15",
+    "total_count": 15794,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3123
+        "count": 3136
       },
       {
         "category": "tools",
-        "count": 2323
+        "count": 2331
       },
       {
         "category": "session",
-        "count": 1229
+        "count": 1238
       },
       {
         "category": "workflow",
-        "count": 1015
+        "count": 1025
       },
       {
         "category": "dev",
-        "count": 841
+        "count": 848
       },
       {
         "category": "usage",
-        "count": 831
+        "count": 832
       }
     ],
     "daily_added_7d": {
       "dates": [
-        "2026-12-08",
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
       "counts": [
-        107,
         87,
         110,
-        66,
-        75,
+        64,
+        77,
         114,
-        150
+        150,
+        81
       ],
-      "sum_7d": 709,
-      "avg_7d": 101,
+      "sum_7d": 683,
+      "avg_7d": 98,
       "peak": {
         "date": "2026-12-14",
         "count": 150
@@ -166,31 +166,9 @@
         "stars": 103,
         "downloads": 750,
         "category": "workflow",
-        "summary_zh": "DeepSeek Harness 的可视化 Markdown 工作流编辑器：自动创建带路由门、基准门、内置 RSI 与实时步骤追踪的工作流和真正的 DSF-* Skill，并可选开启常驻 Skill…",
+        "summary_zh": "DeepSeek Harness 的可视化 Markdown 工作流编辑器：Markdown 直接驱动执行，自动创建带路由门、基准门的真正 DSF-* Skill，支持实时步骤追踪、内置 RSI 自…",
         "url": "https://github.com/kanghelyu/dsh-deepseek-flow",
         "page": "https://awesome-dsh-plugin.com/p/kanghelyu/dsh-deepseek-flow/"
-      },
-      {
-        "name": "dsh-follow",
-        "owner": "zaki-zeyi",
-        "added": "2026-12-08",
-        "stars": 16,
-        "downloads": 8933,
-        "category": "workflow",
-        "summary_zh": "【全网资讯追踪平台/调研行研工作台】：一句话设定主题，每日追踪全网动态。微信飞书自动推送，结构化聚合信息情报库。 ———（如：追踪股票公司信息、找工作岗位发布、热门游戏短剧动漫发布、行业资讯、最新A…",
-        "url": "https://github.com/zaki-zeyi/dsh-follow",
-        "page": "https://awesome-dsh-plugin.com/p/zaki-zeyi/dsh-follow/"
-      },
-      {
-        "name": "dsh-memory-bond",
-        "owner": "PersistentJZH",
-        "added": "2026-12-08",
-        "stars": 44,
-        "downloads": 2236,
-        "category": "memory",
-        "summary_zh": "看得见的记忆，守得住的上下文——Memory Bond 为 DeepSeek Harness 提供本地优先的分层记忆，在新会话中按上下文预算带回相关偏好和项目约定。你可以查看每轮模型收到了哪些记忆，…",
-        "url": "https://github.com/PersistentJZH/dsh-memory-bond",
-        "page": "https://awesome-dsh-plugin.com/p/PersistentJZH/dsh-memory-bond/"
       },
       {
         "name": "dsh-plugin-ledger",
@@ -202,6 +180,28 @@
         "summary_zh": "右侧栏会话成本账本，按轮显示 token、费用与缓存命中率，带可选预算守卫，并提供 agent 可自行调用的 ledger_query 工具。",
         "url": "https://github.com/lingda-ai/dsh-plugin-ledger",
         "page": "https://awesome-dsh-plugin.com/p/lingda-ai/dsh-plugin-ledger/"
+      },
+      {
+        "name": "dsh-hxm-bdmx",
+        "owner": "JayceHuang",
+        "added": "2026-12-11",
+        "stars": 23,
+        "downloads": 2297,
+        "category": "model",
+        "summary_zh": "在电脑上跑本地大模型的 DSH 插件：按你电脑的内存和显卡推荐跑得动的模型（千问 4、千问 3.5 等），一键下载、启动并接入 DSH，对话在本机完成，不花 token 费。从魔搭下载，支持断点续传…",
+        "url": "https://github.com/JayceHuang/dsh-hxm-bdmx",
+        "page": "https://awesome-dsh-plugin.com/p/JayceHuang/dsh-hxm-bdmx/"
+      },
+      {
+        "name": "dsh-swarm-board",
+        "owner": "ionaryu",
+        "added": "2026-12-12",
+        "stars": 1,
+        "downloads": 6039,
+        "category": "workflow",
+        "summary_zh": "给 DeepSeek Harness 加上 /swarm 命令与实时 Swarm 面板：协调者把任务拆给具名成员，成员各自跑在独立子会话里，通过一块共享留言板以 @名字 互相唤醒；默认随每个 swa…",
+        "url": "https://github.com/ionaryu/dsh-swarm-board",
+        "page": "https://awesome-dsh-plugin.com/p/ionaryu/dsh-swarm-board/"
       }
     ]
   },
@@ -210,7 +210,7 @@
     "repos": [
       {
         "name": "deepseek-harness",
-        "stars": 295331,
+        "stars": 295548,
         "default_branch": "master",
         "pushed_at": "2026-12-14T08:37:38Z",
         "default_branch_commit_at": "2026-12-14T07:48:01Z",
@@ -220,7 +220,7 @@
       },
       {
         "name": "DeepEP",
-        "stars": 10518,
+        "stars": 10519,
         "default_branch": "main",
         "pushed_at": "2026-12-14T05:49:25Z",
         "default_branch_commit_at": "2026-12-14T05:40:35Z",
@@ -230,7 +230,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28062,
+        "stars": 28079,
         "default_branch": "main",
         "pushed_at": "2026-12-12T18:50:26Z",
         "default_branch_commit_at": "2026-12-12T18:49:36Z",
@@ -240,7 +240,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13364,
+        "stars": 13366,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -260,7 +260,7 @@
       },
       {
         "name": "3FS",
-        "stars": 10560,
+        "stars": 10561,
         "default_branch": "main",
         "pushed_at": "2026-11-28T08:23:35Z",
         "default_branch_commit_at": "2026-11-28T08:23:35Z",
@@ -270,7 +270,7 @@
       },
       {
         "name": "TileKernels",
-        "stars": 2123,
+        "stars": 2125,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:19:50Z",
         "default_branch_commit_at": "2026-11-27T09:19:50Z",
@@ -280,7 +280,7 @@
       },
       {
         "name": "DeepJIT",
-        "stars": 496,
+        "stars": 497,
         "default_branch": "main",
         "pushed_at": "2026-12-05T21:32:00Z",
         "default_branch_commit_at": "2026-11-24T05:13:08Z",
