@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-16T19:56:16+08:00",
+  "updated_at": "2026-12-17T04:26:03+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 295865,
+    "github_stars": 296042,
     "npm_latest": "0.3.0-rc.3",
     "npm_latest_at": "2026-12-16T08:47:19.301Z",
     "npm_alpha": "0.3.0-alpha.1",
@@ -82,55 +82,55 @@
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-15",
-    "total_count": 15841,
+    "updated": "2026-12-16",
+    "total_count": 15930,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3142
+        "count": 3167
       },
       {
         "category": "tools",
-        "count": 2340
+        "count": 2351
       },
       {
         "category": "session",
-        "count": 1246
+        "count": 1258
       },
       {
         "category": "workflow",
-        "count": 1028
+        "count": 1034
       },
       {
         "category": "dev",
-        "count": 851
+        "count": 854
       },
       {
         "category": "usage",
-        "count": 833
+        "count": 839
       }
     ],
     "daily_added_7d": {
       "dates": [
-        "2026-12-09",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16"
       ],
       "counts": [
-        87,
         110,
         64,
         77,
         114,
         150,
-        128
+        127,
+        90
       ],
-      "sum_7d": 730,
-      "avg_7d": 104,
+      "sum_7d": 732,
+      "avg_7d": 105,
       "peak": {
         "date": "2026-12-14",
         "count": 150
@@ -171,15 +171,15 @@
         "page": "https://awesome-dsh-plugin.com/p/kanghelyu/dsh-deepseek-flow/"
       },
       {
-        "name": "dsh-plugin-ledger",
-        "owner": "lingda-ai",
-        "added": "2026-12-09",
-        "stars": 0,
-        "downloads": 8721,
-        "category": "usage",
-        "summary_zh": "右侧栏会话成本账本，按轮显示 token、费用与缓存命中率，带可选预算守卫，并提供 agent 可自行调用的 ledger_query 工具。",
-        "url": "https://github.com/lingda-ai/dsh-plugin-ledger",
-        "page": "https://awesome-dsh-plugin.com/p/lingda-ai/dsh-plugin-ledger/"
+        "name": "dsh-remote-keymap",
+        "owner": "tonyli7762",
+        "added": "2026-12-11",
+        "stars": 2,
+        "downloads": 8398,
+        "category": "remote",
+        "summary_zh": "谷歌遥控器智能体语音输入，网页端和桌面端都能用：把谷歌遥控器按键绑成说话、发送、换行、删字 / 删词、翻消息等 15 个动作，每个键都可以自己改；插件本体 Linux / Windows / mac…",
+        "url": "https://github.com/tonyli7762/dsh-remote-keymap",
+        "page": "https://awesome-dsh-plugin.com/p/tonyli7762/dsh-remote-keymap/"
       },
       {
         "name": "Embedded-programming",
@@ -193,15 +193,15 @@
         "page": "https://awesome-dsh-plugin.com/p/wdcjx/Embedded-programming/"
       },
       {
-        "name": "dsh-remote-keymap",
-        "owner": "tonyli7762",
-        "added": "2026-12-11",
-        "stars": 2,
-        "downloads": 8398,
-        "category": "remote",
-        "summary_zh": "谷歌遥控器智能体语音输入，网页端和桌面端都能用：把谷歌遥控器按键绑成说话、发送、换行、删字 / 删词、翻消息等 15 个动作，每个键都可以自己改；插件本体 Linux / Windows / mac…",
-        "url": "https://github.com/tonyli7762/dsh-remote-keymap",
-        "page": "https://awesome-dsh-plugin.com/p/tonyli7762/dsh-remote-keymap/"
+        "name": "dsh-swarm-board",
+        "owner": "ionaryu",
+        "added": "2026-12-12",
+        "stars": 1,
+        "downloads": 6394,
+        "category": "workflow",
+        "summary_zh": "给 DeepSeek Harness 加上 /swarm 命令与实时 Swarm 面板：协调者把任务拆给具名成员，成员各自跑在独立子会话里，通过一块共享留言板以 @名字 互相唤醒；默认随每个 swa…",
+        "url": "https://github.com/ionaryu/dsh-swarm-board",
+        "page": "https://awesome-dsh-plugin.com/p/ionaryu/dsh-swarm-board/"
       }
     ]
   },
@@ -210,7 +210,7 @@
     "repos": [
       {
         "name": "deepseek-harness",
-        "stars": 295865,
+        "stars": 296042,
         "default_branch": "master",
         "pushed_at": "2026-12-16T08:21:56Z",
         "default_branch_commit_at": "2026-12-16T07:47:33Z",
@@ -220,7 +220,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28098,
+        "stars": 28104,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -240,7 +240,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13368,
+        "stars": 13367,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "dsh-libreoffice-kit",
-        "stars": 250,
+        "stars": 251,
         "default_branch": "master",
         "pushed_at": "2026-12-01T06:44:31Z",
         "default_branch_commit_at": "2026-12-01T05:06:16Z",
@@ -260,7 +260,7 @@
       },
       {
         "name": "3FS",
-        "stars": 10563,
+        "stars": 10564,
         "default_branch": "main",
         "pushed_at": "2026-11-28T08:23:35Z",
         "default_branch_commit_at": "2026-11-28T08:23:35Z",
