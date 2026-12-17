@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-17T14:39:11+08:00",
+  "updated_at": "2026-12-18T01:20:56+08:00",
   "source_status": {
     "awesome_dsh": {
       "ok": true,
@@ -83,7 +83,7 @@
         "owner": "Dataojitori",
         "added": "2026-12-10",
         "stars": 279,
-        "downloads": 1883,
+        "downloads": 2124,
         "category": "memory",
         "summary_zh": "给智能体的长期记忆：本地知识图谱，通过 horon 工具读写；钩子在记录过的情境出现时注入提醒或拦下工具调用。首次加载用 uv 自动配好 Python 环境，并带设置页，可选填云端 key。",
         "url": "https://github.com/Dataojitori/horon",
@@ -94,7 +94,7 @@
         "owner": "dafeiyu-dev-coder",
         "added": "2026-12-10",
         "stars": 0,
-        "downloads": 19722,
+        "downloads": 20617,
         "category": "session",
         "summary_zh": "定时删除已归档的 DSH 会话：每 10 分钟检查归档集合，过期后删会话目录、清归档注册表与投影缓存，并收走空分组。支持 dryRun 与 24 小时后悔期，绝不碰活跃或未归档会话。面板 HTTP…",
         "url": "https://github.com/dafeiyu-dev-coder/dsh-auto-archive-cleaner",
@@ -104,23 +104,23 @@
         "name": "dsh-deepseek-flow",
         "owner": "kanghelyu",
         "added": "2026-12-14",
-        "stars": 107,
-        "downloads": 802,
+        "stars": 111,
+        "downloads": 816,
         "category": "workflow",
         "summary_zh": "DeepSeek Harness 的可视化 Markdown 工作流编辑器：Markdown 直接驱动执行，自动创建带路由门、基准门的真正 DSF-* Skill，支持实时步骤追踪、内置 RSI 自…",
         "url": "https://github.com/kanghelyu/dsh-deepseek-flow",
         "page": "https://awesome-dsh-plugin.com/p/kanghelyu/dsh-deepseek-flow/"
       },
       {
-        "name": "dsh-remote-keymap",
-        "owner": "tonyli7762",
-        "added": "2026-12-11",
-        "stars": 2,
-        "downloads": 8398,
-        "category": "remote",
-        "summary_zh": "谷歌遥控器智能体语音输入，网页端和桌面端都能用：把谷歌遥控器按键绑成说话、发送、换行、删字 / 删词、翻消息等 15 个动作，每个键都可以自己改；插件本体 Linux / Windows / mac…",
-        "url": "https://github.com/tonyli7762/dsh-remote-keymap",
-        "page": "https://awesome-dsh-plugin.com/p/tonyli7762/dsh-remote-keymap/"
+        "name": "dsh-neartoken",
+        "owner": "HuanLinOTO",
+        "added": "2026-12-15",
+        "stars": 3,
+        "downloads": 11900,
+        "category": "model",
+        "summary_zh": "将 New API 站点接入 DSH 作为模型供应商，支持设备授权登录、按渠道分组的三级模型选择器、模型白名单及生图工具。",
+        "url": "https://github.com/HuanLinOTO/dsh-neartoken",
+        "page": "https://awesome-dsh-plugin.com/p/HuanLinOTO/dsh-neartoken/"
       },
       {
         "name": "Embedded-programming",
@@ -134,27 +134,35 @@
         "page": "https://awesome-dsh-plugin.com/p/wdcjx/Embedded-programming/"
       },
       {
-        "name": "dsh-swarm-board",
-        "owner": "ionaryu",
-        "added": "2026-12-12",
-        "stars": 1,
-        "downloads": 6394,
-        "category": "workflow",
-        "summary_zh": "给 DeepSeek Harness 加上 /swarm 命令与实时 Swarm 面板：协调者把任务拆给具名成员，成员各自跑在独立子会话里，通过一块共享留言板以 @名字 互相唤醒；默认随每个 swa…",
-        "url": "https://github.com/ionaryu/dsh-swarm-board",
-        "page": "https://awesome-dsh-plugin.com/p/ionaryu/dsh-swarm-board/"
+        "name": "dsh-remote-keymap",
+        "owner": "tonyli7762",
+        "added": "2026-12-11",
+        "stars": 2,
+        "downloads": 8815,
+        "category": "remote",
+        "summary_zh": "谷歌遥控器智能体语音输入，网页端和桌面端都能用：把谷歌遥控器按键绑成说话、发送、换行、删字 / 删词、翻消息等 15 个动作，每个键都可以自己改；插件本体 Linux / Windows / mac…",
+        "url": "https://github.com/tonyli7762/dsh-remote-keymap",
+        "page": "https://awesome-dsh-plugin.com/p/tonyli7762/dsh-remote-keymap/"
       }
     ]
   },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 296294,
+    "github_stars": 296596,
     "npm_latest": "0.3.0-rc.3",
     "npm_latest_at": "2026-12-16T08:47:19.301Z",
     "npm_alpha": "0.3.0-alpha.1",
     "npm_alpha_at": "2026-12-11T14:07:07.898Z",
     "releases": [
+      {
+        "tag": "dsh-v0.3.0-rc.4",
+        "name": "v0.3.0-rc.4",
+        "published_at": "2026-12-17T11:51:53Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4",
+        "summary": "[中文](#cn-v0.3.0-rc.4) | [English](#en-v0.3.0-rc.4)"
+      },
       {
         "tag": "dsh-v0.3.0-rc.3",
         "name": "v0.3.0-rc.3",
@@ -194,14 +202,6 @@
         "prerelease": true,
         "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
         "summary": "[中文](#cn-v0.2.3-alpha.4) | [English](#en-v0.2.3-alpha.4)"
-      },
-      {
-        "tag": "dsh-v0.2.3-alpha.3",
-        "name": "v0.2.3-alpha.3",
-        "published_at": "2026-11-28T12:36:49Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
-        "summary": "[中文](#cn-v0.2.3-alpha.3) | [English](#en-v0.2.3-alpha.3)"
       }
     ]
   },
@@ -210,17 +210,17 @@
     "repos": [
       {
         "name": "deepseek-harness",
-        "stars": 296294,
+        "stars": 296596,
         "default_branch": "master",
-        "pushed_at": "2026-12-16T08:21:56Z",
-        "default_branch_commit_at": "2026-12-16T07:47:33Z",
-        "commit_message": "Merge pull request #10654 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.3-to-master",
-        "commit_sha": "d87fa15",
+        "pushed_at": "2026-12-17T11:51:47Z",
+        "default_branch_commit_at": "2026-12-17T11:31:37Z",
+        "commit_message": "Merge pull request #10732 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.4-to-master",
+        "commit_sha": "9e7a095",
         "is_ref_only_push": false
       },
       {
         "name": "DeepInfer",
-        "stars": 28111,
+        "stars": 28127,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -230,7 +230,7 @@
       },
       {
         "name": "DeepEP",
-        "stars": 10520,
+        "stars": 10522,
         "default_branch": "main",
         "pushed_at": "2026-12-14T05:49:25Z",
         "default_branch_commit_at": "2026-12-14T05:40:35Z",
@@ -240,7 +240,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13368,
+        "stars": 13369,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -260,7 +260,7 @@
       },
       {
         "name": "3FS",
-        "stars": 10563,
+        "stars": 10564,
         "default_branch": "main",
         "pushed_at": "2026-11-28T08:23:35Z",
         "default_branch_commit_at": "2026-11-28T08:23:35Z",
@@ -280,7 +280,7 @@
       },
       {
         "name": "DeepJIT",
-        "stars": 497,
+        "stars": 498,
         "default_branch": "main",
         "pushed_at": "2026-12-05T21:32:00Z",
         "default_branch_commit_at": "2026-11-24T05:13:08Z",
