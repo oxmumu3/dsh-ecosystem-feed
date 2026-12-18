@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-18T13:56:01+08:00",
+  "updated_at": "2026-12-19T00:56:39+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -24,9 +24,9 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 296865,
-    "npm_latest": "0.3.0-rc.3",
-    "npm_latest_at": "2026-12-16T08:47:19.301Z",
+    "github_stars": 297145,
+    "npm_latest": "0.3.0-rc.4",
+    "npm_latest_at": "2026-12-17T12:17:16.542Z",
     "npm_alpha": "0.3.0-alpha.1",
     "npm_alpha_at": "2026-12-11T14:07:07.898Z",
     "releases": [
@@ -138,70 +138,70 @@
     },
     "rising_standalone_7d": [
       {
-        "name": "dsh-deepseek-flow",
-        "owner": "kanghelyu",
-        "added": "2026-12-14",
-        "stars": 111,
-        "downloads": 816,
-        "category": "workflow",
-        "summary_zh": "DeepSeek Harness 的可视化 Markdown 工作流编辑器：Markdown 直接驱动执行，自动创建带路由门、基准门的真正 DSF-* Skill，支持实时步骤追踪、内置 RSI——…",
-        "url": "https://github.com/kanghelyu/dsh-deepseek-flow",
-        "page": "https://awesome-dsh-plugin.com/p/kanghelyu/dsh-deepseek-flow/"
+        "name": "oneclickvirt",
+        "owner": "oneclickvirt",
+        "added": "2026-12-17",
+        "stars": 390,
+        "downloads": 1570,
+        "category": "remote",
+        "summary_zh": "在 DSH 会话里管理 OneClickVirt 的虚拟机、容器与节点：跨 Proxmox VE、LXD、Incus、Docker、Podman、Containerd、QEMU 与 KubeVirt…",
+        "url": "https://github.com/oneclickvirt/oneclickvirt",
+        "page": "https://awesome-dsh-plugin.com/p/oneclickvirt/oneclickvirt/"
       },
       {
         "name": "dsh-neartoken",
         "owner": "HuanLinOTO",
         "added": "2026-12-15",
-        "stars": 3,
-        "downloads": 11900,
+        "stars": 4,
+        "downloads": 12012,
         "category": "model",
         "summary_zh": "将 New API 站点接入 DSH 作为模型供应商，支持设备授权登录、按渠道分组的三级模型选择器、模型白名单及生图工具。",
         "url": "https://github.com/HuanLinOTO/dsh-neartoken",
         "page": "https://awesome-dsh-plugin.com/p/HuanLinOTO/dsh-neartoken/"
       },
       {
-        "name": "Embedded-programming",
-        "owner": "wdcjx",
-        "added": "2026-12-15",
-        "stars": 90,
+        "name": "Intent-Router",
+        "owner": "angel291592",
+        "added": "2026-12-17",
+        "stars": 120,
         "downloads": null,
-        "category": "skill",
-        "summary_zh": "面向编码代理的 STM32 固件技能：SPL/HAL × 裸机/FreeRTOS 四轨代码生成，带引脚分配表、接线表、静态纪律检查器，53 篇领域文档与 114 条实测坑。",
-        "url": "https://github.com/wdcjx/Embedded-programming",
-        "page": "https://awesome-dsh-plugin.com/p/wdcjx/Embedded-programming/"
+        "category": "session",
+        "summary_zh": "在长对话中看清并修正 AI 对任务的理解，再用同一份意图核对交付。",
+        "url": "https://github.com/angel291592/Intent-Router",
+        "page": "https://awesome-dsh-plugin.com/p/angel291592/Intent-Router/"
       },
       {
         "name": "dsh-remote-keymap",
         "owner": "tonyli7762",
         "added": "2026-12-11",
         "stars": 2,
-        "downloads": 8815,
+        "downloads": 8989,
         "category": "remote",
         "summary_zh": "谷歌遥控器智能体语音输入，网页端和桌面端都能用：把谷歌遥控器按键绑成说话、发送、换行、删字 / 删词、翻消息等 15 个动作，每个键都可以自己改；插件本体 Linux / Windows / mac…",
         "url": "https://github.com/tonyli7762/dsh-remote-keymap",
         "page": "https://awesome-dsh-plugin.com/p/tonyli7762/dsh-remote-keymap/"
       },
       {
-        "name": "ai-fiction-writer",
-        "owner": "Wooooooooood",
-        "added": "2026-12-15",
-        "stars": 87,
-        "downloads": null,
+        "name": "dsh-deepseek-flow",
+        "owner": "kanghelyu",
+        "added": "2026-12-14",
+        "stars": 112,
+        "downloads": 823,
         "category": "workflow",
-        "summary_zh": "AI 小说创作助手是面向长篇小说的 DeepSeek Harness 插件：注册十个 Skill，覆盖扫榜拆文、大纲、角色、知识库、世界构建、逻辑预防、进度、正文、去 AI 味与多视角审稿；正文动笔…",
-        "url": "https://github.com/Wooooooooood/ai-fiction-writer",
-        "page": "https://awesome-dsh-plugin.com/p/Wooooooooood/ai-fiction-writer/"
+        "summary_zh": "DeepSeek Harness 的可视化 Markdown 工作流编辑器：Markdown 直接驱动执行，自动创建带路由门、基准门的真正 DSF-* Skill，支持实时步骤追踪、内置 RSI——…",
+        "url": "https://github.com/kanghelyu/dsh-deepseek-flow",
+        "page": "https://awesome-dsh-plugin.com/p/kanghelyu/dsh-deepseek-flow/"
       },
       {
-        "name": "dsh-swarm-board",
-        "owner": "ionaryu",
+        "name": "dsh-api",
+        "owner": "pscly",
         "added": "2026-12-12",
-        "stars": 2,
-        "downloads": 6738,
-        "category": "workflow",
-        "summary_zh": "给 DeepSeek Harness 加上 /swarm 命令与实时 Swarm 面板：协调者把任务拆给具名成员，成员各自跑在独立子会话里，通过一块共享留言板以 @名字 互相唤醒；默认随每个 swa…",
-        "url": "https://github.com/ionaryu/dsh-swarm-board",
-        "page": "https://awesome-dsh-plugin.com/p/ionaryu/dsh-swarm-board/"
+        "stars": 17,
+        "downloads": 7501,
+        "category": "model",
+        "summary_zh": "AI 网关：一次站点登录就把任意 New API（new-api / newapi）中转站接成 DSH 的原生模型入口，自动签发可用令牌、同步模型与单价和上下文窗口，额度、用量、充值、诊断同屏。搜索…",
+        "url": "https://github.com/pscly/dsh-api",
+        "page": "https://awesome-dsh-plugin.com/p/pscly/dsh-api/"
       }
     ]
   },
@@ -209,8 +209,28 @@
     "org": "deepseek-ai",
     "repos": [
       {
+        "name": "3FS",
+        "stars": 10725,
+        "default_branch": "vnext",
+        "pushed_at": "2026-12-18T15:43:30Z",
+        "default_branch_commit_at": "2026-12-18T15:43:30Z",
+        "commit_message": "docs(webui): link RapiDoc to rapidocui.com, its current site",
+        "commit_sha": "690c46a",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepJIT",
+        "stars": 499,
+        "default_branch": "main",
+        "pushed_at": "2026-12-18T15:26:43Z",
+        "default_branch_commit_at": "2026-12-18T15:26:43Z",
+        "commit_message": "Preserve AICPU kernel symbol names in profiler traces (#60)",
+        "commit_sha": "735b46b",
+        "is_ref_only_push": false
+      },
+      {
         "name": "deepseek-harness",
-        "stars": 296865,
+        "stars": 297145,
         "default_branch": "master",
         "pushed_at": "2026-12-17T11:51:47Z",
         "default_branch_commit_at": "2026-12-17T11:31:37Z",
@@ -220,7 +240,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28136,
+        "stars": 28150,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -230,7 +250,7 @@
       },
       {
         "name": "DeepEP",
-        "stars": 10525,
+        "stars": 10530,
         "default_branch": "main",
         "pushed_at": "2026-12-14T05:49:25Z",
         "default_branch_commit_at": "2026-12-14T05:40:35Z",
@@ -240,7 +260,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13371,
+        "stars": 13373,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -259,34 +279,14 @@
         "is_ref_only_push": false
       },
       {
-        "name": "3FS",
-        "stars": 10564,
-        "default_branch": "main",
-        "pushed_at": "2026-12-18T03:48:43Z",
-        "default_branch_commit_at": "2026-11-28T08:23:35Z",
-        "commit_message": "fix(chunk_engine): size syncing overwrites by payload length and zero-pad aligned tails (#468)",
-        "commit_sha": "e23f2af",
-        "is_ref_only_push": true
-      },
-      {
         "name": "TileKernels",
-        "stars": 2126,
+        "stars": 2127,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:19:50Z",
         "default_branch_commit_at": "2026-11-27T09:19:50Z",
         "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
         "commit_sha": "370fc7f",
         "is_ref_only_push": false
-      },
-      {
-        "name": "DeepJIT",
-        "stars": 498,
-        "default_branch": "main",
-        "pushed_at": "2026-12-05T21:32:00Z",
-        "default_branch_commit_at": "2026-11-24T05:13:08Z",
-        "commit_message": "Migrate Ascend stream query to PyTorch 2.13+ stable ABI (#53)",
-        "commit_sha": "c1d103f",
-        "is_ref_only_push": true
       }
     ]
   },
