@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-19T00:56:39+08:00",
+  "updated_at": "2026-12-19T13:45:02+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -12,11 +12,11 @@
       "ok": true,
       "fallbackUsed": false
     },
-    "deepseek_opensource": {
+    "deepseek_official": {
       "ok": true,
       "fallbackUsed": false
     },
-    "deepseek_official": {
+    "deepseek_opensource": {
       "ok": true,
       "fallbackUsed": false
     }
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 297145,
+    "github_stars": 297314,
     "npm_latest": "0.3.0-rc.4",
     "npm_latest_at": "2026-12-17T12:17:16.542Z",
     "npm_alpha": "0.3.0-alpha.1",
@@ -82,58 +82,58 @@
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-17",
-    "total_count": 16186,
+    "updated": "2026-12-18",
+    "total_count": 16390,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3231
+        "count": 3274
       },
       {
         "category": "tools",
-        "count": 2383
+        "count": 2408
       },
       {
         "category": "session",
-        "count": 1273
+        "count": 1293
       },
       {
         "category": "workflow",
-        "count": 1055
+        "count": 1074
       },
       {
         "category": "dev",
-        "count": 868
+        "count": 886
       },
       {
         "category": "usage",
-        "count": 848
+        "count": 854
       }
     ],
     "daily_added_7d": {
       "dates": [
-        "2026-12-11",
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "counts": [
-        72,
         77,
         114,
         149,
-        128,
-        180,
-        173
+        127,
+        181,
+        171,
+        209
       ],
-      "sum_7d": 893,
-      "avg_7d": 128,
+      "sum_7d": 1028,
+      "avg_7d": 147,
       "peak": {
-        "date": "2026-12-16",
-        "count": 180
+        "date": "2026-12-18",
+        "count": 209
       }
     },
     "rising_standalone_7d": [
@@ -160,28 +160,6 @@
         "page": "https://awesome-dsh-plugin.com/p/HuanLinOTO/dsh-neartoken/"
       },
       {
-        "name": "Intent-Router",
-        "owner": "angel291592",
-        "added": "2026-12-17",
-        "stars": 120,
-        "downloads": null,
-        "category": "session",
-        "summary_zh": "在长对话中看清并修正 AI 对任务的理解，再用同一份意图核对交付。",
-        "url": "https://github.com/angel291592/Intent-Router",
-        "page": "https://awesome-dsh-plugin.com/p/angel291592/Intent-Router/"
-      },
-      {
-        "name": "dsh-remote-keymap",
-        "owner": "tonyli7762",
-        "added": "2026-12-11",
-        "stars": 2,
-        "downloads": 8989,
-        "category": "remote",
-        "summary_zh": "谷歌遥控器智能体语音输入，网页端和桌面端都能用：把谷歌遥控器按键绑成说话、发送、换行、删字 / 删词、翻消息等 15 个动作，每个键都可以自己改；插件本体 Linux / Windows / mac…",
-        "url": "https://github.com/tonyli7762/dsh-remote-keymap",
-        "page": "https://awesome-dsh-plugin.com/p/tonyli7762/dsh-remote-keymap/"
-      },
-      {
         "name": "dsh-deepseek-flow",
         "owner": "kanghelyu",
         "added": "2026-12-14",
@@ -202,91 +180,28 @@
         "summary_zh": "AI 网关：一次站点登录就把任意 New API（new-api / newapi）中转站接成 DSH 的原生模型入口，自动签发可用令牌、同步模型与单价和上下文窗口，额度、用量、充值、诊断同屏。搜索…",
         "url": "https://github.com/pscly/dsh-api",
         "page": "https://awesome-dsh-plugin.com/p/pscly/dsh-api/"
-      }
-    ]
-  },
-  "deepseek_opensource": {
-    "org": "deepseek-ai",
-    "repos": [
-      {
-        "name": "3FS",
-        "stars": 10725,
-        "default_branch": "vnext",
-        "pushed_at": "2026-12-18T15:43:30Z",
-        "default_branch_commit_at": "2026-12-18T15:43:30Z",
-        "commit_message": "docs(webui): link RapiDoc to rapidocui.com, its current site",
-        "commit_sha": "690c46a",
-        "is_ref_only_push": false
       },
       {
-        "name": "DeepJIT",
-        "stars": 499,
-        "default_branch": "main",
-        "pushed_at": "2026-12-18T15:26:43Z",
-        "default_branch_commit_at": "2026-12-18T15:26:43Z",
-        "commit_message": "Preserve AICPU kernel symbol names in profiler traces (#60)",
-        "commit_sha": "735b46b",
-        "is_ref_only_push": false
+        "name": "Embedded-programming",
+        "owner": "wdcjx",
+        "added": "2026-12-15",
+        "stars": 91,
+        "downloads": null,
+        "category": "skill",
+        "summary_zh": "面向编码代理的 STM32 固件技能：SPL/HAL × 裸机/FreeRTOS 四轨代码生成，带引脚分配表、接线表、静态纪律检查器，53 篇领域文档与 114 条实测坑。",
+        "url": "https://github.com/wdcjx/Embedded-programming",
+        "page": "https://awesome-dsh-plugin.com/p/wdcjx/Embedded-programming/"
       },
       {
-        "name": "deepseek-harness",
-        "stars": 297145,
-        "default_branch": "master",
-        "pushed_at": "2026-12-17T11:51:47Z",
-        "default_branch_commit_at": "2026-12-17T11:31:37Z",
-        "commit_message": "Merge pull request #10732 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.4-to-master",
-        "commit_sha": "9e7a095",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepInfer",
-        "stars": 28150,
-        "default_branch": "main",
-        "pushed_at": "2026-12-16T04:18:04Z",
-        "default_branch_commit_at": "2026-12-16T04:16:08Z",
-        "commit_message": "fix(sampler): fall back to EOS for fully masked logits",
-        "commit_sha": "cdd32f0",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepEP",
-        "stars": 10530,
-        "default_branch": "main",
-        "pushed_at": "2026-12-14T05:49:25Z",
-        "default_branch_commit_at": "2026-12-14T05:40:35Z",
-        "commit_message": "Split signal and data NCCL windows (#863)",
-        "commit_sha": "009ee50",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "FlashMLA",
-        "stars": 13373,
-        "default_branch": "main",
-        "pushed_at": "2026-12-02T08:27:58Z",
-        "default_branch_commit_at": "2026-12-02T08:27:57Z",
-        "commit_message": "Fix the Ascend sparse prefill when topk_length is 0 (#258)",
-        "commit_sha": "98cea92",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "dsh-libreoffice-kit",
-        "stars": 251,
-        "default_branch": "master",
-        "pushed_at": "2026-12-01T06:44:31Z",
-        "default_branch_commit_at": "2026-12-01T05:06:16Z",
-        "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
-        "commit_sha": "103dba4",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "TileKernels",
-        "stars": 2127,
-        "default_branch": "main",
-        "pushed_at": "2026-11-27T09:19:50Z",
-        "default_branch_commit_at": "2026-11-27T09:19:50Z",
-        "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
-        "commit_sha": "370fc7f",
-        "is_ref_only_push": false
+        "name": "dsh-swarm-board",
+        "owner": "ionaryu",
+        "added": "2026-12-12",
+        "stars": 3,
+        "downloads": 7065,
+        "category": "workflow",
+        "summary_zh": "给 DeepSeek Harness 加上 /swarm 命令与实时 Swarm 面板：协调者把任务拆给具名成员，成员各自跑在独立子会话里，通过一块共享留言板以 @名字 互相唤醒；默认随每个 swa…",
+        "url": "https://github.com/ionaryu/dsh-swarm-board",
+        "page": "https://awesome-dsh-plugin.com/p/ionaryu/dsh-swarm-board/"
       }
     ]
   },
@@ -338,6 +253,91 @@
       {
         "title": "DeepSeek R1",
         "url": "https://www.deepseek.com/news/r1-0528/"
+      }
+    ]
+  },
+  "deepseek_opensource": {
+    "org": "deepseek-ai",
+    "repos": [
+      {
+        "name": "3FS",
+        "stars": 10808,
+        "default_branch": "vnext",
+        "pushed_at": "2026-12-18T15:43:30Z",
+        "default_branch_commit_at": "2026-12-18T15:43:30Z",
+        "commit_message": "docs(webui): link RapiDoc to rapidocui.com, its current site",
+        "commit_sha": "690c46a",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepJIT",
+        "stars": 499,
+        "default_branch": "main",
+        "pushed_at": "2026-12-18T15:26:43Z",
+        "default_branch_commit_at": "2026-12-18T15:26:43Z",
+        "commit_message": "Preserve AICPU kernel symbol names in profiler traces (#60)",
+        "commit_sha": "735b46b",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "deepseek-harness",
+        "stars": 297314,
+        "default_branch": "master",
+        "pushed_at": "2026-12-17T11:51:47Z",
+        "default_branch_commit_at": "2026-12-17T11:31:37Z",
+        "commit_message": "Merge pull request #10732 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.4-to-master",
+        "commit_sha": "9e7a095",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepInfer",
+        "stars": 28152,
+        "default_branch": "main",
+        "pushed_at": "2026-12-16T04:18:04Z",
+        "default_branch_commit_at": "2026-12-16T04:16:08Z",
+        "commit_message": "fix(sampler): fall back to EOS for fully masked logits",
+        "commit_sha": "cdd32f0",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepEP",
+        "stars": 10531,
+        "default_branch": "main",
+        "pushed_at": "2026-12-14T05:49:25Z",
+        "default_branch_commit_at": "2026-12-14T05:40:35Z",
+        "commit_message": "Split signal and data NCCL windows (#863)",
+        "commit_sha": "009ee50",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "FlashMLA",
+        "stars": 13375,
+        "default_branch": "main",
+        "pushed_at": "2026-12-02T08:27:58Z",
+        "default_branch_commit_at": "2026-12-02T08:27:57Z",
+        "commit_message": "Fix the Ascend sparse prefill when topk_length is 0 (#258)",
+        "commit_sha": "98cea92",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "dsh-libreoffice-kit",
+        "stars": 251,
+        "default_branch": "master",
+        "pushed_at": "2026-12-01T06:44:31Z",
+        "default_branch_commit_at": "2026-12-01T05:06:16Z",
+        "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
+        "commit_sha": "103dba4",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "TileKernels",
+        "stars": 2127,
+        "default_branch": "main",
+        "pushed_at": "2026-11-27T09:19:50Z",
+        "default_branch_commit_at": "2026-11-27T09:19:50Z",
+        "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
+        "commit_sha": "370fc7f",
+        "is_ref_only_push": false
       }
     ]
   }
