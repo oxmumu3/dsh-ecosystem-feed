@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-19T13:45:02+08:00",
+  "updated_at": "2026-12-20T00:04:31+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -12,11 +12,11 @@
       "ok": true,
       "fallbackUsed": false
     },
-    "deepseek_official": {
+    "deepseek_opensource": {
       "ok": true,
       "fallbackUsed": false
     },
-    "deepseek_opensource": {
+    "deepseek_official": {
       "ok": true,
       "fallbackUsed": false
     }
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 297314,
+    "github_stars": 297502,
     "npm_latest": "0.3.0-rc.4",
     "npm_latest_at": "2026-12-17T12:17:16.542Z",
     "npm_alpha": "0.3.0-alpha.1",
@@ -141,8 +141,8 @@
         "name": "oneclickvirt",
         "owner": "oneclickvirt",
         "added": "2026-12-17",
-        "stars": 390,
-        "downloads": 1570,
+        "stars": 391,
+        "downloads": 1615,
         "category": "remote",
         "summary_zh": "在 DSH 会话里管理 OneClickVirt 的虚拟机、容器与节点：跨 Proxmox VE、LXD、Incus、Docker、Podman、Containerd、QEMU 与 KubeVirt…",
         "url": "https://github.com/oneclickvirt/oneclickvirt",
@@ -153,18 +153,40 @@
         "owner": "HuanLinOTO",
         "added": "2026-12-15",
         "stars": 4,
-        "downloads": 12012,
+        "downloads": 12507,
         "category": "model",
         "summary_zh": "将 New API 站点接入 DSH 作为模型供应商，支持设备授权登录、按渠道分组的三级模型选择器、模型白名单及生图工具。",
         "url": "https://github.com/HuanLinOTO/dsh-neartoken",
         "page": "https://awesome-dsh-plugin.com/p/HuanLinOTO/dsh-neartoken/"
       },
       {
+        "name": "dsh-myintent",
+        "owner": "angel291592",
+        "added": "2026-12-18",
+        "stars": 121,
+        "downloads": null,
+        "category": "session",
+        "summary_zh": "在长对话中看清并修正 AI 对任务的理解，再用同一份意图核对交付。",
+        "url": "https://github.com/angel291592/dsh-myintent",
+        "page": "https://awesome-dsh-plugin.com/p/angel291592/dsh-myintent/"
+      },
+      {
+        "name": "dsh-cog-runtime",
+        "owner": "ruilens",
+        "added": "2026-12-14",
+        "stars": 0,
+        "downloads": 8060,
+        "category": "agi",
+        "summary_zh": "在工作区记录任务依赖、证据和决策，标记任务完成前会核对文件或在本机执行验证命令。",
+        "url": "https://github.com/ruilens/dsh-cog-runtime",
+        "page": "https://awesome-dsh-plugin.com/p/ruilens/dsh-cog-runtime/"
+      },
+      {
         "name": "dsh-deepseek-flow",
         "owner": "kanghelyu",
         "added": "2026-12-14",
         "stars": 112,
-        "downloads": 823,
+        "downloads": 840,
         "category": "workflow",
         "summary_zh": "DeepSeek Harness 的可视化 Markdown 工作流编辑器：Markdown 直接驱动执行，自动创建带路由门、基准门的真正 DSF-* Skill，支持实时步骤追踪、内置 RSI——…",
         "url": "https://github.com/kanghelyu/dsh-deepseek-flow",
@@ -175,33 +197,96 @@
         "owner": "pscly",
         "added": "2026-12-12",
         "stars": 17,
-        "downloads": 7501,
+        "downloads": 7914,
         "category": "model",
         "summary_zh": "AI 网关：一次站点登录就把任意 New API（new-api / newapi）中转站接成 DSH 的原生模型入口，自动签发可用令牌、同步模型与单价和上下文窗口，额度、用量、充值、诊断同屏。搜索…",
         "url": "https://github.com/pscly/dsh-api",
         "page": "https://awesome-dsh-plugin.com/p/pscly/dsh-api/"
+      }
+    ]
+  },
+  "deepseek_opensource": {
+    "org": "deepseek-ai",
+    "repos": [
+      {
+        "name": "3FS",
+        "stars": 10871,
+        "default_branch": "vnext",
+        "pushed_at": "2026-12-19T13:58:53Z",
+        "default_branch_commit_at": "2026-12-19T13:58:52Z",
+        "commit_message": "fix(storage): copy postResult.error() for each batchRead job (#490)",
+        "commit_sha": "1ef19c8",
+        "is_ref_only_push": false
       },
       {
-        "name": "Embedded-programming",
-        "owner": "wdcjx",
-        "added": "2026-12-15",
-        "stars": 91,
-        "downloads": null,
-        "category": "skill",
-        "summary_zh": "面向编码代理的 STM32 固件技能：SPL/HAL × 裸机/FreeRTOS 四轨代码生成，带引脚分配表、接线表、静态纪律检查器，53 篇领域文档与 114 条实测坑。",
-        "url": "https://github.com/wdcjx/Embedded-programming",
-        "page": "https://awesome-dsh-plugin.com/p/wdcjx/Embedded-programming/"
+        "name": "DeepJIT",
+        "stars": 500,
+        "default_branch": "main",
+        "pushed_at": "2026-12-18T15:26:43Z",
+        "default_branch_commit_at": "2026-12-18T15:26:43Z",
+        "commit_message": "Preserve AICPU kernel symbol names in profiler traces (#60)",
+        "commit_sha": "735b46b",
+        "is_ref_only_push": false
       },
       {
-        "name": "dsh-swarm-board",
-        "owner": "ionaryu",
-        "added": "2026-12-12",
-        "stars": 3,
-        "downloads": 7065,
-        "category": "workflow",
-        "summary_zh": "给 DeepSeek Harness 加上 /swarm 命令与实时 Swarm 面板：协调者把任务拆给具名成员，成员各自跑在独立子会话里，通过一块共享留言板以 @名字 互相唤醒；默认随每个 swa…",
-        "url": "https://github.com/ionaryu/dsh-swarm-board",
-        "page": "https://awesome-dsh-plugin.com/p/ionaryu/dsh-swarm-board/"
+        "name": "deepseek-harness",
+        "stars": 297502,
+        "default_branch": "master",
+        "pushed_at": "2026-12-17T11:51:47Z",
+        "default_branch_commit_at": "2026-12-17T11:31:37Z",
+        "commit_message": "Merge pull request #10732 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.4-to-master",
+        "commit_sha": "9e7a095",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepInfer",
+        "stars": 28156,
+        "default_branch": "main",
+        "pushed_at": "2026-12-16T04:18:04Z",
+        "default_branch_commit_at": "2026-12-16T04:16:08Z",
+        "commit_message": "fix(sampler): fall back to EOS for fully masked logits",
+        "commit_sha": "cdd32f0",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepEP",
+        "stars": 10531,
+        "default_branch": "main",
+        "pushed_at": "2026-12-14T05:49:25Z",
+        "default_branch_commit_at": "2026-12-14T05:40:35Z",
+        "commit_message": "Split signal and data NCCL windows (#863)",
+        "commit_sha": "009ee50",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "FlashMLA",
+        "stars": 13376,
+        "default_branch": "main",
+        "pushed_at": "2026-12-02T08:27:58Z",
+        "default_branch_commit_at": "2026-12-02T08:27:57Z",
+        "commit_message": "Fix the Ascend sparse prefill when topk_length is 0 (#258)",
+        "commit_sha": "98cea92",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "dsh-libreoffice-kit",
+        "stars": 251,
+        "default_branch": "master",
+        "pushed_at": "2026-12-01T06:44:31Z",
+        "default_branch_commit_at": "2026-12-01T05:06:16Z",
+        "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
+        "commit_sha": "103dba4",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "TileKernels",
+        "stars": 2127,
+        "default_branch": "main",
+        "pushed_at": "2026-11-27T09:19:50Z",
+        "default_branch_commit_at": "2026-11-27T09:19:50Z",
+        "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
+        "commit_sha": "370fc7f",
+        "is_ref_only_push": false
       }
     ]
   },
@@ -253,91 +338,6 @@
       {
         "title": "DeepSeek R1",
         "url": "https://www.deepseek.com/news/r1-0528/"
-      }
-    ]
-  },
-  "deepseek_opensource": {
-    "org": "deepseek-ai",
-    "repos": [
-      {
-        "name": "3FS",
-        "stars": 10808,
-        "default_branch": "vnext",
-        "pushed_at": "2026-12-18T15:43:30Z",
-        "default_branch_commit_at": "2026-12-18T15:43:30Z",
-        "commit_message": "docs(webui): link RapiDoc to rapidocui.com, its current site",
-        "commit_sha": "690c46a",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepJIT",
-        "stars": 499,
-        "default_branch": "main",
-        "pushed_at": "2026-12-18T15:26:43Z",
-        "default_branch_commit_at": "2026-12-18T15:26:43Z",
-        "commit_message": "Preserve AICPU kernel symbol names in profiler traces (#60)",
-        "commit_sha": "735b46b",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "deepseek-harness",
-        "stars": 297314,
-        "default_branch": "master",
-        "pushed_at": "2026-12-17T11:51:47Z",
-        "default_branch_commit_at": "2026-12-17T11:31:37Z",
-        "commit_message": "Merge pull request #10732 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.4-to-master",
-        "commit_sha": "9e7a095",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepInfer",
-        "stars": 28152,
-        "default_branch": "main",
-        "pushed_at": "2026-12-16T04:18:04Z",
-        "default_branch_commit_at": "2026-12-16T04:16:08Z",
-        "commit_message": "fix(sampler): fall back to EOS for fully masked logits",
-        "commit_sha": "cdd32f0",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepEP",
-        "stars": 10531,
-        "default_branch": "main",
-        "pushed_at": "2026-12-14T05:49:25Z",
-        "default_branch_commit_at": "2026-12-14T05:40:35Z",
-        "commit_message": "Split signal and data NCCL windows (#863)",
-        "commit_sha": "009ee50",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "FlashMLA",
-        "stars": 13375,
-        "default_branch": "main",
-        "pushed_at": "2026-12-02T08:27:58Z",
-        "default_branch_commit_at": "2026-12-02T08:27:57Z",
-        "commit_message": "Fix the Ascend sparse prefill when topk_length is 0 (#258)",
-        "commit_sha": "98cea92",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "dsh-libreoffice-kit",
-        "stars": 251,
-        "default_branch": "master",
-        "pushed_at": "2026-12-01T06:44:31Z",
-        "default_branch_commit_at": "2026-12-01T05:06:16Z",
-        "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
-        "commit_sha": "103dba4",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "TileKernels",
-        "stars": 2127,
-        "default_branch": "main",
-        "pushed_at": "2026-11-27T09:19:50Z",
-        "default_branch_commit_at": "2026-11-27T09:19:50Z",
-        "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
-        "commit_sha": "370fc7f",
-        "is_ref_only_push": false
       }
     ]
   }
