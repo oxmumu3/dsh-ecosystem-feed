@@ -2,13 +2,13 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-20T00:04:31+08:00",
+  "updated_at": "2026-12-20T13:40:53+08:00",
   "source_status": {
-    "dsh_host": {
+    "awesome_dsh": {
       "ok": true,
       "fallbackUsed": false
     },
-    "awesome_dsh": {
+    "dsh_host": {
       "ok": true,
       "fallbackUsed": false
     },
@@ -21,116 +21,57 @@
       "fallbackUsed": false
     }
   },
-  "dsh_host": {
-    "package": "@deepseek-ai/dsh",
-    "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 297502,
-    "npm_latest": "0.3.0-rc.4",
-    "npm_latest_at": "2026-12-17T12:17:16.542Z",
-    "npm_alpha": "0.3.0-alpha.1",
-    "npm_alpha_at": "2026-12-11T14:07:07.898Z",
-    "releases": [
-      {
-        "tag": "dsh-v0.3.0-rc.4",
-        "name": "v0.3.0-rc.4",
-        "published_at": "2026-12-17T11:51:53Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4",
-        "summary": "[中文](#cn-v0.3.0-rc.4) | [English](#en-v0.3.0-rc.4)"
-      },
-      {
-        "tag": "dsh-v0.3.0-rc.3",
-        "name": "v0.3.0-rc.3",
-        "published_at": "2026-12-16T08:22:41Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3",
-        "summary": "[中文](#cn-v0.3.0-rc.3) | [English](#en-v0.3.0-rc.3)"
-      },
-      {
-        "tag": "dsh-v0.3.0-rc.2",
-        "name": "v0.3.0-rc.2",
-        "published_at": "2026-12-14T08:36:36Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2",
-        "summary": "[中文](#cn-v0.3.0-rc.2) | [English](#en-v0.3.0-rc.2)"
-      },
-      {
-        "tag": "dsh-v0.3.0-rc.1",
-        "name": "v0.3.0-rc.1",
-        "published_at": "2026-12-12T12:06:13Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
-        "summary": "[中文](#cn-v0.3.0-rc.1) | [English](#en-v0.3.0-rc.1)"
-      },
-      {
-        "tag": "dsh-v0.3.0-alpha.1",
-        "name": "v0.3.0-alpha.1",
-        "published_at": "2026-12-11T13:42:33Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
-        "summary": "[中文](#cn-v0.3.0-alpha.1) | [English](#en-v0.3.0-alpha.1)"
-      },
-      {
-        "tag": "dsh-v0.2.3-alpha.4",
-        "name": "v0.2.3-alpha.4",
-        "published_at": "2026-12-05T14:16:33Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
-        "summary": "[中文](#cn-v0.2.3-alpha.4) | [English](#en-v0.2.3-alpha.4)"
-      }
-    ]
-  },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-18",
-    "total_count": 16390,
+    "updated": "2026-12-19",
+    "total_count": 16552,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3274
+        "count": 3313
       },
       {
         "category": "tools",
-        "count": 2408
+        "count": 2428
       },
       {
         "category": "session",
-        "count": 1293
+        "count": 1304
       },
       {
         "category": "workflow",
-        "count": 1074
+        "count": 1086
       },
       {
         "category": "dev",
-        "count": 886
+        "count": 896
       },
       {
         "category": "usage",
-        "count": 854
+        "count": 865
       }
     ],
     "daily_added_7d": {
       "dates": [
-        "2026-12-12",
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "counts": [
-        77,
-        114,
-        149,
+        113,
+        150,
         127,
-        181,
-        171,
-        209
+        180,
+        172,
+        209,
+        163
       ],
-      "sum_7d": 1028,
-      "avg_7d": 147,
+      "sum_7d": 1114,
+      "avg_7d": 159,
       "peak": {
         "date": "2026-12-18",
         "count": 209
@@ -193,15 +134,74 @@
         "page": "https://awesome-dsh-plugin.com/p/kanghelyu/dsh-deepseek-flow/"
       },
       {
-        "name": "dsh-api",
-        "owner": "pscly",
-        "added": "2026-12-12",
-        "stars": 17,
-        "downloads": 7914,
-        "category": "model",
-        "summary_zh": "AI 网关：一次站点登录就把任意 New API（new-api / newapi）中转站接成 DSH 的原生模型入口，自动签发可用令牌、同步模型与单价和上下文窗口，额度、用量、充值、诊断同屏。搜索…",
-        "url": "https://github.com/pscly/dsh-api",
-        "page": "https://awesome-dsh-plugin.com/p/pscly/dsh-api/"
+        "name": "workrally-for-dsh",
+        "owner": "Tencent",
+        "added": "2026-12-18",
+        "stars": 33,
+        "downloads": 7121,
+        "category": "vision",
+        "summary_zh": "WorkRally 创作工作台，集成 WorkRally MCP 生图、生视频与画布工具，提供 10 个按需创作技能、任务追踪、成果浏览与灵感模板。",
+        "url": "https://github.com/Tencent/workrally-for-dsh",
+        "page": "https://awesome-dsh-plugin.com/p/Tencent/workrally-for-dsh/"
+      }
+    ]
+  },
+  "dsh_host": {
+    "package": "@deepseek-ai/dsh",
+    "repo": "deepseek-ai/deepseek-harness",
+    "github_stars": 297681,
+    "npm_latest": "0.3.0-rc.4",
+    "npm_latest_at": "2026-12-17T12:17:16.542Z",
+    "npm_alpha": "0.3.0-alpha.1",
+    "npm_alpha_at": "2026-12-11T14:07:07.898Z",
+    "releases": [
+      {
+        "tag": "dsh-v0.3.0-rc.4",
+        "name": "v0.3.0-rc.4",
+        "published_at": "2026-12-17T11:51:53Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4",
+        "summary": "[中文](#cn-v0.3.0-rc.4) | [English](#en-v0.3.0-rc.4)"
+      },
+      {
+        "tag": "dsh-v0.3.0-rc.3",
+        "name": "v0.3.0-rc.3",
+        "published_at": "2026-12-16T08:22:41Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3",
+        "summary": "[中文](#cn-v0.3.0-rc.3) | [English](#en-v0.3.0-rc.3)"
+      },
+      {
+        "tag": "dsh-v0.3.0-rc.2",
+        "name": "v0.3.0-rc.2",
+        "published_at": "2026-12-14T08:36:36Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2",
+        "summary": "[中文](#cn-v0.3.0-rc.2) | [English](#en-v0.3.0-rc.2)"
+      },
+      {
+        "tag": "dsh-v0.3.0-rc.1",
+        "name": "v0.3.0-rc.1",
+        "published_at": "2026-12-12T12:06:13Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+        "summary": "[中文](#cn-v0.3.0-rc.1) | [English](#en-v0.3.0-rc.1)"
+      },
+      {
+        "tag": "dsh-v0.3.0-alpha.1",
+        "name": "v0.3.0-alpha.1",
+        "published_at": "2026-12-11T13:42:33Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
+        "summary": "[中文](#cn-v0.3.0-alpha.1) | [English](#en-v0.3.0-alpha.1)"
+      },
+      {
+        "tag": "dsh-v0.2.3-alpha.4",
+        "name": "v0.2.3-alpha.4",
+        "published_at": "2026-12-05T14:16:33Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
+        "summary": "[中文](#cn-v0.2.3-alpha.4) | [English](#en-v0.2.3-alpha.4)"
       }
     ]
   },
@@ -210,7 +210,7 @@
     "repos": [
       {
         "name": "3FS",
-        "stars": 10871,
+        "stars": 10897,
         "default_branch": "vnext",
         "pushed_at": "2026-12-19T13:58:53Z",
         "default_branch_commit_at": "2026-12-19T13:58:52Z",
@@ -230,7 +230,7 @@
       },
       {
         "name": "deepseek-harness",
-        "stars": 297502,
+        "stars": 297681,
         "default_branch": "master",
         "pushed_at": "2026-12-17T11:51:47Z",
         "default_branch_commit_at": "2026-12-17T11:31:37Z",
@@ -240,7 +240,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28156,
+        "stars": 28160,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "DeepEP",
-        "stars": 10531,
+        "stars": 10532,
         "default_branch": "main",
         "pushed_at": "2026-12-14T05:49:25Z",
         "default_branch_commit_at": "2026-12-14T05:40:35Z",
@@ -260,7 +260,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13376,
+        "stars": 13377,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -280,7 +280,7 @@
       },
       {
         "name": "TileKernels",
-        "stars": 2127,
+        "stars": 2128,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:19:50Z",
         "default_branch_commit_at": "2026-11-27T09:19:50Z",
