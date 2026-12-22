@@ -2,13 +2,13 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-22T15:03:34+08:00",
+  "updated_at": "2026-12-23T02:18:39+08:00",
   "source_status": {
-    "awesome_dsh": {
+    "dsh_host": {
       "ok": true,
       "fallbackUsed": false
     },
-    "dsh_host": {
+    "awesome_dsh": {
       "ok": true,
       "fallbackUsed": false
     },
@@ -21,135 +21,10 @@
       "fallbackUsed": false
     }
   },
-  "awesome_dsh": {
-    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-21",
-    "total_count": 16808,
-    "top_categories": [
-      {
-        "category": "ui",
-        "count": 3363
-      },
-      {
-        "category": "tools",
-        "count": 2458
-      },
-      {
-        "category": "session",
-        "count": 1338
-      },
-      {
-        "category": "workflow",
-        "count": 1100
-      },
-      {
-        "category": "dev",
-        "count": 909
-      },
-      {
-        "category": "usage",
-        "count": 873
-      }
-    ],
-    "daily_added_7d": {
-      "dates": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21"
-      ],
-      "counts": [
-        127,
-        180,
-        172,
-        209,
-        162,
-        159,
-        104
-      ],
-      "sum_7d": 1113,
-      "avg_7d": 159,
-      "peak": {
-        "date": "2026-12-18",
-        "count": 209
-      }
-    },
-    "rising_standalone_7d": [
-      {
-        "name": "oneclickvirt",
-        "owner": "oneclickvirt",
-        "added": "2026-12-17",
-        "stars": 392,
-        "downloads": 1258,
-        "category": "remote",
-        "summary_zh": "在 DSH 会话里管理 OneClickVirt 的虚拟机、容器与节点：跨 Proxmox VE、LXD、Incus、Docker、Podman、Containerd、QEMU 与 KubeVirt…",
-        "url": "https://github.com/oneclickvirt/oneclickvirt",
-        "page": "https://awesome-dsh-plugin.com/p/oneclickvirt/oneclickvirt/"
-      },
-      {
-        "name": "dsh-cheso-translate",
-        "owner": "cheso-ai-platform",
-        "added": "2026-12-16",
-        "stars": 1,
-        "downloads": 66988,
-        "category": "tools",
-        "summary_zh": "在 DeepSeek Harness 对话中使用 Cheso 翻译 PDF、图片、HTML 和 Markdown，并预览或下载译文。",
-        "url": "https://github.com/cheso-ai-platform/dsh-cheso-translate",
-        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-translate/"
-      },
-      {
-        "name": "dsh-myintent",
-        "owner": "angel291592",
-        "added": "2026-12-18",
-        "stars": 122,
-        "downloads": 424,
-        "category": "session",
-        "summary_zh": "在长对话中看清并修正 AI 对任务的理解，再用同一份意图核对交付。",
-        "url": "https://github.com/angel291592/dsh-myintent",
-        "page": "https://awesome-dsh-plugin.com/p/angel291592/dsh-myintent/"
-      },
-      {
-        "name": "dsh-explore",
-        "owner": "beacon-ai-labs",
-        "added": "2026-12-16",
-        "stars": 68,
-        "downloads": 36664,
-        "category": "tools",
-        "summary_zh": "在 DeepSeek Harness 中发现与预览交互式 AI 游戏、3D 场景和图表，在对话中搜索，并为支持的作品生成注明原创者的 Remix 提示词。",
-        "url": "https://github.com/beacon-ai-labs/dsh-explore",
-        "page": "https://awesome-dsh-plugin.com/p/beacon-ai-labs/dsh-explore/"
-      },
-      {
-        "name": "miliastra-beyond-simulator",
-        "owner": "duduk233",
-        "added": "2026-12-19",
-        "stars": 118,
-        "downloads": 3922,
-        "category": "dev",
-        "summary_zh": "千星沙箱外置 2D 模拟器，解决在游戏内反复调试 UI 与 Lua 脚本效率低的问题，让 AI 与开发者无需启动游戏客户端即可预览、渲染并试玩奇域界面。注：注册了未接入 DSH 路由准入的 HTTP…",
-        "url": "https://github.com/duduk233/miliastra-beyond-simulator",
-        "page": "https://awesome-dsh-plugin.com/p/duduk233/miliastra-beyond-simulator/"
-      },
-      {
-        "name": "dsh-cheso-poster",
-        "owner": "cheso-ai-platform",
-        "added": "2026-12-18",
-        "stars": 2,
-        "downloads": 31070,
-        "category": "tools",
-        "summary_zh": "使用腾讯 Cheso 创意平台，设计活动海报、促销海报和品牌宣传海报，从智能生成到团队协作，一站式搞定。",
-        "url": "https://github.com/cheso-ai-platform/dsh-cheso-poster",
-        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-poster/"
-      }
-    ]
-  },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 298507,
+    "github_stars": 298770,
     "npm_latest": "0.3.0-rc.4",
     "npm_latest_at": "2026-12-17T12:17:16.542Z",
     "npm_alpha": "0.3.0-alpha.1",
@@ -205,6 +80,131 @@
       }
     ]
   },
+  "awesome_dsh": {
+    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
+    "updated": "2026-12-21",
+    "total_count": 16870,
+    "top_categories": [
+      {
+        "category": "ui",
+        "count": 3381
+      },
+      {
+        "category": "tools",
+        "count": 2468
+      },
+      {
+        "category": "session",
+        "count": 1340
+      },
+      {
+        "category": "workflow",
+        "count": 1109
+      },
+      {
+        "category": "dev",
+        "count": 909
+      },
+      {
+        "category": "usage",
+        "count": 880
+      }
+    ],
+    "daily_added_7d": {
+      "dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "counts": [
+        128,
+        179,
+        173,
+        209,
+        161,
+        158,
+        211
+      ],
+      "sum_7d": 1219,
+      "avg_7d": 174,
+      "peak": {
+        "date": "2026-12-21",
+        "count": 211
+      }
+    },
+    "rising_standalone_7d": [
+      {
+        "name": "oneclickvirt",
+        "owner": "oneclickvirt",
+        "added": "2026-12-17",
+        "stars": 392,
+        "downloads": 1201,
+        "category": "remote",
+        "summary_zh": "在 DSH 会话里管理 OneClickVirt 的虚拟机、容器与节点：跨 Proxmox VE、LXD、Incus、Docker、Podman、Containerd、QEMU 与 KubeVirt…",
+        "url": "https://github.com/oneclickvirt/oneclickvirt",
+        "page": "https://awesome-dsh-plugin.com/p/oneclickvirt/oneclickvirt/"
+      },
+      {
+        "name": "dsh-cheso-translate",
+        "owner": "cheso-ai-platform",
+        "added": "2026-12-16",
+        "stars": 1,
+        "downloads": 67097,
+        "category": "tools",
+        "summary_zh": "在 DeepSeek Harness 对话中使用 Cheso 翻译 PDF、图片、HTML 和 Markdown，并预览或下载译文。",
+        "url": "https://github.com/cheso-ai-platform/dsh-cheso-translate",
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-translate/"
+      },
+      {
+        "name": "dsh-cua-turbo",
+        "owner": "howtomakeaname",
+        "added": "2026-12-21",
+        "stars": 169,
+        "downloads": 762,
+        "category": "tools",
+        "summary_zh": "DeepSeek Harness 的 macOS 电脑操控插件：在模型输出命令时流式校验，批量执行窗口输入操作，并为受保护步骤设置审批关口。",
+        "url": "https://github.com/howtomakeaname/dsh-cua-turbo",
+        "page": "https://awesome-dsh-plugin.com/p/howtomakeaname/dsh-cua-turbo/"
+      },
+      {
+        "name": "dsh-explore",
+        "owner": "beacon-ai-labs",
+        "added": "2026-12-16",
+        "stars": 68,
+        "downloads": 36802,
+        "category": "tools",
+        "summary_zh": "在 DeepSeek Harness 中发现与预览交互式 AI 游戏、3D 场景和图表，在对话中搜索，并为支持的作品生成注明原创者的 Remix 提示词。",
+        "url": "https://github.com/beacon-ai-labs/dsh-explore",
+        "page": "https://awesome-dsh-plugin.com/p/beacon-ai-labs/dsh-explore/"
+      },
+      {
+        "name": "dsh-myintent",
+        "owner": "angel291592",
+        "added": "2026-12-18",
+        "stars": 122,
+        "downloads": 398,
+        "category": "session",
+        "summary_zh": "在长对话中看清并修正 AI 对任务的理解，再用同一份意图核对交付。",
+        "url": "https://github.com/angel291592/dsh-myintent",
+        "page": "https://awesome-dsh-plugin.com/p/angel291592/dsh-myintent/"
+      },
+      {
+        "name": "dsh-cheso-poster",
+        "owner": "cheso-ai-platform",
+        "added": "2026-12-18",
+        "stars": 2,
+        "downloads": 31112,
+        "category": "tools",
+        "summary_zh": "使用腾讯 Cheso 创意平台，设计活动海报、促销海报和品牌宣传海报，从智能生成到团队协作，一站式搞定。",
+        "url": "https://github.com/cheso-ai-platform/dsh-cheso-poster",
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-poster/"
+      }
+    ]
+  },
   "deepseek_opensource": {
     "org": "deepseek-ai",
     "repos": [
@@ -220,7 +220,7 @@
       },
       {
         "name": "3FS",
-        "stars": 11793,
+        "stars": 12035,
         "default_branch": "vnext",
         "pushed_at": "2026-12-21T10:01:44Z",
         "default_branch_commit_at": "2026-12-21T10:01:44Z",
@@ -230,7 +230,7 @@
       },
       {
         "name": "deepseek-harness",
-        "stars": 298507,
+        "stars": 298770,
         "default_branch": "master",
         "pushed_at": "2026-12-17T11:51:47Z",
         "default_branch_commit_at": "2026-12-17T11:31:37Z",
@@ -240,7 +240,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28192,
+        "stars": 28205,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "DeepEP",
-        "stars": 10542,
+        "stars": 10546,
         "default_branch": "main",
         "pushed_at": "2026-12-14T05:49:25Z",
         "default_branch_commit_at": "2026-12-14T05:40:35Z",
