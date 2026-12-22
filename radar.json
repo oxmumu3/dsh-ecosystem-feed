@@ -2,8 +2,12 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-22T04:27:45+08:00",
+  "updated_at": "2026-12-22T15:03:34+08:00",
   "source_status": {
+    "awesome_dsh": {
+      "ok": true,
+      "fallbackUsed": false
+    },
     "dsh_host": {
       "ok": true,
       "fallbackUsed": false
@@ -12,19 +16,140 @@
       "ok": true,
       "fallbackUsed": false
     },
-    "awesome_dsh": {
-      "ok": true,
-      "fallbackUsed": false
-    },
     "deepseek_official": {
       "ok": true,
       "fallbackUsed": false
     }
   },
+  "awesome_dsh": {
+    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
+    "updated": "2026-12-21",
+    "total_count": 16808,
+    "top_categories": [
+      {
+        "category": "ui",
+        "count": 3363
+      },
+      {
+        "category": "tools",
+        "count": 2458
+      },
+      {
+        "category": "session",
+        "count": 1338
+      },
+      {
+        "category": "workflow",
+        "count": 1100
+      },
+      {
+        "category": "dev",
+        "count": 909
+      },
+      {
+        "category": "usage",
+        "count": 873
+      }
+    ],
+    "daily_added_7d": {
+      "dates": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "counts": [
+        127,
+        180,
+        172,
+        209,
+        162,
+        159,
+        104
+      ],
+      "sum_7d": 1113,
+      "avg_7d": 159,
+      "peak": {
+        "date": "2026-12-18",
+        "count": 209
+      }
+    },
+    "rising_standalone_7d": [
+      {
+        "name": "oneclickvirt",
+        "owner": "oneclickvirt",
+        "added": "2026-12-17",
+        "stars": 392,
+        "downloads": 1258,
+        "category": "remote",
+        "summary_zh": "在 DSH 会话里管理 OneClickVirt 的虚拟机、容器与节点：跨 Proxmox VE、LXD、Incus、Docker、Podman、Containerd、QEMU 与 KubeVirt…",
+        "url": "https://github.com/oneclickvirt/oneclickvirt",
+        "page": "https://awesome-dsh-plugin.com/p/oneclickvirt/oneclickvirt/"
+      },
+      {
+        "name": "dsh-cheso-translate",
+        "owner": "cheso-ai-platform",
+        "added": "2026-12-16",
+        "stars": 1,
+        "downloads": 66988,
+        "category": "tools",
+        "summary_zh": "在 DeepSeek Harness 对话中使用 Cheso 翻译 PDF、图片、HTML 和 Markdown，并预览或下载译文。",
+        "url": "https://github.com/cheso-ai-platform/dsh-cheso-translate",
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-translate/"
+      },
+      {
+        "name": "dsh-myintent",
+        "owner": "angel291592",
+        "added": "2026-12-18",
+        "stars": 122,
+        "downloads": 424,
+        "category": "session",
+        "summary_zh": "在长对话中看清并修正 AI 对任务的理解，再用同一份意图核对交付。",
+        "url": "https://github.com/angel291592/dsh-myintent",
+        "page": "https://awesome-dsh-plugin.com/p/angel291592/dsh-myintent/"
+      },
+      {
+        "name": "dsh-explore",
+        "owner": "beacon-ai-labs",
+        "added": "2026-12-16",
+        "stars": 68,
+        "downloads": 36664,
+        "category": "tools",
+        "summary_zh": "在 DeepSeek Harness 中发现与预览交互式 AI 游戏、3D 场景和图表，在对话中搜索，并为支持的作品生成注明原创者的 Remix 提示词。",
+        "url": "https://github.com/beacon-ai-labs/dsh-explore",
+        "page": "https://awesome-dsh-plugin.com/p/beacon-ai-labs/dsh-explore/"
+      },
+      {
+        "name": "miliastra-beyond-simulator",
+        "owner": "duduk233",
+        "added": "2026-12-19",
+        "stars": 118,
+        "downloads": 3922,
+        "category": "dev",
+        "summary_zh": "千星沙箱外置 2D 模拟器，解决在游戏内反复调试 UI 与 Lua 脚本效率低的问题，让 AI 与开发者无需启动游戏客户端即可预览、渲染并试玩奇域界面。注：注册了未接入 DSH 路由准入的 HTTP…",
+        "url": "https://github.com/duduk233/miliastra-beyond-simulator",
+        "page": "https://awesome-dsh-plugin.com/p/duduk233/miliastra-beyond-simulator/"
+      },
+      {
+        "name": "dsh-cheso-poster",
+        "owner": "cheso-ai-platform",
+        "added": "2026-12-18",
+        "stars": 2,
+        "downloads": 31070,
+        "category": "tools",
+        "summary_zh": "使用腾讯 Cheso 创意平台，设计活动海报、促销海报和品牌宣传海报，从智能生成到团队协作，一站式搞定。",
+        "url": "https://github.com/cheso-ai-platform/dsh-cheso-poster",
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-poster/"
+      }
+    ]
+  },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 298337,
+    "github_stars": 298507,
     "npm_latest": "0.3.0-rc.4",
     "npm_latest_at": "2026-12-17T12:17:16.542Z",
     "npm_alpha": "0.3.0-alpha.1",
@@ -84,8 +209,18 @@
     "org": "deepseek-ai",
     "repos": [
       {
+        "name": "DeepJIT",
+        "stars": 504,
+        "default_branch": "main",
+        "pushed_at": "2026-12-22T05:27:46Z",
+        "default_branch_commit_at": "2026-12-22T05:25:47Z",
+        "commit_message": "Add support for per-compile extra disk cache metadata (#62)",
+        "commit_sha": "ca6c35f",
+        "is_ref_only_push": false
+      },
+      {
         "name": "3FS",
-        "stars": 11531,
+        "stars": 11793,
         "default_branch": "vnext",
         "pushed_at": "2026-12-21T10:01:44Z",
         "default_branch_commit_at": "2026-12-21T10:01:44Z",
@@ -94,18 +229,8 @@
         "is_ref_only_push": false
       },
       {
-        "name": "DeepJIT",
-        "stars": 504,
-        "default_branch": "main",
-        "pushed_at": "2026-12-21T08:18:20Z",
-        "default_branch_commit_at": "2026-12-21T03:56:13Z",
-        "commit_message": "Add Extra User Metadata and Improve Cache Directory Hierarchy (#61)",
-        "commit_sha": "a523482",
-        "is_ref_only_push": false
-      },
-      {
         "name": "deepseek-harness",
-        "stars": 298337,
+        "stars": 298507,
         "default_branch": "master",
         "pushed_at": "2026-12-17T11:51:47Z",
         "default_branch_commit_at": "2026-12-17T11:31:37Z",
@@ -115,7 +240,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28187,
+        "stars": 28192,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -125,7 +250,7 @@
       },
       {
         "name": "DeepEP",
-        "stars": 10541,
+        "stars": 10542,
         "default_branch": "main",
         "pushed_at": "2026-12-14T05:49:25Z",
         "default_branch_commit_at": "2026-12-14T05:40:35Z",
@@ -155,138 +280,13 @@
       },
       {
         "name": "TileKernels",
-        "stars": 2130,
+        "stars": 2131,
         "default_branch": "main",
         "pushed_at": "2026-11-27T09:19:50Z",
         "default_branch_commit_at": "2026-11-27T09:19:50Z",
         "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
         "commit_sha": "370fc7f",
         "is_ref_only_push": false
-      }
-    ]
-  },
-  "awesome_dsh": {
-    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-20",
-    "total_count": 16705,
-    "top_categories": [
-      {
-        "category": "ui",
-        "count": 3343
-      },
-      {
-        "category": "tools",
-        "count": 2450
-      },
-      {
-        "category": "session",
-        "count": 1323
-      },
-      {
-        "category": "workflow",
-        "count": 1092
-      },
-      {
-        "category": "dev",
-        "count": 904
-      },
-      {
-        "category": "usage",
-        "count": 870
-      }
-    ],
-    "daily_added_7d": {
-      "dates": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "counts": [
-        150,
-        127,
-        180,
-        172,
-        209,
-        162,
-        159
-      ],
-      "sum_7d": 1159,
-      "avg_7d": 166,
-      "peak": {
-        "date": "2026-12-18",
-        "count": 209
-      }
-    },
-    "rising_standalone_7d": [
-      {
-        "name": "oneclickvirt",
-        "owner": "oneclickvirt",
-        "added": "2026-12-17",
-        "stars": 391,
-        "downloads": 1374,
-        "category": "remote",
-        "summary_zh": "在 DSH 会话里管理 OneClickVirt 的虚拟机、容器与节点：跨 Proxmox VE、LXD、Incus、Docker、Podman、Containerd、QEMU 与 KubeVirt…",
-        "url": "https://github.com/oneclickvirt/oneclickvirt",
-        "page": "https://awesome-dsh-plugin.com/p/oneclickvirt/oneclickvirt/"
-      },
-      {
-        "name": "dsh-cheso-translate",
-        "owner": "cheso-ai-platform",
-        "added": "2026-12-16",
-        "stars": 1,
-        "downloads": 17885,
-        "category": "tools",
-        "summary_zh": "在 DeepSeek Harness 对话中使用 Cheso 翻译 PDF、图片、HTML 和 Markdown，并预览或下载译文。",
-        "url": "https://github.com/cheso-ai-platform/dsh-cheso-translate",
-        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-translate/"
-      },
-      {
-        "name": "dsh-myintent",
-        "owner": "angel291592",
-        "added": "2026-12-18",
-        "stars": 121,
-        "downloads": 332,
-        "category": "session",
-        "summary_zh": "在长对话中看清并修正 AI 对任务的理解，再用同一份意图核对交付。",
-        "url": "https://github.com/angel291592/dsh-myintent",
-        "page": "https://awesome-dsh-plugin.com/p/angel291592/dsh-myintent/"
-      },
-      {
-        "name": "dsh-neartoken",
-        "owner": "HuanLinOTO",
-        "added": "2026-12-15",
-        "stars": 4,
-        "downloads": 12255,
-        "category": "model",
-        "summary_zh": "将 New API 站点接入 DSH 作为模型供应商，支持设备授权登录、按渠道分组的三级模型选择器、模型白名单及生图工具。",
-        "url": "https://github.com/HuanLinOTO/dsh-neartoken",
-        "page": "https://awesome-dsh-plugin.com/p/HuanLinOTO/dsh-neartoken/"
-      },
-      {
-        "name": "miliastra-beyond-simulator",
-        "owner": "duduk233",
-        "added": "2026-12-19",
-        "stars": 116,
-        "downloads": 3679,
-        "category": "dev",
-        "summary_zh": "千星沙箱外置 2D 模拟器，解决在游戏内反复调试 UI 与 Lua 脚本效率低的问题，让 AI 与开发者无需启动游戏客户端即可预览、渲染并试玩奇域界面。注：注册了未接入 DSH 路由准入的 HTTP…",
-        "url": "https://github.com/duduk233/miliastra-beyond-simulator",
-        "page": "https://awesome-dsh-plugin.com/p/duduk233/miliastra-beyond-simulator/"
-      },
-      {
-        "name": "dsh-cog-runtime",
-        "owner": "ruilens",
-        "added": "2026-12-14",
-        "stars": 0,
-        "downloads": 10118,
-        "category": "agi",
-        "summary_zh": "在工作区记录任务依赖、证据和决策，标记任务完成前会核对文件或在本机执行验证命令。",
-        "url": "https://github.com/ruilens/dsh-cog-runtime",
-        "page": "https://awesome-dsh-plugin.com/p/ruilens/dsh-cog-runtime/"
       }
     ]
   },
