@@ -2,17 +2,17 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-23T14:34:30+08:00",
+  "updated_at": "2026-12-24T02:15:01+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
       "fallbackUsed": false
     },
-    "awesome_dsh": {
+    "deepseek_opensource": {
       "ok": true,
       "fallbackUsed": false
     },
-    "deepseek_opensource": {
+    "awesome_dsh": {
       "ok": true,
       "fallbackUsed": false
     },
@@ -24,12 +24,28 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 298953,
+    "github_stars": 299230,
     "npm_latest": "0.3.0-rc.4",
     "npm_latest_at": "2026-12-17T12:17:16.542Z",
-    "npm_alpha": "0.3.0-alpha.1",
-    "npm_alpha_at": "2026-12-11T14:07:07.898Z",
+    "npm_alpha": "0.4.0-alpha.1",
+    "npm_alpha_at": "2026-12-23T14:38:31.628Z",
     "releases": [
+      {
+        "tag": "dsh-v0.4.0-alpha.1",
+        "name": "v0.4.0-alpha.1",
+        "published_at": "2026-12-23T13:50:08Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
+        "summary": "[中文](#cn-v0.4.0-alpha.1) | [English](#en-v0.4.0-alpha.1)"
+      },
+      {
+        "tag": "dsh-v0.3.0-rc.5",
+        "name": "v0.3.0-rc.5",
+        "published_at": "2026-12-23T08:32:45Z",
+        "prerelease": true,
+        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5",
+        "summary": "[中文](#cn-v0.3.0-rc.5) | [English](#en-v0.3.0-rc.5)"
+      },
       {
         "tag": "dsh-v0.3.0-rc.4",
         "name": "v0.3.0-rc.4",
@@ -61,147 +77,6 @@
         "prerelease": true,
         "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
         "summary": "[中文](#cn-v0.3.0-rc.1) | [English](#en-v0.3.0-rc.1)"
-      },
-      {
-        "tag": "dsh-v0.3.0-alpha.1",
-        "name": "v0.3.0-alpha.1",
-        "published_at": "2026-12-11T13:42:33Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
-        "summary": "[中文](#cn-v0.3.0-alpha.1) | [English](#en-v0.3.0-alpha.1)"
-      },
-      {
-        "tag": "dsh-v0.2.3-alpha.4",
-        "name": "v0.2.3-alpha.4",
-        "published_at": "2026-12-05T14:16:33Z",
-        "prerelease": true,
-        "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
-        "summary": "[中文](#cn-v0.2.3-alpha.4) | [English](#en-v0.2.3-alpha.4)"
-      }
-    ]
-  },
-  "awesome_dsh": {
-    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-22",
-    "total_count": 16988,
-    "top_categories": [
-      {
-        "category": "ui",
-        "count": 3407
-      },
-      {
-        "category": "tools",
-        "count": 2482
-      },
-      {
-        "category": "session",
-        "count": 1355
-      },
-      {
-        "category": "workflow",
-        "count": 1120
-      },
-      {
-        "category": "dev",
-        "count": 914
-      },
-      {
-        "category": "usage",
-        "count": 888
-      }
-    ],
-    "daily_added_7d": {
-      "dates": [
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "counts": [
-        171,
-        173,
-        209,
-        161,
-        156,
-        212,
-        130
-      ],
-      "sum_7d": 1212,
-      "avg_7d": 173,
-      "peak": {
-        "date": "2026-12-21",
-        "count": 212
-      }
-    },
-    "rising_standalone_7d": [
-      {
-        "name": "oneclickvirt",
-        "owner": "oneclickvirt",
-        "added": "2026-12-17",
-        "stars": 392,
-        "downloads": 1201,
-        "category": "remote",
-        "summary_zh": "在 DSH 会话里管理 OneClickVirt 的虚拟机、容器与节点：跨 Proxmox VE、LXD、Incus、Docker、Podman、Containerd、QEMU 与 KubeVirt…",
-        "url": "https://github.com/oneclickvirt/oneclickvirt",
-        "page": "https://awesome-dsh-plugin.com/p/oneclickvirt/oneclickvirt/"
-      },
-      {
-        "name": "dsh-cheso-translate",
-        "owner": "cheso-ai-platform",
-        "added": "2026-12-16",
-        "stars": 1,
-        "downloads": 67097,
-        "category": "tools",
-        "summary_zh": "在 DeepSeek Harness 对话中使用 Cheso 翻译 PDF、图片、HTML 和 Markdown，并预览或下载译文。",
-        "url": "https://github.com/cheso-ai-platform/dsh-cheso-translate",
-        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-translate/"
-      },
-      {
-        "name": "dsh-cua-turbo",
-        "owner": "howtomakeaname",
-        "added": "2026-12-21",
-        "stars": 169,
-        "downloads": 762,
-        "category": "tools",
-        "summary_zh": "DeepSeek Harness 的 macOS 电脑操控插件：在模型输出命令时流式校验，批量执行窗口输入操作，并为受保护步骤设置审批关口。",
-        "url": "https://github.com/howtomakeaname/dsh-cua-turbo",
-        "page": "https://awesome-dsh-plugin.com/p/howtomakeaname/dsh-cua-turbo/"
-      },
-      {
-        "name": "dsh-explore",
-        "owner": "beacon-ai-labs",
-        "added": "2026-12-16",
-        "stars": 68,
-        "downloads": 36802,
-        "category": "tools",
-        "summary_zh": "DSH Explore 让你在 DeepSeek Harness 对话里搜索互动作品，在侧栏试玩 AI 游戏、3D 场景和图表，并为支持改编的作品起草带作者署名和原作链接的 Remix 提示词。",
-        "url": "https://github.com/beacon-ai-labs/dsh-explore",
-        "page": "https://awesome-dsh-plugin.com/p/beacon-ai-labs/dsh-explore/"
-      },
-      {
-        "name": "dsh-myintent",
-        "owner": "angel291592",
-        "added": "2026-12-18",
-        "stars": 122,
-        "downloads": 398,
-        "category": "session",
-        "summary_zh": "在长对话中看清并修正 AI 对任务的理解，再用同一份意图核对交付。",
-        "url": "https://github.com/angel291592/dsh-myintent",
-        "page": "https://awesome-dsh-plugin.com/p/angel291592/dsh-myintent/"
-      },
-      {
-        "name": "dsh-cheso-poster",
-        "owner": "cheso-ai-platform",
-        "added": "2026-12-18",
-        "stars": 2,
-        "downloads": 31112,
-        "category": "tools",
-        "summary_zh": "使用腾讯 Cheso 创意平台，设计活动海报、促销海报和品牌宣传海报，从智能生成到团队协作，一站式搞定。",
-        "url": "https://github.com/cheso-ai-platform/dsh-cheso-poster",
-        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-poster/"
       }
     ]
   },
@@ -209,13 +84,33 @@
     "org": "deepseek-ai",
     "repos": [
       {
+        "name": "deepseek-harness",
+        "stars": 299230,
+        "default_branch": "master",
+        "pushed_at": "2026-12-23T13:48:56Z",
+        "default_branch_commit_at": "2026-12-23T13:11:00Z",
+        "commit_message": "Merge pull request #11071 from deepseek-harness/worktree-release-vendor-0.4.0-alpha.1",
+        "commit_sha": "e018ed8",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepEP-Ascend",
+        "stars": 390,
+        "default_branch": "main",
+        "pushed_at": "2026-12-23T08:47:32Z",
+        "default_branch_commit_at": "2026-12-23T08:47:32Z",
+        "commit_message": "docs: add Ascend/DeepEP to Community forks in README (#41)",
+        "commit_sha": "574659e",
+        "is_ref_only_push": false
+      },
+      {
         "name": "3FS",
-        "stars": 12278,
+        "stars": 12475,
         "default_branch": "vnext",
-        "pushed_at": "2026-12-23T06:03:41Z",
-        "default_branch_commit_at": "2026-12-23T06:03:32Z",
-        "commit_message": "fix(storage): recheck committed checksum mismatches before completing resync (#537)",
-        "commit_sha": "758fbc4",
+        "pushed_at": "2026-12-23T07:09:17Z",
+        "default_branch_commit_at": "2026-12-23T07:09:16Z",
+        "commit_message": "fix(folly): stop calling nallocx without jemalloc on aarch64 (#538)",
+        "commit_sha": "721c286",
         "is_ref_only_push": false
       },
       {
@@ -229,18 +124,8 @@
         "is_ref_only_push": false
       },
       {
-        "name": "deepseek-harness",
-        "stars": 298953,
-        "default_branch": "master",
-        "pushed_at": "2026-12-17T11:51:47Z",
-        "default_branch_commit_at": "2026-12-17T11:31:37Z",
-        "commit_message": "Merge pull request #10732 from deepseek-harness/worktree-sync-release-dsh-0.3.0-0.3.0-rc.4-to-master",
-        "commit_sha": "9e7a095",
-        "is_ref_only_push": false
-      },
-      {
         "name": "DeepInfer",
-        "stars": 28207,
+        "stars": 28215,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -277,16 +162,131 @@
         "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
         "commit_sha": "103dba4",
         "is_ref_only_push": false
+      }
+    ]
+  },
+  "awesome_dsh": {
+    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
+    "updated": "2026-12-23",
+    "total_count": 17077,
+    "top_categories": [
+      {
+        "category": "ui",
+        "count": 3423
       },
       {
-        "name": "TileKernels",
-        "stars": 2131,
-        "default_branch": "main",
-        "pushed_at": "2026-11-27T09:19:50Z",
-        "default_branch_commit_at": "2026-11-27T09:19:50Z",
-        "commit_message": "Merge pull request #51 from deepseek-ai/v2.2.0-release",
-        "commit_sha": "370fc7f",
-        "is_ref_only_push": false
+        "category": "tools",
+        "count": 2491
+      },
+      {
+        "category": "session",
+        "count": 1355
+      },
+      {
+        "category": "workflow",
+        "count": 1134
+      },
+      {
+        "category": "dev",
+        "count": 918
+      },
+      {
+        "category": "usage",
+        "count": 889
+      }
+    ],
+    "daily_added_7d": {
+      "dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "counts": [
+        173,
+        209,
+        161,
+        156,
+        212,
+        130,
+        89
+      ],
+      "sum_7d": 1130,
+      "avg_7d": 161,
+      "peak": {
+        "date": "2026-12-21",
+        "count": 212
+      }
+    },
+    "rising_standalone_7d": [
+      {
+        "name": "dsh-live-compact",
+        "owner": "Tranquillitatis-Lab",
+        "added": "2026-12-22",
+        "stars": 501,
+        "downloads": 16101,
+        "category": "session",
+        "summary_zh": "在 DSH 会话里就地压缩上下文：先备份原文，再在本地归档过长的工具输出、缩短旧结果，并保留切点之前的缓存前缀；只有阶段折叠更划算或上下文窗口紧张时，才让模型整理摘要。",
+        "url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact",
+        "page": "https://awesome-dsh-plugin.com/p/Tranquillitatis-Lab/dsh-live-compact/"
+      },
+      {
+        "name": "dsh-cheso-poster",
+        "owner": "cheso-ai-platform",
+        "added": "2026-12-18",
+        "stars": 2,
+        "downloads": 68762,
+        "category": "tools",
+        "summary_zh": "使用腾讯 Cheso 创意平台，设计活动海报、促销海报和品牌宣传海报，从智能生成到团队协作，一站式搞定。",
+        "url": "https://github.com/cheso-ai-platform/dsh-cheso-poster",
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-poster/"
+      },
+      {
+        "name": "oneclickvirt",
+        "owner": "oneclickvirt",
+        "added": "2026-12-17",
+        "stars": 392,
+        "downloads": 1219,
+        "category": "remote",
+        "summary_zh": "在 DSH 会话里管理 OneClickVirt 的虚拟机、容器与节点：跨 Proxmox VE、LXD、Incus、Docker、Podman、Containerd、QEMU 与 KubeVirt…",
+        "url": "https://github.com/oneclickvirt/oneclickvirt",
+        "page": "https://awesome-dsh-plugin.com/p/oneclickvirt/oneclickvirt/"
+      },
+      {
+        "name": "dsh-cheso-ppt",
+        "owner": "cheso-ai-platform",
+        "added": "2026-12-18",
+        "stars": 2,
+        "downloads": 68721,
+        "category": "tools",
+        "summary_zh": "使用腾讯 Cheso 创意平台，将创意、文档或研究资料做成 PPT，从智能生成到团队协作，一站式搞定。",
+        "url": "https://github.com/cheso-ai-platform/dsh-cheso-ppt",
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-ppt/"
+      },
+      {
+        "name": "dsh-cua-turbo",
+        "owner": "howtomakeaname",
+        "added": "2026-12-21",
+        "stars": 173,
+        "downloads": 854,
+        "category": "tools",
+        "summary_zh": "DeepSeek Harness 的 macOS 电脑操控插件：在模型输出命令时流式校验，批量执行窗口输入操作，并为受保护步骤设置审批关口。",
+        "url": "https://github.com/howtomakeaname/dsh-cua-turbo",
+        "page": "https://awesome-dsh-plugin.com/p/howtomakeaname/dsh-cua-turbo/"
+      },
+      {
+        "name": "dsh-cheso-image",
+        "owner": "cheso-ai-platform",
+        "added": "2026-12-18",
+        "stars": 2,
+        "downloads": 68623,
+        "category": "tools",
+        "summary_zh": "使用腾讯 Cheso 创意平台，生成和编辑图片、产品视觉素材与插画，从智能生成到团队协作，一站式搞定。",
+        "url": "https://github.com/cheso-ai-platform/dsh-cheso-image",
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-image/"
       }
     ]
   },
