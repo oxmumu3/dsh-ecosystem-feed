@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-23T02:18:39+08:00",
+  "updated_at": "2026-12-23T14:34:30+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 298770,
+    "github_stars": 298953,
     "npm_latest": "0.3.0-rc.4",
     "npm_latest_at": "2026-12-17T12:17:16.542Z",
     "npm_alpha": "0.3.0-alpha.1",
@@ -82,58 +82,58 @@
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-21",
-    "total_count": 16870,
+    "updated": "2026-12-22",
+    "total_count": 16988,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3381
+        "count": 3407
       },
       {
         "category": "tools",
-        "count": 2468
+        "count": 2482
       },
       {
         "category": "session",
-        "count": 1340
+        "count": 1355
       },
       {
         "category": "workflow",
-        "count": 1109
+        "count": 1120
       },
       {
         "category": "dev",
-        "count": 909
+        "count": 914
       },
       {
         "category": "usage",
-        "count": 880
+        "count": 888
       }
     ],
     "daily_added_7d": {
       "dates": [
-        "2026-12-15",
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "counts": [
-        128,
-        179,
+        171,
         173,
         209,
         161,
-        158,
-        211
+        156,
+        212,
+        130
       ],
-      "sum_7d": 1219,
-      "avg_7d": 174,
+      "sum_7d": 1212,
+      "avg_7d": 173,
       "peak": {
         "date": "2026-12-21",
-        "count": 211
+        "count": 212
       }
     },
     "rising_standalone_7d": [
@@ -177,7 +177,7 @@
         "stars": 68,
         "downloads": 36802,
         "category": "tools",
-        "summary_zh": "在 DeepSeek Harness 中发现与预览交互式 AI 游戏、3D 场景和图表，在对话中搜索，并为支持的作品生成注明原创者的 Remix 提示词。",
+        "summary_zh": "DSH Explore 让你在 DeepSeek Harness 对话里搜索互动作品，在侧栏试玩 AI 游戏、3D 场景和图表，并为支持改编的作品起草带作者署名和原作链接的 Remix 提示词。",
         "url": "https://github.com/beacon-ai-labs/dsh-explore",
         "page": "https://awesome-dsh-plugin.com/p/beacon-ai-labs/dsh-explore/"
       },
@@ -209,6 +209,16 @@
     "org": "deepseek-ai",
     "repos": [
       {
+        "name": "3FS",
+        "stars": 12278,
+        "default_branch": "vnext",
+        "pushed_at": "2026-12-23T06:03:41Z",
+        "default_branch_commit_at": "2026-12-23T06:03:32Z",
+        "commit_message": "fix(storage): recheck committed checksum mismatches before completing resync (#537)",
+        "commit_sha": "758fbc4",
+        "is_ref_only_push": false
+      },
+      {
         "name": "DeepJIT",
         "stars": 504,
         "default_branch": "main",
@@ -219,18 +229,8 @@
         "is_ref_only_push": false
       },
       {
-        "name": "3FS",
-        "stars": 12035,
-        "default_branch": "vnext",
-        "pushed_at": "2026-12-21T10:01:44Z",
-        "default_branch_commit_at": "2026-12-21T10:01:44Z",
-        "commit_message": "docs(build): update minimum Rust version to 1.95 (#510)",
-        "commit_sha": "a17ef08",
-        "is_ref_only_push": false
-      },
-      {
         "name": "deepseek-harness",
-        "stars": 298770,
+        "stars": 298953,
         "default_branch": "master",
         "pushed_at": "2026-12-17T11:51:47Z",
         "default_branch_commit_at": "2026-12-17T11:31:37Z",
@@ -240,7 +240,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28205,
+        "stars": 28207,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
