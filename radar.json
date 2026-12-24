@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-24T14:45:18+08:00",
+  "updated_at": "2026-12-25T01:56:43+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 299494,
+    "github_stars": 299783,
     "npm_latest": "0.3.0-rc.4",
     "npm_latest_at": "2026-12-17T12:17:16.542Z",
     "npm_alpha": "0.4.0-alpha.1",
@@ -82,55 +82,55 @@
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-23",
-    "total_count": 17144,
+    "updated": "2026-12-24",
+    "total_count": 17241,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3431
+        "count": 3454
       },
       {
         "category": "tools",
-        "count": 2497
+        "count": 2511
       },
       {
         "category": "session",
-        "count": 1361
+        "count": 1368
       },
       {
         "category": "workflow",
-        "count": 1148
+        "count": 1156
       },
       {
         "category": "dev",
-        "count": 918
+        "count": 922
       },
       {
         "category": "usage",
-        "count": 892
+        "count": 900
       }
     ],
     "daily_added_7d": {
       "dates": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "counts": [
-        172,
         209,
         161,
         156,
         212,
         130,
-        148
+        148,
+        99
       ],
-      "sum_7d": 1188,
-      "avg_7d": 170,
+      "sum_7d": 1115,
+      "avg_7d": 159,
       "peak": {
         "date": "2026-12-21",
         "count": 212
@@ -141,8 +141,8 @@
         "name": "dsh-live-compact",
         "owner": "Tranquillitatis-Lab",
         "added": "2026-12-22",
-        "stars": 501,
-        "downloads": 16101,
+        "stars": 528,
+        "downloads": 18093,
         "category": "session",
         "summary_zh": "在 DSH 会话里就地压缩上下文：先备份原文，再在本地归档过长的工具输出、缩短旧结果，并保留切点之前的缓存前缀；只有阶段折叠更划算或上下文窗口紧张时，才让模型整理摘要。",
         "url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact",
@@ -153,51 +153,51 @@
         "owner": "cheso-ai-platform",
         "added": "2026-12-18",
         "stars": 2,
-        "downloads": 68762,
+        "downloads": 106428,
         "category": "tools",
         "summary_zh": "使用腾讯 Cheso 创意平台，设计活动海报、促销海报和品牌宣传海报，从智能生成到团队协作，一站式搞定。",
         "url": "https://github.com/cheso-ai-platform/dsh-cheso-poster",
         "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-poster/"
       },
       {
-        "name": "oneclickvirt",
-        "owner": "oneclickvirt",
-        "added": "2026-12-17",
-        "stars": 392,
-        "downloads": 1219,
-        "category": "remote",
-        "summary_zh": "在 DSH 会话里管理 OneClickVirt 的虚拟机、容器与节点：跨 Proxmox VE、LXD、Incus、Docker、Podman、Containerd、QEMU 与 KubeVirt…",
-        "url": "https://github.com/oneclickvirt/oneclickvirt",
-        "page": "https://awesome-dsh-plugin.com/p/oneclickvirt/oneclickvirt/"
-      },
-      {
-        "name": "dsh-cheso-ppt",
-        "owner": "cheso-ai-platform",
-        "added": "2026-12-18",
-        "stars": 2,
-        "downloads": 68721,
-        "category": "tools",
-        "summary_zh": "使用腾讯 Cheso 创意平台，将创意、文档或研究资料做成 PPT，从智能生成到团队协作，一站式搞定。",
-        "url": "https://github.com/cheso-ai-platform/dsh-cheso-ppt",
-        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-ppt/"
-      },
-      {
         "name": "dsh-cua-turbo",
         "owner": "howtomakeaname",
         "added": "2026-12-21",
         "stars": 173,
-        "downloads": 854,
+        "downloads": 929,
         "category": "tools",
         "summary_zh": "DeepSeek Harness 的 macOS 电脑操控插件：在模型输出命令时流式校验，批量执行窗口输入操作，并为受保护步骤设置审批关口。",
         "url": "https://github.com/howtomakeaname/dsh-cua-turbo",
         "page": "https://awesome-dsh-plugin.com/p/howtomakeaname/dsh-cua-turbo/"
       },
       {
+        "name": "dsh-cheso-ppt",
+        "owner": "cheso-ai-platform",
+        "added": "2026-12-18",
+        "stars": 2,
+        "downloads": 106377,
+        "category": "tools",
+        "summary_zh": "使用腾讯 Cheso 创意平台，将创意、文档或研究资料做成 PPT，从智能生成到团队协作，一站式搞定。",
+        "url": "https://github.com/cheso-ai-platform/dsh-cheso-ppt",
+        "page": "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-ppt/"
+      },
+      {
+        "name": "dsh-myintent",
+        "owner": "angel291592",
+        "added": "2026-12-18",
+        "stars": 122,
+        "downloads": 748,
+        "category": "session",
+        "summary_zh": "在长对话中看清并修正 AI 对任务的理解，再用同一份意图核对交付。",
+        "url": "https://github.com/angel291592/dsh-myintent",
+        "page": "https://awesome-dsh-plugin.com/p/angel291592/dsh-myintent/"
+      },
+      {
         "name": "dsh-cheso-image",
         "owner": "cheso-ai-platform",
         "added": "2026-12-18",
         "stars": 2,
-        "downloads": 68623,
+        "downloads": 106288,
         "category": "tools",
         "summary_zh": "使用腾讯 Cheso 创意平台，生成和编辑图片、产品视觉素材与插画，从智能生成到团队协作，一站式搞定。",
         "url": "https://github.com/cheso-ai-platform/dsh-cheso-image",
@@ -210,7 +210,7 @@
     "repos": [
       {
         "name": "deepseek-harness",
-        "stars": 299494,
+        "stars": 299783,
         "default_branch": "master",
         "pushed_at": "2026-12-23T13:48:56Z",
         "default_branch_commit_at": "2026-12-23T13:11:00Z",
@@ -230,7 +230,7 @@
       },
       {
         "name": "3FS",
-        "stars": 12605,
+        "stars": 12675,
         "default_branch": "vnext",
         "pushed_at": "2026-12-23T07:09:17Z",
         "default_branch_commit_at": "2026-12-23T07:09:16Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28221,
+        "stars": 28230,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -260,7 +260,7 @@
       },
       {
         "name": "DeepEP",
-        "stars": 10547,
+        "stars": 10550,
         "default_branch": "main",
         "pushed_at": "2026-12-14T05:49:25Z",
         "default_branch_commit_at": "2026-12-14T05:40:35Z",
@@ -270,7 +270,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13382,
+        "stars": 13384,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
