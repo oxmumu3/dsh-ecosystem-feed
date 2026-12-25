@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-25T01:56:43+08:00",
+  "updated_at": "2026-12-25T14:59:45+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 299783,
+    "github_stars": 299983,
     "npm_latest": "0.3.0-rc.4",
     "npm_latest_at": "2026-12-17T12:17:16.542Z",
     "npm_alpha": "0.4.0-alpha.1",
@@ -83,31 +83,31 @@
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
     "updated": "2026-12-24",
-    "total_count": 17241,
+    "total_count": 17375,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3454
+        "count": 3468
       },
       {
         "category": "tools",
-        "count": 2511
+        "count": 2521
       },
       {
         "category": "session",
-        "count": 1368
+        "count": 1374
       },
       {
         "category": "workflow",
-        "count": 1156
+        "count": 1164
       },
       {
         "category": "dev",
-        "count": 922
+        "count": 941
       },
       {
         "category": "usage",
-        "count": 900
+        "count": 905
       }
     ],
     "daily_added_7d": {
@@ -127,13 +127,13 @@
         212,
         130,
         148,
-        99
+        233
       ],
-      "sum_7d": 1115,
-      "avg_7d": 159,
+      "sum_7d": 1249,
+      "avg_7d": 178,
       "peak": {
-        "date": "2026-12-21",
-        "count": 212
+        "date": "2026-12-24",
+        "count": 233
       }
     },
     "rising_standalone_7d": [
@@ -209,8 +209,18 @@
     "org": "deepseek-ai",
     "repos": [
       {
+        "name": "3FS",
+        "stars": 12733,
+        "default_branch": "vnext",
+        "pushed_at": "2026-12-25T06:24:54Z",
+        "default_branch_commit_at": "2026-12-25T06:24:54Z",
+        "commit_message": "fix(fdb): handle FDB 7.3 retryable error codes (#545)",
+        "commit_sha": "20e7166",
+        "is_ref_only_push": false
+      },
+      {
         "name": "deepseek-harness",
-        "stars": 299783,
+        "stars": 299983,
         "default_branch": "master",
         "pushed_at": "2026-12-23T13:48:56Z",
         "default_branch_commit_at": "2026-12-23T13:11:00Z",
@@ -229,16 +239,6 @@
         "is_ref_only_push": false
       },
       {
-        "name": "3FS",
-        "stars": 12675,
-        "default_branch": "vnext",
-        "pushed_at": "2026-12-23T07:09:17Z",
-        "default_branch_commit_at": "2026-12-23T07:09:16Z",
-        "commit_message": "fix(folly): stop calling nallocx without jemalloc on aarch64 (#538)",
-        "commit_sha": "721c286",
-        "is_ref_only_push": false
-      },
-      {
         "name": "DeepJIT",
         "stars": 507,
         "default_branch": "main",
@@ -250,7 +250,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28230,
+        "stars": 28231,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -260,7 +260,7 @@
       },
       {
         "name": "DeepEP",
-        "stars": 10550,
+        "stars": 10552,
         "default_branch": "main",
         "pushed_at": "2026-12-14T05:49:25Z",
         "default_branch_commit_at": "2026-12-14T05:40:35Z",
