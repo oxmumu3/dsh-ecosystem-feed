@@ -2,17 +2,17 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-26T01:56:55+08:00",
+  "updated_at": "2026-12-26T14:41:58+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
       "fallbackUsed": false
     },
-    "awesome_dsh": {
+    "deepseek_opensource": {
       "ok": true,
       "fallbackUsed": false
     },
-    "deepseek_opensource": {
+    "awesome_dsh": {
       "ok": true,
       "fallbackUsed": false
     },
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 300259,
+    "github_stars": 300442,
     "npm_latest": "0.3.0-rc.4",
     "npm_latest_at": "2026-12-17T12:17:16.542Z",
     "npm_alpha": "0.4.0-alpha.1",
@@ -80,34 +80,119 @@
       }
     ]
   },
+  "deepseek_opensource": {
+    "org": "deepseek-ai",
+    "repos": [
+      {
+        "name": "3FS",
+        "stars": 12828,
+        "default_branch": "vnext",
+        "pushed_at": "2026-12-25T06:24:54Z",
+        "default_branch_commit_at": "2026-12-25T06:24:54Z",
+        "commit_message": "fix(fdb): handle FDB 7.3 retryable error codes (#545)",
+        "commit_sha": "20e7166",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "deepseek-harness",
+        "stars": 300442,
+        "default_branch": "master",
+        "pushed_at": "2026-12-23T13:48:56Z",
+        "default_branch_commit_at": "2026-12-23T13:11:00Z",
+        "commit_message": "Merge pull request #11071 from deepseek-harness/worktree-release-vendor-0.4.0-alpha.1",
+        "commit_sha": "e018ed8",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepEP-Ascend",
+        "stars": 393,
+        "default_branch": "main",
+        "pushed_at": "2026-12-23T08:47:32Z",
+        "default_branch_commit_at": "2026-12-23T08:47:32Z",
+        "commit_message": "docs: add Ascend/DeepEP to Community forks in README (#41)",
+        "commit_sha": "574659e",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepJIT",
+        "stars": 507,
+        "default_branch": "main",
+        "pushed_at": "2026-12-22T05:27:46Z",
+        "default_branch_commit_at": "2026-12-22T05:25:47Z",
+        "commit_message": "Add support for per-compile extra disk cache metadata (#62)",
+        "commit_sha": "ca6c35f",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepInfer",
+        "stars": 28241,
+        "default_branch": "main",
+        "pushed_at": "2026-12-16T04:18:04Z",
+        "default_branch_commit_at": "2026-12-16T04:16:08Z",
+        "commit_message": "fix(sampler): fall back to EOS for fully masked logits",
+        "commit_sha": "cdd32f0",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "DeepEP",
+        "stars": 10556,
+        "default_branch": "main",
+        "pushed_at": "2026-12-14T05:49:25Z",
+        "default_branch_commit_at": "2026-12-14T05:40:35Z",
+        "commit_message": "Split signal and data NCCL windows (#863)",
+        "commit_sha": "009ee50",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "FlashMLA",
+        "stars": 13384,
+        "default_branch": "main",
+        "pushed_at": "2026-12-02T08:27:58Z",
+        "default_branch_commit_at": "2026-12-02T08:27:57Z",
+        "commit_message": "Fix the Ascend sparse prefill when topk_length is 0 (#258)",
+        "commit_sha": "98cea92",
+        "is_ref_only_push": false
+      },
+      {
+        "name": "dsh-libreoffice-kit",
+        "stars": 256,
+        "default_branch": "master",
+        "pushed_at": "2026-12-01T06:44:31Z",
+        "default_branch_commit_at": "2026-12-01T05:06:16Z",
+        "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
+        "commit_sha": "103dba4",
+        "is_ref_only_push": false
+      }
+    ]
+  },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
     "updated": "2026-12-25",
-    "total_count": 17465,
+    "total_count": 17549,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3482
+        "count": 3495
       },
       {
         "category": "tools",
-        "count": 2536
+        "count": 2548
       },
       {
         "category": "session",
-        "count": 1381
+        "count": 1391
       },
       {
         "category": "workflow",
-        "count": 1176
+        "count": 1183
       },
       {
         "category": "dev",
-        "count": 943
+        "count": 950
       },
       {
         "category": "usage",
-        "count": 909
+        "count": 913
       }
     ],
     "daily_added_7d": {
@@ -127,10 +212,10 @@
         130,
         148,
         232,
-        92
+        176
       ],
-      "sum_7d": 1131,
-      "avg_7d": 162,
+      "sum_7d": 1215,
+      "avg_7d": 174,
       "peak": {
         "date": "2026-12-24",
         "count": 232
@@ -202,91 +287,6 @@
         "summary_zh": "千星沙箱外置 2D 模拟器，解决在游戏内反复调试 UI 与 Lua 脚本效率低的问题，让 AI 与开发者无需启动游戏客户端即可预览、渲染并试玩奇域界面。注：注册了未接入 DSH 路由准入的 HTTP…",
         "url": "https://github.com/duduk233/miliastra-beyond-simulator",
         "page": "https://awesome-dsh-plugin.com/p/duduk233/miliastra-beyond-simulator/"
-      }
-    ]
-  },
-  "deepseek_opensource": {
-    "org": "deepseek-ai",
-    "repos": [
-      {
-        "name": "3FS",
-        "stars": 12785,
-        "default_branch": "vnext",
-        "pushed_at": "2026-12-25T06:24:54Z",
-        "default_branch_commit_at": "2026-12-25T06:24:54Z",
-        "commit_message": "fix(fdb): handle FDB 7.3 retryable error codes (#545)",
-        "commit_sha": "20e7166",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "deepseek-harness",
-        "stars": 300259,
-        "default_branch": "master",
-        "pushed_at": "2026-12-23T13:48:56Z",
-        "default_branch_commit_at": "2026-12-23T13:11:00Z",
-        "commit_message": "Merge pull request #11071 from deepseek-harness/worktree-release-vendor-0.4.0-alpha.1",
-        "commit_sha": "e018ed8",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepEP-Ascend",
-        "stars": 392,
-        "default_branch": "main",
-        "pushed_at": "2026-12-23T08:47:32Z",
-        "default_branch_commit_at": "2026-12-23T08:47:32Z",
-        "commit_message": "docs: add Ascend/DeepEP to Community forks in README (#41)",
-        "commit_sha": "574659e",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepJIT",
-        "stars": 507,
-        "default_branch": "main",
-        "pushed_at": "2026-12-22T05:27:46Z",
-        "default_branch_commit_at": "2026-12-22T05:25:47Z",
-        "commit_message": "Add support for per-compile extra disk cache metadata (#62)",
-        "commit_sha": "ca6c35f",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepInfer",
-        "stars": 28237,
-        "default_branch": "main",
-        "pushed_at": "2026-12-16T04:18:04Z",
-        "default_branch_commit_at": "2026-12-16T04:16:08Z",
-        "commit_message": "fix(sampler): fall back to EOS for fully masked logits",
-        "commit_sha": "cdd32f0",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "DeepEP",
-        "stars": 10555,
-        "default_branch": "main",
-        "pushed_at": "2026-12-14T05:49:25Z",
-        "default_branch_commit_at": "2026-12-14T05:40:35Z",
-        "commit_message": "Split signal and data NCCL windows (#863)",
-        "commit_sha": "009ee50",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "FlashMLA",
-        "stars": 13384,
-        "default_branch": "main",
-        "pushed_at": "2026-12-02T08:27:58Z",
-        "default_branch_commit_at": "2026-12-02T08:27:57Z",
-        "commit_message": "Fix the Ascend sparse prefill when topk_length is 0 (#258)",
-        "commit_sha": "98cea92",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "dsh-libreoffice-kit",
-        "stars": 255,
-        "default_branch": "master",
-        "pushed_at": "2026-12-01T06:44:31Z",
-        "default_branch_commit_at": "2026-12-01T05:06:16Z",
-        "commit_message": "Merge pull request #102 from deepseek-harness/release/0.2.5",
-        "commit_sha": "103dba4",
-        "is_ref_only_push": false
       }
     ]
   },
