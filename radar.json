@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-27T00:59:11+08:00",
+  "updated_at": "2026-12-27T14:36:08+08:00",
   "source_status": {
     "awesome_dsh": {
       "ok": true,
@@ -23,55 +23,55 @@
   },
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-25",
-    "total_count": 17549,
+    "updated": "2026-12-26",
+    "total_count": 17665,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3495
+        "count": 3523
       },
       {
         "category": "tools",
-        "count": 2548
+        "count": 2567
       },
       {
         "category": "session",
-        "count": 1391
+        "count": 1400
       },
       {
         "category": "workflow",
-        "count": 1183
+        "count": 1193
       },
       {
         "category": "dev",
-        "count": 950
+        "count": 951
       },
       {
         "category": "usage",
-        "count": 913
+        "count": 918
       }
     ],
     "daily_added_7d": {
       "dates": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "counts": [
-        161,
         156,
         212,
         130,
         148,
         232,
-        176
+        176,
+        117
       ],
-      "sum_7d": 1215,
-      "avg_7d": 174,
+      "sum_7d": 1171,
+      "avg_7d": 167,
       "peak": {
         "date": "2026-12-24",
         "count": 232
@@ -149,7 +149,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 300648,
+    "github_stars": 300855,
     "npm_latest": "0.3.0-rc.5",
     "npm_latest_at": "2026-12-23T08:53:49.713Z",
     "npm_alpha": "0.4.0-alpha.3",
@@ -210,7 +210,7 @@
     "repos": [
       {
         "name": "deepseek-harness",
-        "stars": 300648,
+        "stars": 300855,
         "default_branch": "master",
         "pushed_at": "2026-12-26T16:13:33Z",
         "default_branch_commit_at": "2026-12-26T15:42:48Z",
@@ -220,7 +220,7 @@
       },
       {
         "name": "3FS",
-        "stars": 12865,
+        "stars": 12909,
         "default_branch": "vnext",
         "pushed_at": "2026-12-25T06:24:54Z",
         "default_branch_commit_at": "2026-12-25T06:24:54Z",
@@ -230,7 +230,7 @@
       },
       {
         "name": "DeepEP-Ascend",
-        "stars": 393,
+        "stars": 394,
         "default_branch": "main",
         "pushed_at": "2026-12-23T08:47:32Z",
         "default_branch_commit_at": "2026-12-23T08:47:32Z",
@@ -240,7 +240,7 @@
       },
       {
         "name": "DeepJIT",
-        "stars": 508,
+        "stars": 509,
         "default_branch": "main",
         "pushed_at": "2026-12-22T05:27:46Z",
         "default_branch_commit_at": "2026-12-22T05:25:47Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28248,
+        "stars": 28252,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -260,7 +260,7 @@
       },
       {
         "name": "DeepEP",
-        "stars": 10556,
+        "stars": 10557,
         "default_branch": "main",
         "pushed_at": "2026-12-14T05:49:25Z",
         "default_branch_commit_at": "2026-12-14T05:40:35Z",
@@ -270,7 +270,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13385,
+        "stars": 13386,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
@@ -280,7 +280,7 @@
       },
       {
         "name": "dsh-libreoffice-kit",
-        "stars": 256,
+        "stars": 258,
         "default_branch": "master",
         "pushed_at": "2026-12-01T06:44:31Z",
         "default_branch_commit_at": "2026-12-01T05:06:16Z",
