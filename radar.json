@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-29T05:43:02+08:00",
+  "updated_at": "2026-12-29T15:41:11+08:00",
   "source_status": {
     "dsh_host": {
       "ok": true,
@@ -24,7 +24,7 @@
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 301688,
+    "github_stars": 301924,
     "npm_latest": "0.4.0-rc.1",
     "npm_latest_at": "2026-12-26T16:31:22.367Z",
     "npm_alpha": "0.4.0-alpha.3",
@@ -83,31 +83,31 @@
   "awesome_dsh": {
     "source_url": "https://awesome-dsh-plugin.com/plugins.json",
     "updated": "2026-12-28",
-    "total_count": 18015,
+    "total_count": 18103,
     "top_categories": [
       {
         "category": "ui",
-        "count": 3576
+        "count": 3592
       },
       {
         "category": "tools",
-        "count": 2618
+        "count": 2629
       },
       {
         "category": "session",
-        "count": 1426
+        "count": 1432
       },
       {
         "category": "workflow",
-        "count": 1230
+        "count": 1237
       },
       {
         "category": "dev",
-        "count": 967
+        "count": 972
       },
       {
         "category": "usage",
-        "count": 939
+        "count": 943
       }
     ],
     "daily_added_7d": {
@@ -127,10 +127,10 @@
         175,
         117,
         230,
-        124
+        213
       ],
-      "sum_7d": 1155,
-      "avg_7d": 165,
+      "sum_7d": 1244,
+      "avg_7d": 178,
       "peak": {
         "date": "2026-12-24",
         "count": 232
@@ -141,7 +141,7 @@
         "name": "100x-engineer-skill",
         "owner": "DeadInternetStudios",
         "added": "2026-12-25",
-        "stars": 10933,
+        "stars": 11473,
         "downloads": null,
         "category": "skill",
         "summary_zh": "为 DeepSeek Harness 引入 14 项 100x 工程技能，将 100x CLI 加入工具 PATH，并按 DSH 规范适配子智能体委派与模型配置指引（因 DSH 不暴露校验日志，审查…",
@@ -152,8 +152,8 @@
         "name": "dsh-live-compact",
         "owner": "Tranquillitatis-Lab",
         "added": "2026-12-22",
-        "stars": 597,
-        "downloads": 24196,
+        "stars": 601,
+        "downloads": 26732,
         "category": "session",
         "summary_zh": "在 DSH 会话里就地压缩上下文：先备份原文，再在本地归档过长的工具输出、缩短旧结果，并保留切点之前的缓存前缀；只有阶段折叠更划算或上下文窗口紧张时，才让模型整理摘要。",
         "url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact",
@@ -163,7 +163,7 @@
         "name": "agent-plugin",
         "owner": "ChatCut-Inc",
         "added": "2026-12-25",
-        "stars": 1233,
+        "stars": 1240,
         "downloads": null,
         "category": "tools",
         "summary_zh": "直连本机 ChatCut Desktop MCP（`mcp__chatcut_desktop__*`），在 DeepSeek Harness 中完成可编辑多轨视频剪辑、口播精剪、字幕、MG 动效、爆…",
@@ -175,7 +175,7 @@
         "owner": "data-ai-platform",
         "added": "2026-12-24",
         "stars": 0,
-        "downloads": 18353,
+        "downloads": 18441,
         "category": "tools",
         "summary_zh": "在 DeepSeek Harness 中管理数据平台语义库、知识项与数据连接，并把分析结论或问题生成动态 HTML 看板，支持在 DSH 内预览。",
         "url": "https://github.com/data-ai-platform/dsh-ai-data-dashboard",
@@ -186,7 +186,7 @@
         "owner": "data-ai-platform",
         "added": "2026-12-24",
         "stars": 2,
-        "downloads": 17875,
+        "downloads": 17955,
         "category": "tools",
         "summary_zh": "把已有的数据报告、报表或分析结论生成 HTML 报告、网页或数据看板：在 DeepSeek Harness 中发起 HTML 报告生成、等待完成、定位产物、预览网页，并到数据平台查看或编辑报告。",
         "url": "https://github.com/data-ai-platform/dsh-ai-html-report",
@@ -196,8 +196,8 @@
         "name": "dsh-skydive-win",
         "owner": "lzx6133-cloud-all",
         "added": "2026-12-22",
-        "stars": 153,
-        "downloads": 6153,
+        "stars": 160,
+        "downloads": 6528,
         "category": "ui",
         "summary_zh": "Windows 悬浮窗：独立会话窗口 + 卡片内授权 + 实时语音控制。任务执行中直接插话改方向，说停就立刻停；云端识别（DeepSeek）优先、本地 SenseVoice 兜底，语音包按需自动下载。",
         "url": "https://github.com/lzx6133-cloud-all/dsh-skydive-win",
@@ -220,7 +220,7 @@
       },
       {
         "name": "deepseek-harness",
-        "stars": 301688,
+        "stars": 301924,
         "default_branch": "master",
         "pushed_at": "2026-12-26T16:13:33Z",
         "default_branch_commit_at": "2026-12-26T15:42:48Z",
@@ -230,7 +230,7 @@
       },
       {
         "name": "3FS",
-        "stars": 13045,
+        "stars": 13067,
         "default_branch": "vnext",
         "pushed_at": "2026-12-25T06:24:54Z",
         "default_branch_commit_at": "2026-12-25T06:24:54Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28282,
+        "stars": 28286,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -270,7 +270,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13389,
+        "stars": 13391,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
