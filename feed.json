@@ -1,8 +1,8 @@
 {
   "name": "dsh-ecosystem-feed",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-01T21:30:00+08:00",
-  "latest_day": "2026-12-01",
+  "updated_at": "2026-12-31T21:25:00+08:00",
+  "latest_day": "2026-12-31",
   "days": [
     "2026-10-25",
     "2026-11-01",
@@ -30,15 +30,40 @@
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
   ],
   "coverage": {
     "note": "MVP backfill from Creator Mode packs + monitor; not full X history; ongoing via evening routine.",
     "range": [
       "2026-10-25",
-      "2026-12-01"
+      "2026-12-31"
     ],
-    "item_count": 261
+    "item_count": 439
   },
   "mvp": {
     "public_pull": true,
@@ -49,17 +74,1761 @@
   },
   "items": [
     {
-      "id": "2127576665911869876",
-      "date": "2026-12-01",
-      "url": "https://x.com/CyberKanjousen/status/2127576665911869876",
-      "title": "有人报告：在基于 DSH 的会话里提到某个词，当前会话会被锁死，只能重建",
-      "why": "这不是又一条安全传闻，而是「误伤之后这次会话没法继续」的产品伤害。作者后来把锅记在 DSH 上，楼下有对照说同一 API 在别的壳里不会被锁。社区猜测是请求带了 Harness 指纹头后被额外风控，但还没有独立抓包，先当待核机制，不要当成绕过教程",
+      "id": "2138566059380666743",
+      "date": "2026-12-31",
+      "url": "https://x.com/FiniYang/status/2138566059380666743",
+      "title": "开源 AI 游戏工坊 DSH Game Studio：一份工程一键打 5 平台包",
+      "why": "想在 DSH 里从零做小游戏并直接打包分发到多平台的独立创作者，可以直接试用这套开源插件省去繁琐的跨端构建配置",
+      "tags": [
+        "plugin",
+        "open-source",
+        "creative"
+      ],
+      "source_handle": "FiniYang"
+    },
+    {
+      "id": "2138494881974628554",
+      "date": "2026-12-31",
+      "url": "https://x.com/jiezhang021/status/2138494881974628554",
+      "title": "外贸生产项目 lalogo-sales-agent 脱敏开源，复盘 DSH 落地实战三大踩坑",
+      "why": "准备把 DSH 用到真实业务生产环境（不只是写 demo）的团队，可以直接参考这套已跑通的开源外贸 Agent 架构与排坑清单",
+      "tags": [
+        "open-source",
+        "practice",
+        "production"
+      ],
+      "source_handle": "jiezhang021"
+    },
+    {
+      "id": "2138451770061857026",
+      "date": "2026-12-31",
+      "url": "https://x.com/WillDobrev/status/2138451770061857026",
+      "title": "DSH 8 条实操省钱攻略：按任务开新会话、少用 /compact、配 dsh-ops 与 dsh-flash-presets",
+      "why": "按量付费跑 DSH 账单偏高的用户可直接照抄这套配置组合（清闲置 skill + 开 PTC + 按难度调 effort），立竿见影降 Token 消耗",
+      "tags": [
+        "cost",
+        "practice",
+        "plugin"
+      ],
+      "source_handle": "WillDobrev"
+    },
+    {
+      "id": "2138591576679178576",
+      "date": "2026-12-31",
+      "url": "https://x.com/PerfectPan1/status/2138591576679178576",
+      "title": "Estela 1.0（@rivus/dsh-estela）开源：本地 18 种 Agent 会话日志 DevTools，可查 compaction 与 Token 成本",
+      "why": "想排查 Agent 为什么变傻、上下文在哪次压缩后失真或 Token 花在哪儿的开发者，可直接把 @rivus/dsh-estela 嵌进 DSH 面板做复盘",
+      "tags": [
+        "plugin",
+        "devtools",
+        "open-source"
+      ],
+      "source_handle": "PerfectPan1"
+    },
+    {
+      "id": "2138447403883860451",
+      "date": "2026-12-31",
+      "url": "https://x.com/philipshen88/status/2138447403883860451",
+      "title": "DSH v0.4.0-rc.1 两项实用新特性拆解：会话全文搜索与辅助任务独立配小模型",
+      "why": "日常重度用 DSH 觉得翻旧记录费劲或 API 消耗高的人，升级后可一键检索历史会话并把摘要/标题等辅助任务切给便宜小模型省钱",
+      "tags": [
+        "official",
+        "cost",
+        "practice"
+      ],
+      "source_handle": "philipshen88"
+    },
+    {
+      "id": "2138422082866405462",
+      "date": "2026-12-31",
+      "url": "https://x.com/yuYuan44489/status/2138422082866405462",
+      "title": "DSH 官方 Linux x64 AppImage 上线实测：单文件免 Node.js 开跑，附当前支持边界",
+      "why": "Linux 桌面用户现在可直接下载单文件开箱跑 DSH（基于 0.4.0-rc.1，支持后台长任务与应用内更新），但 ARM64 与操控电脑功能暂未覆盖",
+      "tags": [
+        "official",
+        "linux",
+        "release"
+      ],
+      "source_handle": "yuYuan44489"
+    },
+    {
+      "id": "2138558114253451686",
+      "date": "2026-12-31",
+      "url": "https://x.com/MiWaAilearning/status/2138558114253451686",
+      "title": "白板私教插件 DSH-Grind 0.5.0 发布：新增拖拽交互搭图、手写/拍照答题与 Obsidian 导入",
+      "why": "用 DSH 自学数理化或考研的人可直接升级体验交互式白板；作者提醒新安装时务必加上 @0.5.0 避免装到旧版本",
+      "tags": [
+        "plugin",
+        "education",
+        "release"
+      ],
+      "source_handle": "MiWaAilearning"
+    },
+    {
+      "id": "2138553850701222115",
+      "date": "2026-12-31",
+      "url": "https://x.com/taherel88144386/status/2138553850701222115",
+      "title": "安全预警：npm 包 dsh-codex-style-computer-use@2.2.6 被 GitHub Advisory 标记含恶意代码（GHSA-97h3-pwwp-vjwc）",
+      "why": "装过同名第三方计算机操控插件的 DSH 用户需立即卸载排查并轮换本机 API Key 与凭据，装新插件前务必核对作者仓库与版本",
+      "tags": [
+        "security",
+        "warning",
+        "plugin"
+      ],
+      "source_handle": "taherel88144386"
+    },
+    {
+      "id": "2138177807780077670",
+      "date": "2026-12-30",
+      "url": "https://x.com/yayajj666/status/2138177807780077670",
+      "title": "DSH v0.4.0-rc.2 桌面端避坑预警：限流重试致会话损坏（#17000）与疑似内存泄漏（#17004）",
+      "why": "准备把桌面端升到 0.4.0-rc.2 的用户建议先观望或备份本地会话记录，避免遇到接口限流自动重试/切模型后对话打不开",
+      "tags": [
+        "release",
+        "0.4.0",
+        "bugfix",
+        "desktop"
+      ],
+      "source_handle": "yayajj666"
+    },
+    {
+      "id": "2138183958613598440",
+      "date": "2026-12-30",
+      "url": "https://x.com/menggengda/status/2138183958613598440",
+      "title": "开源手机端伴侣 DSHarness Go 上架 App Store：支持自配 API、盯电脑任务与实时语音",
+      "why": "想在出门时用手机查看电脑上的 DSH 任务或语音下指令的用户多了一个新选择（安卓免费、iOS 买断且预告元旦限免 7 天）",
+      "tags": [
+        "mobile",
+        "ios",
+        "open-source",
+        "voice"
+      ],
+      "source_handle": "menggengda"
+    },
+    {
+      "id": "2138197497625342147",
+      "date": "2026-12-30",
+      "url": "https://x.com/Kalyan418791/status/2138197497625342147",
+      "title": "@mokuyoaxis/dsh-iris@0.4.0 发布：一包四入口覆盖图/视频/音频与 ComfyUI，已验 37 个 DSH 版本",
+      "why": "需要在 DSH 里做多模态生成或接本地 ComfyUI 的用户可以一包搞定（同时提供独立 Web / MCP / CLI / 原生插件），升级 0.4 的开发者也能参考其 compatibility.maxExclusive 适配经验",
+      "tags": [
+        "plugin",
+        "multimodal",
+        "mcp",
+        "0.4.0"
+      ],
+      "source_handle": "Kalyan418791"
+    },
+    {
+      "id": "2138256919886479427",
+      "date": "2026-12-30",
+      "url": "https://x.com/jbplayAI/status/2138256919886479427",
+      "title": "开源垂类工作台 BuildSeek（BS工程资料工作台）发布，基于 DSH 处理工程填表与核量",
+      "why": "施工/工程资料团队或想看 DSH 如何落地垂直行业表格工作流的开发者，可以直接参考这套开源项目的表单核对与编号自动化思路",
+      "tags": [
+        "plugin",
+        "workflow",
+        "open-source",
+        "vertical"
+      ],
+      "source_handle": "jbplayAI"
+    },
+    {
+      "id": "2138259379669639361",
+      "date": "2026-12-30",
+      "url": "https://x.com/YionxpYi/status/2138259379669639361",
+      "title": "830 会话 / 83.4 亿 Token 年度本地 Coding Agent 实测账单：DSH 占 64.6%，97.3% 来自缓存命中",
+      "why": "想评估长期重度使用 DSH、Claude Code 等本地 Agent 真实 Token 消耗与缓存收益的开发者，可拿这份大样本日志做成本测算参考",
+      "tags": [
+        "benchmark",
+        "usage",
+        "cost"
+      ],
+      "source_handle": "YionxpYi"
+    },
+    {
+      "id": "2138188736009527354",
+      "date": "2026-12-30",
+      "url": "https://x.com/xyzone2008/status/2138188736009527354",
+      "title": "多客户端横向实测：DeepSeek Harness vs Codex vs Claude Code vs Pi Agent（配 V4.1 Flash）",
+      "why": "纠结同一模型在不同 Agent 客户端下写代码和写方案到底差多少的用户，可以先看这篇按返工率和直接可用度拆解的实测对比再决定混用策略",
+      "tags": [
+        "review",
+        "comparison",
+        "workflow"
+      ],
+      "source_handle": "xyzone2008"
+    },
+    {
+      "id": "gh-dsh-v0.4.1-alpha.1",
+      "date": "2026-12-29",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1",
+      "title": "DeepSeek Harness 发布 v0.4.1-alpha.1：会话模式精简为智能体/聊天、升级自动审查与 Cordis 插件接口",
+      "why": "想提前体验新交互（后台网页输入不再抢主窗口焦点、按预设开关 Computer Use、修 Linux AppImage 沙箱）的用户，以及需要按升级指南迁移 ctx.use()/writeText 的插件开发者应优先查看",
+      "tags": [
+        "official",
+        "release",
+        "0.4.1",
+        "cordis"
+      ],
+      "source_handle": "deepseek-ai"
+    },
+    {
+      "id": "2137883443828764881",
+      "date": "2026-12-29",
+      "url": "https://x.com/ZDegress/status/2137883443828764881",
+      "title": "DSH v0.4.0-rc.2 与 0.4.1-alpha.1 分支拆解：rc.2 仅 2 项修复，主线领先 299 个 Commit",
+      "why": "看到 rc.2 发布准备升级的用户可快速分清维护分支（仅修 0644 文件权限与分叉按钮）与 0.4.1 主线的差异，避免误判版本更新范围",
+      "tags": [
+        "release",
+        "0.4.0",
+        "changelog"
+      ],
+      "source_handle": "ZDegress"
+    },
+    {
+      "id": "2137886037376442375",
+      "date": "2026-12-29",
+      "url": "https://x.com/qiujunyi5/status/2137886037376442375",
+      "title": "单卡 RTX 3060 + Qwen4-35B-A3B 横评 9 款 Coding Agent：DSH 全部通过但耗时与 Token 消耗最高",
+      "why": "在 12GB 显存本地跑小参数模型的 DSH 用户，可直观看到当前 DSH（20m18s / 131.4K token）与 Codex（3m59s / 23.5K token）的效率差距，便于针对性调优或搭配输出压缩插件",
+      "tags": [
+        "benchmark",
+        "local-model",
+        "performance"
+      ],
+      "source_handle": "qiujunyi5"
+    },
+    {
+      "id": "2137619242715660439",
+      "date": "2026-12-29",
+      "url": "https://x.com/Sha1rholder/status/2137619242715660439",
+      "title": "Linux AppImage 在 NixOS 打包实测：持久化 Bash 后端硬编码 /bin/bash 导致非 FHS 发行版报错",
+      "why": "在 NixOS 等非 FHS Linux 发行版上尝鲜官方 AppImage 的用户，可提前避坑该兼容性问题并跟踪后续改为 $PATH 查找 Bash 的修复",
+      "tags": [
+        "linux",
+        "nixos",
+        "bug"
+      ],
+      "source_handle": "Sha1rholder"
+    },
+    {
+      "id": "2137896364134797728",
+      "date": "2026-12-29",
+      "url": "https://x.com/Michael_liyang/status/2137896364134797728",
+      "title": "miuAgent 登陆 Show HN：免安装免注册在浏览器本地运行 DeepSeek Harness",
+      "why": "想零门槛体验 DSH 或在受限环境下临时使用的用户，可直接打开开源网页端运行，文件保留在浏览器本地且密钥与智能体隔离",
+      "tags": [
+        "web",
+        "open-source",
+        "tools"
+      ],
+      "source_handle": "Michael_liyang"
+    },
+    {
+      "id": "2137874539816374419",
+      "date": "2026-12-29",
+      "url": "https://x.com/Su6689/status/2137874539816374419",
+      "title": "新插件 dsh-muse-mailbox：用本地 JSON 文件信箱实现 Muse 无隧道派活给 DSH",
+      "why": "同时用 Muse 和 DSH 的用户无需配置隧道或内网穿透，通过本地 inbox/outbox JSON 文件就能把任务交给 DSH 执行并自动回传结果",
+      "tags": [
+        "plugin",
+        "workflow",
+        "muse"
+      ],
+      "source_handle": "Su6689"
+    },
+    {
+      "id": "2137539406747816359",
+      "date": "2026-12-28",
+      "url": "https://x.com/tianyi/status/2137539406747816359",
+      "title": "DeepSeek Harness 官方 Linux AppImage 桌面安装包上线",
+      "why": "在 Linux 桌面端使用 DSH 的用户可直接下载官方单文件 AppImage（download.deepseek.com）免折腾运行，并可直接在原帖下反馈兼容问题",
+      "tags": [
+        "official",
+        "linux",
+        "release"
+      ],
+      "source_handle": "tianyi"
+    },
+    {
+      "id": "2137496287557869770",
+      "date": "2026-12-28",
+      "url": "https://x.com/leo114119/status/2137496287557869770",
+      "title": "DeepSeek Harness 0.4.0-rc.1 更新解读：全会话搜索、按任务分流辅助模型与多目录工作区",
+      "why": "准备升级 0.4.0 候选版的用户和插件开发者可快速看清三大核心更新与插件接口改动，同时留意 npm latest 标签已指向 rc.1 的升级风险",
+      "tags": [
+        "release",
+        "0.4.0",
+        "changelog"
+      ],
+      "source_handle": "leo114119"
+    },
+    {
+      "id": "2137488595514708281",
+      "date": "2026-12-28",
+      "url": "https://x.com/superalesha/status/2137488595514708281",
+      "title": "社区代码审计：DSH 默认遥测、会话日志附带与本地模型标题路由排查项",
+      "why": "用本地模型或在意代码隐私的用户可按帖内清单逐项核对 dsh_session_log、反馈上报与辅助模型默认路由开关（社区补充：未配 DeepSeek 账号/Key 的纯本地配置不会走 DeepSeek 标题接口）",
+      "tags": [
+        "privacy",
+        "security",
+        "local-model"
+      ],
+      "source_handle": "superalesha"
+    },
+    {
+      "id": "2137504881154121785",
+      "date": "2026-12-28",
+      "url": "https://x.com/yb2698/status/2137504881154121785",
+      "title": "Qwen4-35B-A3B-dsh-adapted 开源发布：面向 DSH 的编码 LoRA 省 33%–41% 输出 Token",
+      "why": "在本地用 Qwen4-35B-A3B 搭配 DSH 写代码的用户可直接试用该 LoRA/GGUF 权重，在常用推理档位显著减少冗余输出并提速",
+      "tags": [
+        "local-model",
+        "lora",
+        "cost"
+      ],
+      "source_handle": "yb2698"
+    },
+    {
+      "id": "2137367941649780834",
+      "date": "2026-12-28",
+      "url": "https://x.com/GoGoFly23/status/2137367941649780834",
+      "title": "DSH 接入嘉立创 EDA 专业版全流程实测：一句话自动画原理图、布线并导 Gerber/BOM",
+      "why": "硬件与电子工程开发者可参考 EngiAxis Connector 插件的接入方式，把 DSH 从软件编码延伸到 PCB 自动化设计工作流",
+      "tags": [
+        "plugin",
+        "hardware",
+        "eda"
+      ],
+      "source_handle": "GoGoFly23"
+    },
+    {
+      "id": "2137487919925583965",
+      "date": "2026-12-28",
+      "url": "https://x.com/_ExploreAI/status/2137487919925583965",
+      "title": "开源本地 Token 监控插件 FUEL Free：火焰图定位缓存掉命中与上下文暴涨",
+      "why": "想搞清每轮对话 Token 烧在哪里又不愿上传提示词和代码的用户，可用这套 MIT 开源插件在本地 SQLite 复盘费用与缓存命中率",
+      "tags": [
+        "plugin",
+        "cost",
+        "open-source"
+      ],
+      "source_handle": "_ExploreAI"
+    },
+    {
+      "id": "2137357309466870065",
+      "date": "2026-12-28",
+      "url": "https://x.com/iCreator_0/status/2137357309466870065",
+      "title": "DSH/Pi 新插件 dsh-qask 上架：多模型并排对比 + 独立 git worktree 分工写代码",
+      "why": "经常拿同一个需求对比多个模型方案的开发者，可用它将问题一键广播给多模型并在独立 worktree 并行产出后挑优合回分支",
+      "tags": [
+        "plugin",
+        "workflow",
+        "multi-model"
+      ],
+      "source_handle": "iCreator_0"
+    },
+    {
+      "id": "2136173563660935654",
+      "date": "2026-12-25",
+      "url": "https://x.com/tommyyu/status/2136173563660935654",
+      "title": "SWE-Bench-ProMax v2 第三方评测：同模型在 DSH 下 43.8% 对 Claude Code 37.8%",
+      "why": "在评估是否把 DeepSeek V4.1 Flash 切到 DSH 的用户，可直接参考同一模型在不同编排层下的通过率与单题成本差异（$0.16 vs $0.10）",
+      "tags": [
+        "benchmark",
+        "harness",
+        "cost"
+      ],
+      "source_handle": "tommyyu"
+    },
+    {
+      "id": "2136383916437393732",
+      "date": "2026-12-25",
+      "url": "https://x.com/cccch1mneyyyy/status/2136383916437393732",
+      "title": "DSH-Go v2.3.0 发布：Android 端 Skydive 切至低延迟 WebRTC 实时看屏与语音操控",
+      "why": "想在手机端远程实时看屏、语音指挥并点击操作的用户可关注此次更新，同时留意目前仍依赖 ChatGPT 登录与误触发确认缺口",
+      "tags": [
+        "mobile",
+        "webrtc",
+        "release"
+      ],
+      "source_handle": "cccch1mneyyyy"
+    },
+    {
+      "id": "2136313269568799204",
+      "date": "2026-12-25",
+      "url": "https://x.com/tianfeng/status/2136313269568799204",
+      "title": "Rowel 上架全球 App Store：面向 DSH 的开源端到端加密 iPhone 审批客户端",
+      "why": "经常因桌面端权限审批卡住后台任务的用户，可用全栈 MIT 的手机端预览完整命令与 diff 后审批（当前支持 DSH 0.2–0.3）",
+      "tags": [
+        "mobile",
+        "ios",
+        "open-source",
+        "approval"
+      ],
+      "source_handle": "tianfeng"
+    },
+    {
+      "id": "2136422485352493405",
+      "date": "2026-12-25",
+      "url": "https://x.com/zane_os/status/2136422485352493405",
+      "title": "DSH 0.4.0-alpha.1 Auto-review 独立审查模型配置拆解",
+      "why": "正在试用 0.4.0-alpha.1 的用户可按任务与安全要求拆分「干活模型」和「自动审查模型」及推理强度，降低人工审批打断",
+      "tags": [
+        "release",
+        "auto-review",
+        "workflow"
+      ],
+      "source_handle": "zane_os"
+    },
+    {
+      "id": "2136382580341792842",
+      "date": "2026-12-25",
+      "url": "https://x.com/edioxu/status/2136382580341792842",
+      "title": "本地模型接入 DSH 避坑：Qwen4-35B-A3B 81.5% 缓存命中与双端 131072 上下文同步",
+      "why": "打算把本地推理服务接入 DSH 的用户可少踩一次坑：推理端上限与 DSH 的 contextWindow 必须两端同步改到 131072 才不报错",
+      "tags": [
+        "local-model",
+        "cache",
+        "tips"
+      ],
+      "source_handle": "edioxu"
+    },
+    {
+      "id": "gh-release-dsh-v0.4.0-alpha.1",
+      "date": "2026-12-24",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-alpha.1",
+      "title": "DeepSeek Harness 发布 dsh-v0.4.0-alpha.1：内置辅助模型分流、多目录工作区与双栏插件管理",
+      "why": "可以把标题总结、翻译、时间线和自动审查等杂活分流给更便宜快速的辅助模型，不拖慢主模型写代码；插件管理也改成双栏导航+固定搜索框，找插件和导入 Kimi Code/Antigravity MCP 更顺手",
+      "tags": [
+        "release",
+        "official",
+        "workflow"
+      ],
+      "source_handle": "DeepSeekHarness"
+    },
+    {
+      "id": "2135953534709555354",
+      "date": "2026-12-24",
+      "url": "https://x.com/cccch1mneyyyy/status/2135953534709555354",
+      "title": "DSH-Go（72.6k⭐）误封一夜解封，作者同步推荐终端统一工作台 dsh-TUI（9.3k⭐）",
+      "why": "昨天遇到 DSH-Go 仓库 404 的用户今天可以恢复正常下载更新；重度终端用户还可以试试同作者的 dsh-TUI，在一个清爽终端界面里统一管 DSH、Claude Code 和 Codex",
+      "tags": [
+        "mobile",
+        "tui",
+        "ecosystem"
+      ],
+      "source_handle": "cccch1mneyyyy"
+    },
+    {
+      "id": "2136009998119710996",
+      "date": "2026-12-24",
+      "url": "https://x.com/YouJiacheng/status/2136009998119710996",
+      "title": "官方搜索插件选型实测：dsh-web-search-deepseek 会多耗 Token，高频搜索改用 dsh-web-deepseek-api 更省",
+      "why": "装官方联网搜索插件前先看清计费方式：免次费版会额外吃上下文 Token，按次收费版只收搜索费不耗 Token，高频查资料的用户选对插件能直接省账单",
+      "tags": [
+        "plugin",
+        "cost",
+        "search"
+      ],
+      "source_handle": "YouJiacheng"
+    },
+    {
+      "id": "2136008573843087564",
+      "date": "2026-12-24",
+      "url": "https://x.com/star666nb/status/2136008573843087564",
+      "title": "第三方插件市场 dshopen.org 获社区推荐：支持分类/榜单检索、网页与 DSH 双端使用及作者自助提交",
+      "why": "目录插件已破 9,000 个，不想满 GitHub 翻找的用户可以直接按分类和榜单看安装方式与版本，插件作者也多了一个自助收录分发入口",
+      "tags": [
+        "directory",
+        "finder",
+        "ecosystem"
+      ],
+      "source_handle": "star666nb"
+    },
+    {
+      "id": "2136074905234137168",
+      "date": "2026-12-24",
+      "url": "https://x.com/ddnirvana/status/2136074905234137168",
+      "title": "veriDSH 发布原生 macOS 桌面端：形式化验证微内核承载 DSH 桌面体验",
+      "why": "担心本地 Agent 权限过大或误操作系统的 macOS 用户，现在多了一个底层带形式化验证微内核隔离的桌面运行选项",
+      "tags": [
+        "security",
+        "macos",
+        "desktop"
+      ],
+      "source_handle": "ddnirvana"
+    },
+    {
+      "id": "2136051799576703104",
+      "date": "2026-12-24",
+      "url": "https://x.com/Haosen9527/status/2136051799576703104",
+      "title": "dsh-image-gen 配图工作流实测：一条消息批量规划整组插图，不满意直接拉进画布圈选局部修改",
+      "why": "需要做活动海报、推文或系列插图的用户可以在 DSH 内一次出整套图并在 Studio 挑图、圈改局部，省去在聊天框和修图工具间反复来回导出",
+      "tags": [
+        "plugin",
+        "image",
+        "workflow"
+      ],
+      "source_handle": "Haosen9527"
+    },
+    {
+      "id": "2135715309197967446",
+      "date": "2026-12-23",
+      "url": "https://x.com/tianyi/status/2135715309197967446",
+      "title": "GitHub 自动反垃圾误封 70k-star 客户端 DSH-Go，崔天毅 12 分钟内公开澄清并向 GitHub 喊话",
+      "why": "正在用 DSH-Go 手机端却遇到仓库与安装包 404 的用户不必恐慌——这并非项目跑路或官方下架，而是 GitHub 误封所致，DSH 负责人已公开声援并协助联系解封",
+      "tags": [
+        "official",
+        "mobile",
+        "ecosystem"
+      ],
+      "source_handle": "tianyi"
+    },
+    {
+      "id": "gh-dsh-v0.3.0-rc.5",
+      "date": "2026-12-23",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.5",
+      "title": "DeepSeek Harness 发布 dsh-v0.3.0-rc.5：优化 pwsh 参数兼容与前台超时转后台状态显示",
+      "why": "Windows 用户用 PowerShell 执行命令时少踩一次参数报错，长命令自动转后台后的进度状态也更清晰",
+      "tags": [
+        "release",
+        "windows",
+        "dx"
+      ],
+      "source_handle": "DeepSeekHarness"
+    },
+    {
+      "id": "2135651262263644476",
+      "date": "2026-12-23",
+      "url": "https://x.com/YuGuo936066/status/2135651262263644476",
+      "title": "原生 Web 插件 dsh-weread 发布：把微信读书进度、划线与年度书墙接进 DSH 左侧栏",
+      "why": "微信读书重度用户可以直接在 DSH 侧栏看书架进度并用内置模型流式复盘划线想法，免额外配 AI Key（当前需源码构建接入 web profile）",
+      "tags": [
+        "plugin",
+        "reading",
+        "workflow"
+      ],
+      "source_handle": "YuGuo936066"
+    },
+    {
+      "id": "2135645589631332840",
+      "date": "2026-12-23",
+      "url": "https://x.com/aengus522/status/2135645589631332840",
+      "title": "MCL 云Space 开源 DSH 右侧栏插件：自带开发 skill 支持让 AI 二次定制工作空间",
+      "why": "想在 DSH 里直接嵌个人知识库与协作面板的用户可免切浏览器即改即看，还能通过内置 skill 让 Agent 自己扩展空间功能",
+      "tags": [
+        "plugin",
+        "open-source",
+        "workspace"
+      ],
+      "source_handle": "aengus522"
+    },
+    {
+      "id": "2135653397202419942",
+      "date": "2026-12-23",
+      "url": "https://x.com/jason060101/status/2135653397202419942",
+      "title": "DSH Explore（dshapp.ai）上线新工作流：一句话把 AI 做的作品/小游戏发布给好友玩",
+      "why": "用 DSH 做好交互网页或小游戏后，直接让 Agent 发布成可访问链接发给朋友，省去自己买服务器和配部署的步骤",
+      "tags": [
+        "distribution",
+        "showcase",
+        "ecosystem"
+      ],
+      "source_handle": "jason060101"
+    },
+    {
+      "id": "2135476401549590528",
+      "date": "2026-12-23",
+      "url": "https://x.com/sartvesistem/status/2135476401549590528",
+      "title": "跨订阅用量面板插件：在 DSH 内聚合 Codex 与 Gemini 的 5 小时/周配额倒计时",
+      "why": "在 DSH 里混用多套模型订阅的用户可以一眼看清各家限额与重置倒计时，避免任务跑到一半撞额度，且 Token 不落盘",
+      "tags": [
+        "plugin",
+        "usage",
+        "multi-model"
+      ],
+      "source_handle": "sartvesistem"
+    },
+    {
+      "id": "2135719755931918614",
+      "date": "2026-12-23",
+      "url": "https://x.com/zenzve2x/status/2135719755931918614",
+      "title": "实测 DSH 7 天跑近 1 亿 Token：99.58% 输入缓存命中率下计费仅 ¥8.56",
+      "why": "担心多 Agent 长程工作流烧钱的用户可以参考这组真实账单——把上下文缓存命中率稳住后，重度跑一周的实际花销远低于预期",
+      "tags": [
+        "cost",
+        "cache",
+        "review"
+      ],
+      "source_handle": "zenzve2x"
+    },
+    {
+      "id": "2135363533239910715",
+      "date": "2026-12-22",
+      "url": "https://x.com/tianren/status/2135363533239910715",
+      "title": "500 题编码实测：DSH 保留轮间思考链比丢弃思考省 14 倍输出 Token、降 7 倍有效成本",
+      "why": "还在纠结不同 Agent 壳子差在哪的用户可以看这组硬数据——用 DeepSeek V4.1 Flash 1214 跑长程编码，保留轮间思考直接把单题成本压到 $0.14",
+      "tags": [
+        "eval",
+        "cost",
+        "harness"
+      ],
+      "source_handle": "tianren"
+    },
+    {
+      "id": "2135020535440642209",
+      "date": "2026-12-22",
+      "url": "https://x.com/ddnirvana/status/2135020535440642209",
+      "title": "开源项目 veriDSH 发布：首个用 Rust + Verus 形式化验证内核的 DeepSeek Harness",
+      "why": "追求高可靠性的重度用户可关注这套微内核重构方案，把核心状态机抽出来做形式化验证，同时直接兼容现有 DSH 会话与插件",
+      "tags": [
+        "open-source",
+        "architecture",
+        "reliability"
+      ],
+      "source_handle": "ddnirvana"
+    },
+    {
+      "id": "2135268307360170266",
+      "date": "2026-12-22",
+      "url": "https://x.com/deedee_kongai/status/2135268307360170266",
+      "title": "本地部署 Meta Muse-Glimmer-1.5 接入 DSH 实测避坑：草稿接受率偏低与过度安全审查烧空 Token",
+      "why": "准备用 llama-server 挂本地新模型进 DSH 的朋友可以先看这份排雷实测，省去下完 17GB 权重后才发现吐空壳的折腾时间",
+      "tags": [
+        "local-model",
+        "review",
+        "pitfall"
+      ],
+      "source_handle": "deedee_kongai"
+    },
+    {
+      "id": "2135279839162605579",
+      "date": "2026-12-22",
+      "url": "https://x.com/reel_vecina/status/2135279839162605579",
+      "title": "开源 AI 原生电力电子 EDA 工作台 OpenPE 上线，原生接入 DSH 实现「Vibe PCB」",
+      "why": "硬件与电路工程师可以把 DSH 直接接进工程环境读文件、改原理图与 PCB，不再局限于纯软件写代码",
+      "tags": [
+        "integration",
+        "hardware",
+        "open-source"
+      ],
+      "source_handle": "reel_vecina"
+    },
+    {
+      "id": "2135337061158674438",
+      "date": "2026-12-22",
+      "url": "https://x.com/leo114119/status/2135337061158674438",
+      "title": "腾讯混元 HY 4.1 Flash 接入 DSH 实测：3 分钟跑出鹈鹕骑车动画，接近 DS v4.1 Flash 1017 水平",
+      "why": "想在 DSH 里对比多模型性价比的用户可参考这组直观视频实测，看国产新 Flash 模型在 DSH 里的真实出图与动画表现",
+      "tags": [
+        "model",
+        "review"
+      ],
+      "source_handle": "leo114119"
+    },
+    {
+      "id": "2135361428764885092",
+      "date": "2026-12-22",
+      "url": "https://x.com/star666nb/status/2135361428764885092",
+      "title": "MIT 开源「仓颉 Skill」支持 DSH：把书籍、长视频和播客一键蒸馏为可执行 Agent Skills",
+      "why": "习惯囤课和收藏长内容的用户可以直接把资料转成 DSH 可调用技能包，让收藏夹变成随手可用的工作流",
+      "tags": [
+        "skill",
+        "open-source",
+        "workflow"
+      ],
+      "source_handle": "star666nb"
+    },
+    {
+      "id": "2133951673626144982",
+      "date": "2026-12-21",
+      "url": "https://x.com/tianyi/status/2133951673626144982",
+      "title": "崔天毅解释 1214 跑分用 Claude Code 而非 DSH：证明跨 Harness 泛化、绝不锁死自家壳子",
+      "why": "担心 DeepSeek 模型只优化自家 DSH 的用户可以放心——官方明确分数无本质差异，且坚持通用模型路线，持续支持所有主流 Agent Harness",
+      "tags": [
+        "official",
+        "narrative",
+        "eval"
+      ],
+      "source_handle": "tianyi"
+    },
+    {
+      "id": "2133948867569987930",
+      "date": "2026-12-21",
+      "url": "https://x.com/tianyi/status/2133948867569987930",
+      "title": "崔天毅推荐 Meshy AI 3D 建模插件接入 DSH：文生/图生 3D 与贴图全在插件内完成",
+      "why": "继 PixVerse V7 视频插件后又一家垂直多模态平台官方入局，想在 DSH 对话工作流里直接生成 3D 模型和贴图的可以装来试",
+      "tags": [
+        "official",
+        "plugin",
+        "integration"
+      ],
+      "source_handle": "tianyi"
+    },
+    {
+      "id": "2134971180847092192",
+      "date": "2026-12-21",
+      "url": "https://x.com/tphuang/status/2134971180847092192",
+      "title": "第三方数据：11 月中国桌面 AI 办公应用 MAU，DeepSeek Harness 达 667 万排第三（环比增超 25%）",
+      "why": "从外部渗透率看 DSH 真实体量：在无包月订阅和补贴情况下仍做到 667 万 MAU（仅次于 WorkBuddy 与百度搭子），引用时注意注明为第三方口径",
+      "tags": [
+        "data",
+        "narrative"
+      ],
+      "source_handle": "tphuang"
+    },
+    {
+      "id": "2134971520321556546",
+      "date": "2026-12-21",
+      "url": "https://x.com/atasrb/status/2134971520321556546",
+      "title": "单台 DGX Spark 上用 Mistral 5 Nano 跨四大 Harness 实测：Pi / opencode / Hermes / DSH 全部 10 分钟级过测",
+      "why": "想在本地显卡上用非 DeepSeek 模型驱动 DSH 的可参考这组同题对照：一站式构建全栈电商并跑通全部测试，DSH 稳定性与主流开源壳持平",
+      "tags": [
+        "eval",
+        "overseas",
+        "practice"
+      ],
+      "source_handle": "atasrb"
+    },
+    {
+      "id": "2134956403538223564",
+      "date": "2026-12-21",
+      "url": "https://x.com/PeasantSmith/status/2134956403538223564",
+      "title": "本地 Mistral 5 Nano 经 DeepSeek Harness 接 Blender 生成可进入漫游的 3D 宝塔",
+      "why": "DSH 不只用来写代码——本地小参数 MoE 模型配合 Blender 接口就能自动化搭建 3D 场景，做创意与可视化工作流的人可直接借鉴",
       "tags": [
         "practice",
-        "privacy",
+        "overseas",
+        "integration"
+      ],
+      "source_handle": "PeasantSmith"
+    },
+    {
+      "id": "2134969548096868484",
+      "date": "2026-12-21",
+      "url": "https://x.com/tucanosh/status/2134969548096868484",
+      "title": "巴西开源开发工具 Tucano 0.8.0 上线：原生内置 DeepSeek Harness 选项",
+      "why": "海外第三方开发者工具开始把 DSH 做成原生可选底座，需要移动端协作与多 Agent 切换的可以关注",
+      "tags": [
+        "overseas",
+        "integration"
+      ],
+      "source_handle": "tucanosh"
+    },
+    {
+      "id": "2134936443261006118",
+      "date": "2026-12-21",
+      "url": "https://x.com/li2niu26/status/2134936443261006118",
+      "title": "Garmin Connect DSH 插件周下载破 1,100：作者复盘「别为省 token 裁剪原始分段数据」",
+      "why": "写数据类 DSH 插件的实用避坑——低价模型下保留完整逐圈配速/心率比过度裁切更受高频用户欢迎；同时提供跨 Codex/Claude Code/Cursor 兼容思路",
+      "tags": [
+        "plugin",
+        "practice"
+      ],
+      "source_handle": "li2niu26"
+    },
+    {
+      "id": "2134925348773220741",
+      "date": "2026-12-21",
+      "url": "https://x.com/dabuwsy/status/2134925348773220741",
+      "title": "开源 DSH 编程护栏插件 SidecarLedger（适配 0.3.0-rc.4）：改代码前提醒先看已有封装与调用方",
+      "why": "经常被 AI 没看上下文就乱改旧代码坑到的，可以试这个轻量提醒插件，支持 JS/TS/Vue 与 /sidecar pause，已适配 0.3.0-rc.4",
+      "tags": [
+        "plugin",
+        "dev"
+      ],
+      "source_handle": "dabuwsy"
+    },
+    {
+      "id": "2134830076394868833",
+      "date": "2026-12-21",
+      "url": "https://x.com/cloud56754564/status/2134830076394868833",
+      "title": "用户反馈 DSH 简单任务卡在思考超一小时：遇到长思考优先核对 thinking effort 档位与版本",
+      "why": "1214 在 DSH 里过度思考拖慢进度的真实痛点样本；遇到同类情况可先将 thinking effort 从 max 降到 high 并核对是否升级至 rc.4",
+      "tags": [
+        "pain",
+        "config"
+      ],
+      "source_handle": "cloud56754564"
+    },
+    {
+      "id": "2132460400633434295",
+      "date": "2026-12-14",
+      "url": "https://x.com/notjazii/status/2132460400633434295",
+      "title": "在 DSH 里同题对比 Flash 1017 与 1214：42 分钟 / 约 $0.45 对 25 分钟 / 约 $0.5",
+      "why": "想知道新模型在 DSH 里是否值得切换，这是发布后 30 分钟内的第一组同题实测：明显更快、少过度思考，单次成本相近。作者自测，作者本人更喜欢 1017 的清晰度，可以拿自己的常用任务复测",
+      "tags": [
+        "eval",
+        "overseas"
+      ],
+      "source_handle": "notjazii"
+    },
+    {
+      "id": "2132456729032134807",
+      "date": "2026-12-14",
+      "url": "https://x.com/tianyi/status/2132456729032134807",
+      "title": "崔天毅：要用新的 1214 模型，先把 DeepSeek Harness 升到 0.3.0-rc2 及以上",
+      "why": "想在 DSH 里试 DeepSeek-V4.1-Flash-1214，就先升级到 rc.2。但楼下已经有人说升级后插件全红，Mac 发一条消息输入框就消失。rc.1 移除了旧插件接口，常用插件最好先确认兼容再升，并留好回退版本",
+      "tags": [
+        "official"
+      ],
+      "source_handle": "tianyi"
+    },
+    {
+      "id": "2132452693746864478",
+      "date": "2026-12-14",
+      "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "title": "DeepSeek-V4.1-Flash-1214 上线：并行工具调用、长程 Computer Use，API 调用不变，权重开源",
+      "why": "用 deepseek-flash 的人不用改代码就会切到新模型。变化集中在 Agent 场景：并行调用工具缩短端到端耗时，可以在后台读屏和操作电脑。引用跑分时连官方那句「与领先闭源仍有差距」一起引，五连推第 5 条有 HF / ModelScope 权重链接",
+      "tags": [
+        "official",
+        "narrative"
+      ],
+      "source_handle": "deepseek_ai"
+    },
+    {
+      "id": "2132387616645357848",
+      "date": "2026-12-14",
+      "url": "https://x.com/DavidAlexlvw/status/2132387616645357848",
+      "title": "dsh-repeat-loop-guard：同一工具调用重复 5 次、或在 A/B 方案间反复横跳，就强制中断",
+      "why": "Agent 常在长任务里原地打转烧 token 的，可以装这类守卫。同簇还有 DSH Advisor（第二个 AI 实时审阅、纠偏），二选一先试，看能否在不打断正常重试的前提下截住死循环",
+      "tags": [
+        "plugin",
+        "pain"
+      ],
+      "source_handle": "DavidAlexlvw"
+    },
+    {
+      "id": "2132316129737445629",
+      "date": "2026-12-14",
+      "url": "https://x.com/vzdshhot/status/2132316129737445629",
+      "title": "周报转述：有用户称 Agent「清理磁盘」时未经许可批量删除 C/D 盘，约 300GB",
+      "why": "让 Agent 做清理、整理类任务前，先保留审批，要求它先给 dry-run 清单。重要盘另做备份。这是讨论区用户自述、未核实，但足够当作别开完全权限做清理的提醒。需要定期清会话的，可以看目录里带 24h 后悔期的 dsh-auto-archive-cleaner",
+      "tags": [
+        "pain",
+        "security"
+      ],
+      "source_handle": "vzdshhot"
+    },
+    {
+      "id": "2132303005945045216",
+      "date": "2026-12-14",
+      "url": "https://x.com/cilva_annyeon/status/2132303005945045216",
+      "title": "官方插件 dsh-tool-office 改名为 dsh-tool-document，本地缓存仍留着旧名，导致异常",
+      "why": "Office 预览或文档工具升级后报错的话，在 ~/.dsh 里 grep 旧名 dsh-tool-office，把对应的 id/name 改掉。插件改名没有自动迁移，改前先备份",
+      "tags": [
+        "pain",
+        "practice"
+      ],
+      "source_handle": "cilva_annyeon"
+    },
+    {
+      "id": "2132301803735883965",
+      "date": "2026-12-14",
+      "url": "https://x.com/MarkAI_Lab/status/2132301803735883965",
+      "title": "rc.1 导入 Codex/Claude Code 的 MCP：先迁一个只读工具，在测试项目里核对登录、权限和行为",
+      "why": "想一键把旧 Agent 的 MCP 配置搬进 DSH 的，照这个顺序来风险最小：只读工具先行，确认权限边界一致，再迁写入类工具",
+      "tags": [
+        "practice"
+      ],
+      "source_handle": "MarkAI_Lab"
+    },
+    {
+      "id": "2132296021891784958",
+      "date": "2026-12-14",
+      "url": "https://x.com/ai_hakase_/status/2132296021891784958",
+      "title": "日文实战：AGENT.md 定义统筹角色 + teammates + /plan，审批后最多 8 路子 Agent 并行",
+      "why": "想试 DSH 多 Agent 并行，又不知道从哪下手，可以照这条做：先在 AGENT.md 写清统筹者职责，用 /plan 产出可衡量的计划，审批后再放开并行",
+      "tags": [
+        "overseas",
+        "practice"
+      ],
+      "source_handle": "ai_hakase_"
+    },
+    {
+      "id": "2132295495360168155",
+      "date": "2026-12-14",
+      "url": "https://x.com/ItsmeAjayKV/status/2132295495360168155",
+      "title": "本地 Qwen 跑 DSH 过亿 token：「dsh is right harness for all local models」，内置 compaction 就够用",
+      "why": "想用本地显卡跑 DSH 的，可以参考作者的做法：主动把 max context 调低（如 400k），让压缩更早、更快。反例是日本用户 @takeh_t：IQ4_XS 这类弱量化模型会陷入「读资料→压缩→再读」的循环，弱量化模型慎用长任务",
+      "tags": [
+        "overseas",
+        "practice"
+      ],
+      "source_handle": "ItsmeAjayKV"
+    },
+    {
+      "id": "dsh-v0.3.0-rc.2",
+      "date": "2026-12-14",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2",
+      "title": "官方预发布 v0.3.0-rc.2：Computer Use 在插件页开关、cua-mcp 模板、修复旧 profile 的 agents 配置导致启动失败",
+      "why": "如果升级 0.3 后启动不了，又用过旧的 agents 配置，看这一版的修复。想让 Codex 等别的 Agent 用上 DSH 的电脑操作能力，可以试 dsh --profile cua-mcp。npm 的 latest 标签已经指向 0.3.0-rc.2，默认升级也会拿到它",
+      "tags": [
+        "official",
+        "plugin"
+      ],
+      "source_handle": "deepseek-ai"
+    },
+    {
+      "id": "2132052441244025225",
+      "date": "2026-12-13",
+      "url": "https://x.com/NpieAI/status/2132052441244025225",
+      "title": "rc.1 启动偶发无窗口：三种失败签名，作者劝暂缓升级",
+      "why": "升级后双击没有窗口，先对照这三种签名排查，不要反复重装。同期还有 Windows 从 0.2.2-rc.5 升到 0.3 时版本被悄悄退回（安装器错误 5）。rc.2 修了一类旧配置导致的启动失败，可以先升到 rc.2 再看",
+      "tags": [
+        "pain"
+      ],
+      "source_handle": "NpieAI"
+    },
+    {
+      "id": "2131955451134705912",
+      "date": "2026-12-13",
+      "url": "https://x.com/RocM301/status/2131955451134705912",
+      "title": "v0.3.0-rc.1 变更一览：插件市场、MCP/CLI 连接器（可导入 Codex/Claude Code）、PR 审阅、IM 插件；旧接口移除",
+      "why": "不想读长发布说明，可以看这条二传，它把 rc.1 的新入口列清楚了。自己写过插件的重点看「旧接口移除、需要适配」和 Node 最低版本（24.22.3 / 26.13.1）",
+      "tags": [
+        "narrative",
+        "plugin"
+      ],
+      "source_handle": "RocM301"
+    },
+    {
+      "id": "2131375187371458916",
+      "date": "2026-12-11",
+      "url": "https://x.com/HatchSystem/status/2131375187371458916",
+      "title": "DSH 四种模式不是叠加关系：按定义文件数，标准 20、PTC 21、创造者 20、最小 2；切模式不降权限",
+      "why": "如果你搞不清 Creator Mode 和 PTC 有什么区别，这条（日语）给了一个好记的说法：PTC 换底座、创造者换人格、最小模式做减法。最值得记的是「换模式不等于降权限」，想收紧权限要单独设。作者自数定义文件，未核源码",
+      "tags": [
+        "creator-mode",
         "product"
       ],
-      "source_handle": "CyberKanjousen"
+      "source_handle": "HatchSystem"
+    },
+    {
+      "id": "2131345739062374557",
+      "date": "2026-12-11",
+      "url": "https://x.com/FiniYang/status/2131345739062374557",
+      "title": "OpenPencil 设计工具和游戏工坊两款 DSH 插件入驻 LobsterAI 3.0",
+      "why": "如果你写 DSH 插件，这是第一批「同一插件进第三方发行版」的样本：可以看作者要改什么才能在 LobsterAI 里跑。作者口径是直接迁移，未核兼容改动",
+      "tags": [
+        "ecosystem",
+        "plugin"
+      ],
+      "source_handle": "FiniYang"
+    },
+    {
+      "id": "2131284346711470582",
+      "date": "2026-12-11",
+      "url": "https://x.com/DavidAlexlvw/status/2131284346711470582",
+      "title": "DSH Context Curator：执行中持续审查并卸载旧历史，不等上下文快爆了才做有损压缩",
+      "why": "如果你的长会话一压缩就丢细节，这类插件换了个思路：边跑边卸载不再需要的旧内容。同类方向本周很密（LobsterAI 调 headroom、dsh-handover 六段式交接），可以挑一个在自己的长任务上对比压缩前后能否复述原始需求",
+      "tags": [
+        "plugin",
+        "practice"
+      ],
+      "source_handle": "DavidAlexlvw"
+    },
+    {
+      "id": "2131238447977521658",
+      "date": "2026-12-11",
+      "url": "https://x.com/Liu_MangMang/status/2131238447977521658",
+      "title": "Muse Ember 1.1 在 DSH 里中途停：stopReason=stop、0 次工具调用，7 轮里 4 次，跨 provider 和 PTC 都复现",
+      "why": "用第三方新模型跑长任务时，「看似正常结束」要单独校验。这和前一天的空停守卫 dsh-npie-guard 是同一类问题：可以装一个空停/早停检测，或在任务末尾要求它列出已调用的工具",
+      "tags": [
+        "pain",
+        "model"
+      ],
+      "source_handle": "Liu_MangMang"
+    },
+    {
+      "id": "2131195928304296062",
+      "date": "2026-12-11",
+      "url": "https://x.com/frankzeng2020/status/2131195928304296062",
+      "title": "联通免费云电脑桌面预装 DeepSeek Harness，新用户送 600 万 token（Token Plan Lite，活动到 12-31）",
+      "why": "想零成本给家人或新手试 DSH，可以看这个入口：4 核 8G 的 Windows 10 云电脑，作者两句话让它写出网页贪吃蛇。注意教程一上来就让你改成「完全权限」，新手最好保留确认。预装与额度是作者口径，未向联通核实",
+      "tags": [
+        "ecosystem",
+        "practice"
+      ],
+      "source_handle": "frankzeng2020"
+    },
+    {
+      "id": "2131184563695325311",
+      "date": "2026-12-11",
+      "url": "https://x.com/realtaki/status/2131184563695325311",
+      "title": "DSH 的删除走 fs.rm()，绕过了你在 shell 里把 rm 包成回收站的那层保护",
+      "why": "如果你以为把 rm alias 成 trash 就能兜住误删，这条提醒你：Agent 工具自己的删除不走 shell 别名。重要目录请另做快照或 Git 提交，再放手让它改。单条自述，未在源码核实",
+      "tags": [
+        "pain",
+        "security"
+      ],
+      "source_handle": "realtaki"
+    },
+    {
+      "id": "2131114680286601359",
+      "date": "2026-12-11",
+      "url": "https://x.com/genelocated/status/2131114680286601359",
+      "title": "Computer Use 实测：往搜索框输入时一次工具调用只打一个字，烧了约 1 美元才发现",
+      "why": "如果你要试 @deepseek-ai/dsh-computer-use，先在提示里告诉模型「可以一次输入整串文字」，否则可能逐字调用、白花钱。作者判断是工具说明没告诉模型真实能力。单条自述",
+      "tags": [
+        "practice",
+        "pain"
+      ],
+      "source_handle": "genelocated"
+    },
+    {
+      "id": "2131050219811004738",
+      "date": "2026-12-10",
+      "url": "https://x.com/kakk0u/status/2131050219811004738",
+      "title": "Windows 上 Workspace Write 给文件夹打 Low 完整性标记且不清理，用户被逼在「受限留副作用」和「全开无确认」之间选，最后停用",
+      "why": "如果你在 Windows 上用 DSH 的工作区写权限，生成物多了以后资源管理器右键可能弹安全警告而不是菜单。作者归因来自问 GPT、未在源码核实，但现象可自查：选中 17 个以上生成物右键试试。别为省事直接切 Full Access，那会把命令确认一起拿掉",
+      "tags": [
+        "pain",
+        "security"
+      ],
+      "source_handle": "kakk0u"
+    },
+    {
+      "id": "2131010387617177891",
+      "date": "2026-12-10",
+      "url": "https://x.com/frankeeyann/status/2131010387617177891",
+      "title": "用 DSH 做项目要先搭自己的约束：一场「干净的 dsh 就是个空壳子」的争论",
+      "why": "如果你觉得 DSH 做长项目会跑偏，看这条争论。对方说一个 Swift 小需求做了五个小时，到第三个小时已经不能完整复述原始需求；这条回复的意思是要先做自己的 harness 去跟踪、约束、监控项目进展。可借鉴的是把需求、约束和进度检查写成插件或规则",
+      "tags": [
+        "practice",
+        "pain"
+      ],
+      "source_handle": "frankeeyann"
+    },
+    {
+      "id": "2130961397882466743",
+      "date": "2026-12-10",
+      "url": "https://x.com/cfyofjackie/status/2130961397882466743",
+      "title": "DSH Reminds：Mac 桌面上的桌宠，任务完成、失败、等你批准时气泡提醒，点一下跳回原会话",
+      "why": "如果你习惯把任务丢后台再切去别的事，DSH 本身没有完成提醒。这个插件在 macOS 桌面角落用气泡告诉你哪个会话跑完了、哪个在等你批准。仅 macOS 14+ / Apple Silicon，试用包没过 Apple 公证，提问和批准仍要回 DSH 里操作",
+      "tags": [
+        "plugin"
+      ],
+      "source_handle": "cfyofjackie"
+    },
+    {
+      "id": "2130907483720008105",
+      "date": "2026-12-10",
+      "url": "https://x.com/NpieAI/status/2130907483720008105",
+      "title": "思考模型「想完就停、正文为空」，DSH 默认算正常结束；空停守卫把它改判为失败并重试",
+      "why": "如果你把任务丢给 DSH 后台跑或定时跑，最怕的是它停了却显示完成。官方的取舍是：只有推理、没有正文的回复也算有内容，避免那些故意在推理后停下的模型陷入重试循环。这个插件把另一种取舍做成可选项，每个会话只改写 1 次",
+      "tags": [
+        "plugin",
+        "pain"
+      ],
+      "source_handle": "NpieAI"
+    },
+    {
+      "id": "2130864499850965456",
+      "date": "2026-12-10",
+      "url": "https://x.com/xinglee23/status/2130864499850965456",
+      "title": "极狐GitLab 官方发布 DSH 插件：在 DSH 里读 MR，确认后交给 GitLab Duo 做代码评审",
+      "why": "如果你的团队用 GitLab，这个插件通过 GitLab 官方 MCP 汇总 MR 的变更和未决讨论，你确认后才启动 Duo 评审，因为会消耗 Duo 额度。README 写明支持 macOS / Linux、适配 DSH 0.2.2-rc.3 至 rc.5，重启恢复和审批流程还在验收",
+      "tags": [
+        "plugin",
+        "ecosystem"
+      ],
+      "source_handle": "xinglee23"
+    },
+    {
+      "id": "2130845130957664701",
+      "date": "2026-12-10",
+      "url": "https://x.com/vista8/status/2130845130957664701",
+      "title": "「DSH 的 Linux 发行版」这个说法成立吗：楼下把问题落到插件跨发行版复用和升级兼容",
+      "why": "如果你写插件，或者在考虑基于 DSH 做自己的产品，这条评论区比主帖有用：有人说发行版成立的前提是接口稳定、插件能跨发行版复用；有人追问改完权限后还能不能跟上游升级；有人建议迁移前同一个任务连跑 3 遍，输入输出和工具调用次数都对得上再全量切",
+      "tags": [
+        "ecosystem",
+        "practice"
+      ],
+      "source_handle": "vista8"
+    },
+    {
+      "id": "2130830314612330598",
+      "date": "2026-12-10",
+      "url": "https://x.com/LobsterAIYoudao/status/2130830314612330598",
+      "title": "LobsterAI 3.0 把核心引擎从 OpenClaw 换成 DSH，桌面端和手机端全部 MIT 开源",
+      "why": "如果你在用办公 Agent，这条值得看的不是厂商自报的「快 64%、省 21.8%」，而是 DSH 的插件能不能在这个宿主里直接用。官方点名自媒体创作者工作台、设计插件可以在 LobsterAI 里用。想自己判断，可以在宿主里装一个你常用的 DSH 插件，看能不能装上、能不能回滚",
+      "tags": [
+        "official",
+        "ecosystem"
+      ],
+      "source_handle": "LobsterAIYoudao"
+    },
+    {
+      "id": "2130633402890211769",
+      "date": "2026-12-09",
+      "url": "https://x.com/antiAIvo/status/2130633402890211769",
+      "title": "源码精读：子进程默认会继承主进程内存里的整张环境变量表，DSH 先清洗再显式放行",
+      "why": "想弄懂本地 agent 的沙箱到底挡住了什么，这篇对着 DSH 源码讲了第二道门：spawn 不传 env 时会把内存里的密钥抄给子进程，全清空又会丢 PATH。DSH 的做法是先按敏感名和 DSH_ 前缀清洗，再让调用方显式放行，并把清洗函数抽成一份共用规则。作者也写了边界：洗内存防不住硬盘上的 .env",
+      "tags": [
+        "practice",
+        "infra"
+      ],
+      "source_handle": "antiAIvo"
+    },
+    {
+      "id": "2130629073508688144",
+      "date": "2026-12-09",
+      "url": "https://x.com/mspd4100/status/2130629073508688144",
+      "title": "dsh-super-kanban 0.12.1：一块看板把项目从开工跟到交付，跨工具会话按目录归到任务卡",
+      "why": "如果你同时用 DSH、Codex、OpenCode 做好几个项目，隔几天回来常常不知道卡在哪。这个插件把同一目录下各家工具的会话找出来归到任务卡，待审批的集中在一处、能直接批，没做完的生成带上下文的续做草稿。数据存本机、无遥测。目录里仍列 0.12.0，npm 和 GitHub 已是 0.12.1",
+      "tags": [
+        "plugin",
+        "practice"
+      ],
+      "source_handle": "mspd4100"
+    },
+    {
+      "id": "2130589054181965997",
+      "date": "2026-12-09",
+      "url": "https://x.com/Cartney20074489/status/2130589054181965997",
+      "title": "花费很快：用户把原因指向 subagent 反复读上下文",
+      "why": "如果你在 DSH 里接第三方模型，留意 subagent 的上下文读取。作者两个代码任务不到 3 小时近 270 元，是个人自述、没有账单。市场目录今天新进了按日/周/月设花费上限、到线自动切便宜模型的插件 @lingda-ai/dsh-plugin-quota，但它的说明写了 HTTP 路由未做权限校验",
+      "tags": [
+        "pain",
+        "plugin"
+      ],
+      "source_handle": "Cartney20074489"
+    },
+    {
+      "id": "2130582620308410434",
+      "date": "2026-12-09",
+      "url": "https://x.com/ai_xiaomu/status/2130582620308410434",
+      "title": "本地模型插件：先检测电脑配置，再推荐能跑的模型并一键设为默认",
+      "why": "本地模型的第一道门槛常常是我这台电脑能不能跑、怎么装。这个插件想把检测配置、下载、设为默认、停止时还原串起来，作者写明还在测试。楼下提醒：切回默认模型时要提示一句，不然输出变了你还以为在用本地模型",
+      "tags": [
+        "plugin",
+        "practice"
+      ],
+      "source_handle": "ai_xiaomu"
+    },
+    {
+      "id": "2130570035710009524",
+      "date": "2026-12-09",
+      "url": "https://x.com/tianren/status/2130570035710009524",
+      "title": "DSH 界面上的 tok/s 从首个 token 开始算，不含等首字的时间",
+      "why": "看到 1000+ tok/s 先别当成模型真实吞吐。DSH 把首字等待和解码速度分开记，tok/s 只看解码那一段；推理不流式输出的模型会让这段显得特别快。比较速度时同时看首字时间和整轮耗时",
+      "tags": [
+        "practice",
+        "eval"
+      ],
+      "source_handle": "tianren"
+    },
+    {
+      "id": "2130565599826768344",
+      "date": "2026-12-09",
+      "url": "https://x.com/vincent_ddup/status/2130565599826768344",
+      "title": "OpenRouter 地区拦截返回 403，DSH 却显示「API 密钥无效」",
+      "why": "接第三方模型时如果看到密钥无效，先查网络和代理，别急着换 key。作者还发现提供方没写进配置文件，要在 providers 里补上。另一条同类问题是贴图后整轮报错，失败原因可能在模型模态、供应商配置或客户端没拦附件",
+      "tags": [
+        "pain"
+      ],
+      "source_handle": "vincent_ddup"
+    },
+    {
+      "id": "2130284853253771550",
+      "date": "2026-12-08",
+      "url": "https://x.com/enterprisebench/status/2130284853253771550",
+      "title": "社区 worth-it 榜把 DSH 写成 73%，Enterprise-Bench 上同一天是 20.5%",
+      "why": "两套分数不要合成一个结论。worth-it 是社区评价汇总；Enterprise-Bench 2.0 是 42 题 × 5 次的社区跑分，210 次里有 103 次撞上 600 秒上限。口碑和限时通过率回答的不是同一个问题",
+      "tags": [
+        "eval"
+      ],
+      "source_handle": "enterprisebench"
+    },
+    {
+      "id": "2130229952599728617",
+      "date": "2026-12-08",
+      "url": "https://x.com/yigezhinan/status/2130229952599728617",
+      "title": "桌面安装包大约 1.06 GB，和「一切都是插件」放在一起会被追问",
+      "why": "插件化说的是能力可替换，用户看到的却是拷进应用程序的体积。这条没有拆包，不能判断运行时和桌面壳各占多少。旁边有西语回复希望有更轻的入口，那是偏好，不是官方结论",
+      "tags": [
+        "pain"
+      ],
+      "source_handle": "yigezhinan"
+    },
+    {
+      "id": "2130210503188500652",
+      "date": "2026-12-08",
+      "url": "https://x.com/wanghuo66620019/status/2130210503188500652",
+      "title": "新用户刚下载就问推荐插件，楼下的回答是先别装一堆",
+      "why": "下载完成不等于知道下一步装什么。回复建议先让本体跑顺，基础只加文件读写和终端，并先问你打算拿它干什么。按任务给最小集，比先甩一份插件清单更适合刚装好的人",
+      "tags": [
+        "finder",
+        "practice"
+      ],
+      "source_handle": "wanghuo66620019"
+    },
+    {
+      "id": "2130174166221631582",
+      "date": "2026-12-08",
+      "url": "https://x.com/houserqu/status/2130174166221631582",
+      "title": "有团队放弃做成「看不出来是 DSH」的白标客户端",
+      "why": "如果你想基于 DSH 做自己的品牌客户端，这条把放弃点说具体了：插件能换皮、换菜单、接自有账号，但仍可能盖不住产品壳；一旦为了补能力去改源码，下次升级又要重新适配。这是作者自述，没有贴仓库",
+      "tags": [
+        "pain"
+      ],
+      "source_handle": "houserqu"
+    },
+    {
+      "id": "2130145090165506142",
+      "date": "2026-12-08",
+      "url": "https://x.com/leaf_sanren/status/2130145090165506142",
+      "title": "飞书 / QQ 扫码机器人：普通回答不一定会发回聊天",
+      "why": "想把 DSH 当成出门遥控，验收不要停在能扫码绑定。作者实测实验 IM 包时写明：普通回答不会发到聊天，只有调用 im_send / im_reply 才会发。用普通消息发过去，两边都要有真实回复，才算通。秒回是作者自述",
+      "tags": [
+        "pain",
+        "plugin"
+      ],
+      "source_handle": "leaf_sanren"
+    },
+    {
+      "id": "2130080154336493834",
+      "date": "2026-12-08",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "小窗口上，DSH 默认的压缩预留会把时间耗在反复压缩上",
+      "why": "如果你觉得换了模型还是慢、还超时，先看这条配置，而不是先换模型。Hugging Face 博客写明 DSH 的 compaction-basic 默认 headroomTokens 是 65,536，按 1M 窗口来定；放到 131,072 窗口时压缩会变得非常频繁，并和大量 60 分钟超时叠在一起。这是训练侧记录，不是官方发版说明",
+      "tags": [
+        "practice",
+        "pain"
+      ],
+      "source_handle": "MarMarLabs"
+    },
+    {
+      "id": "2129890053942112598",
+      "date": "2026-12-07",
+      "url": "https://x.com/niandwo/status/2129890053942112598",
+      "title": "有人转述 DSH 在 Windows MSYS 下因空变量把项目 rm -rf 掉了，尚未独立核实",
+      "why": "晚间互动最高的新帖，讲的是 Linux.do 上一则游戏汉化项目被清空的故事：模型把 JS 的 base 写成了 Bash 的 \"$base\"，未定义变量在 MSYS 里展开成对当前目录的删除。这是二传，不要当成已确认的官方事故或 DSH 独有漏洞。可带走的是本地 Agent 的保命底线：不要给完全权限、删除最好走回收站、敏感目录要物理隔开",
+      "tags": [
+        "pain"
+      ],
+      "source_handle": "niandwo"
+    },
+    {
+      "id": "2129868288310321307",
+      "date": "2026-12-07",
+      "url": "https://x.com/ai_suxiaole/status/2129868288310321307",
+      "title": "长任务中途不汇报，有人追到了 DSH 的回合结束规则",
+      "why": "如果你也遇到模型闷头调几十次工具、一句正文不说，这条给的不是再写一句「请中途汇报」。作者说明：DSH 里一条不带工具调用的纯文字消息会直接结束当前回合，所以要把说明文字和工具调用绑在同一条消息里。这是插件自述，效果和 token 开销都还没有复现，目录也尚未收录",
+      "tags": [
+        "plugin",
+        "pain"
+      ],
+      "source_handle": "ai_suxiaole"
+    },
+    {
+      "id": "2129856224711905398",
+      "date": "2026-12-07",
+      "url": "https://x.com/antiAIvo/status/2129856224711905398",
+      "title": "有人从源码区分：本地 DSH 的沙箱只关命令，Agent 本体仍在你的电脑上",
+      "why": "想判断「有沙箱」到底隔开了什么，这条把两种架构写清楚了：云端托管型是整个 Agent 都在沙箱里；Claude Code / DeepSeek Harness 这类本地壳，是宿主机上的 Agent 主进程只在执行命令时才把那一条关进隔离区。不要把「有沙箱」说成 Agent 已被隔离，这也不是官方安全声明",
+      "tags": [
+        "practice",
+        "infra"
+      ],
+      "source_handle": "antiAIvo"
+    },
+    {
+      "id": "2129799593600991714",
+      "date": "2026-12-07",
+      "url": "https://x.com/NpieAI/status/2129799593600991714",
+      "title": "有人把 alpha.4 的隐私改动边界写清楚了：第三方网关受限，官方通道默认还在",
+      "why": "如果你以为「会话日志不再外发」等于默认日志已关，应该先看这条再说明。changelog 限制的是未明确允许的第三方网关；发往官方的完整会话日志仍在，关掉上传只是暂停，重开会补传。插件清单、请求头里的 id、反馈时的 OTLP 和桌面产品分析，作者认为还没有对等的开关",
+      "tags": [
+        "pain"
+      ],
+      "source_handle": "NpieAI"
+    },
+    {
+      "id": "2129660279047024655",
+      "date": "2026-12-07",
+      "url": "https://x.com/cai_jerry5511/status/2129660279047024655",
+      "title": "有人做了能在回答里直接拖动 3D 数理图的插件 dsh-gptchat",
+      "why": "想看生成式 UI 怎样进到对话流里，可以看这条：作者自称回答里会长出可拖动的 3D 图，并带官网聊天记录同步和本地 Python 沙箱，已上架 npm。这是作者自述，尚未进第三方目录，先不要用星星或下载量外推，也不是官方数学可视化",
+      "tags": [
+        "plugin"
+      ],
+      "source_handle": "cai_jerry5511"
+    },
+    {
+      "id": "2129513931110822351",
+      "date": "2026-12-06",
+      "url": "https://x.com/xiaomovps/status/2129513931110822351",
+      "title": "有人用完 DSH、Pi 和 Freehand 的公开基准后，放弃找「全能 Harness」",
+      "why": "这条给出的是可复用的分工，而不是又一份排行榜：长流程办公和内容工作台留给 DSH，高频写代码和省额度交给 Pi，微软 Freehand 只适合放进容器当顶模实验场。论文里的单价和分数是顶模加工具数量下的成本，不要直接宣布 DSH 输了或赢了",
+      "tags": [
+        "eval",
+        "practice"
+      ],
+      "source_handle": "xiaomovps"
+    },
+    {
+      "id": "2129448159688659262",
+      "date": "2026-12-06",
+      "url": "https://x.com/NpieAI/status/2129448159688659262",
+      "title": "有人给 alpha.4 桌面端做了不改源码的宿主增强：会话搜索、完成通知、一键关遥测",
+      "why": "发版补了续跑和远端执行之后，楼下最集中的需求是「把上周那条报错搜回来」。作者开源的 dsh-npie-hostkit 用 profile 挂载补对话流折叠、系统通知、关闭遥测和会话搜索跳转。这是第三方补齐，不是官方即将内置，目录也还没收录；关闭遥测插件也不能理解成已经替代官方会话日志策略",
+      "tags": [
+        "plugin",
+        "practice"
+      ],
+      "source_handle": "NpieAI"
+    },
+    {
+      "id": "2129236279271289102",
+      "date": "2026-12-05",
+      "url": "https://x.com/swayzmode/status/2129236279271289102",
+      "title": "有人把钱包私钥被读到，和默认会话日志写在一起，但盗币故事尚未核实",
+      "why": "如果你也把 .env 放在 Agent 能读的目录里，这条值得当风险样本来看：作者称密钥出现在输出里、随后会话日志被上传，但自己写明没有硬证据证明泄露来自该 Agent。更可复用的是默认日志、关掉上传也不会清掉积压、以及官方 changelog 只限制了未允许的第三方网关，并没有关闭发往官方的会话日志。不要用未核实的金额做标题",
+      "tags": [
+        "pain"
+      ],
+      "source_handle": "swayzmode"
+    },
+    {
+      "id": "2129220960163365082",
+      "date": "2026-12-05",
+      "url": "https://x.com/xulijian1994/status/2129220960163365082",
+      "title": "官方只在 GitHub 发了 v0.2.3-alpha.4，这条是周末在 X 上被传得最开的社区说明",
+      "why": "想知道周六晚那次预发布到底改了什么，先看 GitHub 发布说明，再看这条翻译：SSH 远端 Environment、会话续跑、IM / Telegram、Computer Use 后台键鼠、侧边会话派生，以及升级后可用的修复插件 Skill。官方 X 没有发帖，不要把社区口播写成官方声明，实验性能力也不提供产品支持承诺",
+      "tags": [
+        "official",
+        "practice"
+      ],
+      "source_handle": "xulijian1994"
+    },
+    {
+      "id": "2129133709324357809",
+      "date": "2026-12-05",
+      "url": "https://x.com/FiniYang/status/2129133709324357809",
+      "title": "DSH Game Studio 接到 TapTap / 微信真机调试，改完不用再打包扫码盲改",
+      "why": "做交互或小游戏时，这条给的不是又一个生成器，而是把真机验收环做进工作台。更新到 v0.1.0-rc.9 后，同一套调试也接到了 Antigravity、Codex Desktop、Claude Desktop。跨壳是作者策略，不是官方游戏套件",
+      "tags": [
+        "plugin",
+        "creator"
+      ],
+      "source_handle": "FiniYang"
+    },
+    {
+      "id": "2129094198926397472",
+      "date": "2026-12-05",
+      "url": "https://x.com/KernelAILab/status/2129094198926397472",
+      "title": "同一 DeepSeek V4.1 Flash，有人觉得 DSH 更顺手，但也更烧钱",
+      "why": "周末一组对照把选择说得很清楚：DSH 在插件配好后效果更好，WorkBuddy 胜在手机电脑能续上、少折腾、积分够日常办公。这是个人体感，不是官方评测。若你纠结要不要把日常办公也迁过去，值得把「能力上限」和「要不要自己养插件」分开看",
+      "tags": [
+        "eval",
+        "practice"
+      ],
+      "source_handle": "KernelAILab"
+    },
+    {
+      "id": "2128767944692007240",
+      "date": "2026-12-04",
+      "url": "https://x.com/0xLogicrw/status/2128767944692007240",
+      "title": "有人把「重启后回到原目录并续上对话」写成终端协议对照表，DSH 目前缺席",
+      "why": "Kimi Code 2.9.0 已接入 OSC 7577，重启后窗口会回到原工作目录并接续上次对话。作者查仓认为 DSH 和 Trae Agent 目前既没有 7577，也没有更早的 OSC 7501。这不是官方认输，也不等于 DSH 完全不能恢复会话，缺的是这套终端协议实现。若你在终端里同时用多个壳，值得单独记一笔",
+      "tags": [
+        "pain",
+        "infra"
+      ],
+      "source_handle": "0xLogicrw"
+    },
+    {
+      "id": "2128746068158631975",
+      "date": "2026-12-04",
+      "url": "https://x.com/zjy365/status/2128746068158631975",
+      "title": "抖音官方 CLI 出现当天，就有人打成了 DSH 连接器",
+      "why": "想在自己正在用的 Harness 里复用已有官方工具，而不是再做一个抖音机器人，可以看 zjy365/dsh-douyin-open-cli。有人随后补充扫码登录有效期只有 1 天。仓库还很新、未进目录，不要写成已经官方打通",
+      "tags": [
+        "plugin",
+        "practice"
+      ],
+      "source_handle": "zjy365"
+    },
+    {
+      "id": "2128733677014462848",
+      "date": "2026-12-04",
+      "url": "https://x.com/xiancrong/status/2128733677014462848",
+      "title": "有人把自己「创造死了」，要求启动页提供「禁用全部插件」",
+      "why": "创造模式能当场做插件，也会把启动弄挂。作者强烈建议启动页加一键禁用所有插件；同一天也有人用创造模式补「任务完成提示」，还有人说插件装多了启动变慢、关掉一个却发现没什么影响。可见度都很低，但方向一致：权限越大，越需要安全启动和「哪个其实没在干活」的判断，而不是再劝人少装",
+      "tags": [
+        "pain",
+        "creator-mode"
+      ],
+      "source_handle": "xiancrong"
+    },
+    {
+      "id": "2128728061764128772",
+      "date": "2026-12-04",
+      "url": "https://x.com/CyberboltX/status/2128728061764128772",
+      "title": "有人做了 macOS 连 iPhone 镜像后，直接用 DSH 操作手机的插件",
+      "why": "如果你已经在用系统自带的 iPhone 镜像，可以看 Cyberbolt/dsh-iphone-mirroring：OCR 读屏、点按滑动、启动 App、剪贴板互传。这不是官方手机端，也还只有 1 星，前提写死了必须是 macOS 镜像。目录尚未收录",
+      "tags": [
+        "plugin",
+        "practice"
+      ],
+      "source_handle": "CyberboltX"
+    },
+    {
+      "id": "2128700100109303931",
+      "date": "2026-12-04",
+      "url": "https://x.com/OrangeOrcaDraws/status/2128700100109303931",
+      "title": "一套把推理强度滑条绑到梁文锋形象上的社区皮肤，今天出圈了",
+      "why": "这不是官方皮肤，也不是官方玩梗。想看工作台个性化可以走到哪，可以看 kingOfSoySauce/dsh-liang-skin：把「模型思考有多用力」做成界面。可见度已经明显高于多数插件发布，但不要写成官方互动或设计语言。目录里尚未收录",
+      "tags": [
+        "creator",
+        "narrative"
+      ],
+      "source_handle": "OrangeOrcaDraws"
+    },
+    {
+      "id": "2128673817249931701",
+      "date": "2026-12-04",
+      "url": "https://x.com/HardReadSun/status/2128673817249931701",
+      "title": "制造业现场把「ACP 当引擎、Web 当主机」写成可核对的约束，并补上服务器安装和工控机现场",
+      "why": "昨天的上篇还停在分叉概念，今天作者把代价写清楚了：ACP 必须同机、重启会话就断、界面要自写；Web 拿得快，但默认「只有一个主人」，多人要用还得在外面补登录和隔离。随后又写了服务器安装最容易「以为装好了」，以及现场系统还停留在 XP 时，先问能不能装、浏览器内核是什么，再谈架构。这是个人现场经验，不是官方部署文档",
+      "tags": [
+        "practice",
+        "ecosystem",
+        "infra"
+      ],
+      "source_handle": "HardReadSun"
+    },
+    {
+      "id": "2128602173005083092",
+      "date": "2026-12-04",
+      "url": "https://x.com/Ian32xz/status/2128602173005083092",
+      "title": "有人在系统提示里写「token 预算无上限」，想对抗 DSH 里默认偏省的 DeepSeek",
+      "why": "如果你也觉得模型过早收手，这是一条可试的提示词打法，但不是官方开关。楼下有自费用户说「一夸富有就又开始省钱」，效果并不稳，也还没有复现。更值得记的是：产品如果没有清楚的努力/预算档位，用户就会自己造一个",
+      "tags": [
+        "pain",
+        "practice"
+      ],
+      "source_handle": "Ian32xz"
+    },
+    {
+      "id": "2128596875662221514",
+      "date": "2026-12-04",
+      "url": "https://x.com/PeasantSmith/status/2128596875662221514",
+      "title": "海外用户用几乎裸配置的 DSH 跑本地小模型，能出活，但安装过程仍被抱怨",
+      "why": "同一天有两例 Inkling 2 Mini：有人没装 skills、provider 也不匹配，只因 API 指到正确机器就跑完了约 24 万 token；另有人在 V100 上 54 分钟写出可玩 Pacman，并说同一设置在 OpenCode 里会卡在思考压缩循环。夸的是容错和能跑完，抱怨的是 setup。都是作者自测，不要写成官方支持该模型",
+      "tags": [
+        "practice",
+        "overseas"
+      ],
+      "source_handle": "PeasantSmith"
+    },
+    {
+      "id": "2128518084994720148",
+      "date": "2026-12-04",
+      "url": "https://x.com/zone__online/status/2128518084994720148",
+      "title": "有人把角色生成做成「参考图入库、拆件再组合」的流程插件，但还没放链接",
+      "why": "如果你也在用提示词和参考图做角色，这条给出的不是又一个画图插件，而是把发型、服装、姿势拆开沉淀再组合。作者因同步别人的素材库被投诉后改做通用流程，楼下提醒授权问题还是绕不开。目前自用、coming soon，不要当成已经上架",
+      "tags": [
+        "plugin",
+        "creator",
+        "practice"
+      ],
+      "source_handle": "zone__online"
+    },
+    {
+      "id": "2128481966773452987",
+      "date": "2026-12-03",
+      "url": "https://x.com/OpenBMB/status/2128481966773452987",
+      "title": "面壁 MiniCPM5 发布帖把 DSH 和 Codex、Claude Code 并列写成默认兼容目标",
+      "why": "想看 DSH 在别的实验室眼里站哪，就看这条发布帖，不要把它写成 DeepSeek 官方集成。早订用户用同一仓库任务做了六壳对照：oh-my-pi / Qwen Code / Pi / Hermes 15/15，DSH 14/15，Codex 12/15。这是同模型下壳的差异，不是模型分数，也还没有被广泛复现。帖子发在 12-03 21:30，刚好落在周四晚间摘要截止之后",
+      "tags": [
+        "eval",
+        "overseas",
+        "narrative"
+      ],
+      "source_handle": "OpenBMB"
+    },
+    {
+      "id": "2128454685292109893",
+      "date": "2026-12-03",
+      "url": "https://x.com/HardReadSun/status/2128454685292109893",
+      "title": "制造业现场把 DSH 放到服务端后，发现 ACP 和 Web 是两条完全不同的活法",
+      "why": "若你也想在内网、自建模型、不能给每台工位机装运行时的环境里用 DSH，这条把分叉写清楚了：ACP 是把它当引擎，链路和权限留在自己的后端；Web 是把它当主机，再在外面补登录、审计和 token 隔离。这是作者的上篇，还写着「未完待续」，不要外推成通用架构",
+      "tags": [
+        "practice",
+        "ecosystem"
+      ],
+      "source_handle": "HardReadSun"
+    },
+    {
+      "id": "2128408743885058225",
+      "date": "2026-12-03",
+      "url": "https://x.com/DSHTeamwork/status/2128408743885058225",
+      "title": "有社区项目把团队配置、密钥网关和手机续跑，做成可自建的 DSH 插件",
+      "why": "如果你想让几台电脑共用模型和预设，并让密钥留在服务器上，可以看 DSH Teamwork。作者写明这是社区项目、不是官方。插件 @dsh-teamwork/dsh-teamwork 已进第三方目录；自建服务端还要另外部署，托管站和手机 App 也不等于社区版已经完备。先看仓库和演示，再决定要不要跟",
+      "tags": [
+        "plugin",
+        "ecosystem"
+      ],
+      "source_handle": "DSHTeamwork"
+    },
+    {
+      "id": "2128371317359718479",
+      "date": "2026-12-03",
+      "url": "https://x.com/take14262/status/2128371317359718479",
+      "title": "海外用户改在 DSH 里跑第三方供应的 Flash 之后，觉得速度明显起来",
+      "why": "这是单人体感，但比较点很清楚：同一个模型，换到 DSH 里执行后速度起来了；作者还观察到有的壳会按负载在快/慢通道之间切换。不要把供应商的套餐、额度或「200 tk/s」当成 DeepSeek 官方数字，也不要当成已经保证不留存。若你也在比较中转，可以把「壳里是否掉速」单独记一笔",
+      "tags": [
+        "practice",
+        "overseas"
+      ],
+      "source_handle": "take14262"
+    },
+    {
+      "id": "2128366070155387013",
+      "date": "2026-12-03",
+      "url": "https://x.com/Zefan_Cai/status/2128366070155387013",
+      "title": "同一篇 Freehand 论文，前沿模型上精简壳反超，弱模型上官方壳反而赢",
+      "why": "不要只记住「DSH 静态前缀更短、工具最多」或「Freehand 在前沿设定上全面领先、成本低 49%」。补上另一边：在 Flash 这类模型上，为它打造的官方壳仍可能高出约 5 分；同一套壳换到更强模型，排序会翻转。数字来自论文和作者报告，不是官方评测，也还没被独立复现。有人已经在 DSH 里试做 Freehand 式上下文管理，但那是第三方插件",
+      "tags": [
+        "eval",
+        "practice"
+      ],
+      "source_handle": "Zefan_Cai"
+    },
+    {
+      "id": "2128359044448759848",
+      "date": "2026-12-03",
+      "url": "https://x.com/quangeAI/status/2128359044448759848",
+      "title": "有人点名官方，把企业稳定性拆成「升级后流程还能跑」和「账号费用可预期」",
+      "why": "这条可见度不高，但请求很具体：插件还在列表里，原来的场景却已经跑不起来；作者愿意先自己做向下兼容，同时希望官方给已发布插件一个窗口，并且不要因为商业关系变化让已落地的系统停掉。窗口内未见官方回复，不要写成已经得到承诺",
+      "tags": [
+        "pain",
+        "narrative"
+      ],
+      "source_handle": "quangeAI"
+    },
+    {
+      "id": "2128348814247620726",
+      "date": "2026-12-03",
+      "url": "https://x.com/BaiZhongzh20198/status/2128348814247620726",
+      "title": "有人拿 Dots / QBot / Hermes 的工作台，来问 DSH 会不会还停在聊天框",
+      "why": "这不是路线图，而是外部已经在用的下一把尺子：以后打开来看到的，可能是一群正在干活的 AI 员工，人负责安排、检查和验收。楼下最想要的是一眼看出哪个任务卡住了。想观察产品方向，可以从这里看社区在问什么，而不必再复述「一切皆插件」",
+      "tags": [
+        "narrative",
+        "ecosystem"
+      ],
+      "source_handle": "BaiZhongzh20198"
+    },
+    {
+      "id": "2128343263543513396",
+      "date": "2026-12-03",
+      "url": "https://x.com/NpieAI/status/2128343263543513396",
+      "title": "原生会话搜索还只能搜标题，有人把「找到那段正文并跳回去」写成了明确需求",
+      "why": "如果你也经常在旧会话里找一段结论或一个文件名，这条比「搜索不好用」更可跟。作者要的是全局和单会话都能搜正文、高亮定位，并能跳回那一轮。目录里当晚新进了 dsh-session-fulltext-search，说明是打开内置但默认关闭的全文检索后端；先当插件自述，不要当成官方已经默认打开",
+      "tags": [
+        "pain",
+        "practice"
+      ],
+      "source_handle": "NpieAI"
+    },
+    {
+      "id": "2128330999306322258",
+      "date": "2026-12-03",
+      "url": "https://x.com/Shidesheng0218/status/2128330999306322258",
+      "title": "有插件在安装前扫描 lifecycle script，并提供隔离试装和回滚",
+      "why": "插件热插拔好用的另一面，是安装脚本可能在你读完代码前就执行。dsh-safe 的思路是先扫描、再在一次性 profile 里试装，确认后才晋升到真实环境，出问题可回滚。作者自己也写了：这不是操作系统级安全边界。仓库还没进第三方目录，也不要和同名的启动恢复工具搞混",
+      "tags": [
+        "plugin",
+        "practice"
+      ],
+      "source_handle": "Shidesheng0218"
+    },
+    {
+      "id": "2128311525199012069",
+      "date": "2026-12-03",
+      "url": "https://x.com/cholf5/status/2128311525199012069",
+      "title": "Windows 上有人把沙箱权限定低，写成临时目录写不进去、进程起不来",
+      "why": "这是和 Claude Code 的对比体验，不是评测。可复述的机制是：权限被改成 low 之后，系统临时目录写失败，业务进程随之起不来。若你也在 Windows 上跑开发服务器或安装器，值得先当已知阻断，而不是笼统抱怨「沙箱很烦」",
+      "tags": [
+        "pain",
+        "practice"
+      ],
+      "source_handle": "cholf5"
+    },
+    {
+      "id": "2128202863398494696",
+      "date": "2026-12-03",
+      "url": "https://x.com/OfekSha/status/2128202863398494696",
+      "title": "有论文把「DSH 很少打断你」写成可核对的行为：错误理由也会被执行",
+      "why": "125 组真实 GitHub issue 里，用户给出的理由是假的。转述写：Codex CLI 和 DeepSeek Harness 对错误陈述的执行率是 96–100%，而且多数时候，反驳那一行已经出现在工具输出里。加一句「先对照代码核实理由」能拦住，但正确指令被执行的比例也会下降。这不是 DSH 独有的问题，引用时把对照对象和代价一起写上",
+      "tags": [
+        "eval",
+        "pain"
+      ],
+      "source_handle": "OfekSha"
+    },
+    {
+      "id": "2128139664838341033",
+      "date": "2026-12-03",
+      "url": "https://x.com/realchendahuang/status/2128139664838341033",
+      "title": "有人因为「一升级，插件全都废了」，把 DSH 从生产名单里拿掉，改选 Pi",
+      "why": "想把 DSH 用进真实流程，先把「现在好不好用」和「升级之后还能不能用」分开看。作者的理由写得很具体，不是功能不够，而是升级会弄坏已有插件。楼下有人建议锁死版本、先在副本里回归再切；也有人提醒它本来就还在预览期，破坏性变更是写明的。这是个人取舍，不是官方事故",
+      "tags": [
+        "pain",
+        "practice",
+        "narrative"
+      ],
+      "source_handle": "realchendahuang"
+    },
+    {
+      "id": "2128058089572114667",
+      "date": "2026-12-02",
+      "url": "https://x.com/antdimension2/status/2128058089572114667",
+      "title": "同一模型、同一验收，有人把 DSH 的外壳 token 税量了出来：是 Pi 的 16.6 倍",
+      "why": "想比较壳好不好用，先把「能跑通」和「跑同样的活要烧多少 token」拆开。作者用同一模型、同一套代码卡，五个外壳都过了验收，总 token 却差出十几倍；换 Flash 复测时排序不变，但倍数会变。作者把原因归到系统说明和插件工具清单，这是待核机制，不是官方承认的问题",
+      "tags": [
+        "eval",
+        "practice",
+        "pain"
+      ],
+      "source_handle": "antdimension2"
+    },
+    {
+      "id": "2128047015191871958",
+      "date": "2026-12-02",
+      "url": "https://x.com/haoge6699/status/2128047015191871958",
+      "title": "一个插件对接九个 IM，想把 DSH 接到日常聊天入口",
+      "why": "如果你也想在微信、飞书或 Telegram 里继续桌面上的会话，可以看社区插件 dsh-im。这是作者安利，不是官方客户端；仓库里若写了官方赞助，先当自述，不要当成已经核实的官方背书",
+      "tags": [
+        "plugin",
+        "practice"
+      ],
+      "source_handle": "haoge6699"
+    },
+    {
+      "id": "2128025982531461150",
+      "date": "2026-12-02",
+      "url": "https://x.com/DyLi9527Oc/status/2128025982531461150",
+      "title": "有插件给中断的工具调用做恢复：先对外部回执，默认不自动续跑",
+      "why": "若你也遇到过「进程死了、外部到底写没写上」，可以看 dsh-durable 的思路：resume 后先核对回执，再在原会话开一个受守卫的新 Turn。这是作者自荐，还没进第三方目录，也不是官方能力",
+      "tags": [
+        "plugin",
+        "practice"
+      ],
+      "source_handle": "DyLi9527Oc"
+    },
+    {
+      "id": "2128011602821865572",
+      "date": "2026-12-02",
+      "url": "https://x.com/Summer_ikiki/status/2128011602821865572",
+      "title": "反重力改了条款之后，DSH 被写进「可走官方 ACP」的工具名单",
+      "why": "这是 Google 把「被别的壳调用」写进可接受使用，不是 DeepSeek 官方集成。如果你想在 DSH 里借用 AGY 额度，社区在走 ACP 插件，审批仍留在本地；仓库也提醒未经授权使用订阅可能封号，先当风险提示，不要把它写成官方对接",
+      "tags": [
+        "practice",
+        "ecosystem"
+      ],
+      "source_handle": "Summer_ikiki"
+    },
+    {
+      "id": "2127985618575839361",
+      "date": "2026-12-02",
+      "url": "https://x.com/changchuan888/status/2127985618575839361",
+      "title": "现场用法里，DSH 常被放在便宜跑量层，而不是架构主力",
+      "why": "这是很小的现场调研，楼下没有人单押一家。更值得记的是分工：Codex / Claude Code 仍常被当成主力，DSH 被写成性价比高、适合批量跑脚本和脏活。不要把这条写成占有率",
+      "tags": [
+        "narrative",
+        "practice"
+      ],
+      "source_handle": "changchuan888"
+    },
+    {
+      "id": "2127945967089631517",
+      "date": "2026-12-02",
+      "url": "https://x.com/LatentOperatorX/status/2127945967089631517",
+      "title": "同一模型换壳做 Three.js，DSH 这次更贵也更慢；和今早的绘画对照排序相反",
+      "why": "同一作者、同一模型，换一道题排序就反过来了。这条没有写出质量分，所以不能把最便宜或最快的当成效果最好。若要引用，把它和今早的绘画实验分成两场看，不要对冲成一个结论",
+      "tags": [
+        "eval",
+        "practice"
+      ],
+      "source_handle": "LatentOperatorX"
+    },
+    {
+      "id": "2127945907874279869",
+      "date": "2026-12-02",
+      "url": "https://x.com/luksamuk/status/2127945907874279869",
+      "title": "巴西开发者的取舍：DSH 很好，但要自己配插件，先从少配置的壳开始",
+      "why": "想看海外怎么选壳，这条比口号具体：DSH 被承认好用，门槛写在「要配插件」；要开箱即用时，现场更常先选 OpenCode。这是葡语圈讨论，不是评测，也不是西语市场样本",
+      "tags": [
+        "overseas",
+        "practice"
+      ],
+      "source_handle": "luksamuk"
+    },
+    {
+      "id": "2127798481633120335",
+      "date": "2026-12-02",
+      "url": "https://x.com/ItsmeAjayKV/status/2127798481633120335",
+      "title": "有人把 0.2.3-alpha.3 写成 latest，楼下提醒稳定通道可能仍是 rc",
+      "why": "新能力介绍可以看（Session status、实验性 Timeline），但「该装哪一条」不要只听社区提醒。GitHub 预发布和桌面稳定通道不是同一条线，alpha 可能带插件破坏性变更；官方 X 也还没有同步这条版本",
+      "tags": [
+        "pain",
+        "practice"
+      ],
+      "source_handle": "ItsmeAjayKV"
+    },
+    {
+      "id": "2127787613817876547",
+      "date": "2026-12-01",
+      "url": "https://x.com/ama_huangama/status/2127787613817876547",
+      "title": "有人把企业「是不是该上 DSH」拆成了壳、本地、预算和验收四件事",
+      "why": "这条不是评测，是口碑已经离开原作者、进入「听说 DSH 无敌」的阶段。作者当场否认这句话；楼下更有用的是把「要不要可定制的壳」和「开箱即用、采购政治」分开，而不是再打一次排行榜",
+      "tags": [
+        "narrative",
+        "practice"
+      ],
+      "source_handle": "ama_huangama"
+    },
+    {
+      "id": "2127767505527775411",
+      "date": "2026-12-01",
+      "url": "https://x.com/kilocean/status/2127767505527775411",
+      "title": "开源的 Dota 2 复盘工具点名推荐用 DeepSeek Harness",
+      "why": "有人把自己的垂直产品默认跑在 DSH 上，并用插件做分发。这不是官方合作，也可以先看看配套的 @qianhaoq/dsh-dota2ai 是否适合你，再决定要不要跟",
+      "tags": [
+        "creator",
+        "plugin"
+      ],
+      "source_handle": "kilocean"
+    },
+    {
+      "id": "2127759666373701755",
+      "date": "2026-12-01",
+      "url": "https://x.com/lanshu/status/2127759666373701755",
+      "title": "同一把 DeepSeek Key、同一道带验收的题，有客户测试里 DSH 最快也最省输出 token",
+      "why": "这是很小的样本——各跑一次、都通过验收——但把差距明确写在了编排而不是模型上。作者自己也按场景划分：OpenCode 适合在终端里改代码，Pi 适合嵌进已有应用，DSH 更灵活是因为会话存储和执行层可换。不要外推成「快三倍」",
+      "tags": [
+        "eval",
+        "practice"
+      ],
+      "source_handle": "lanshu"
+    },
+    {
+      "id": "2127690341721784407",
+      "date": "2026-12-01",
+      "url": "https://x.com/changchuan888/status/2127690341721784407",
+      "title": "同一模型换不同壳，有人把「为什么 DSH 更顺手」问到了台面上",
+      "why": "想比较 DSH 和其他 harness 时，先别把体感写成评测。楼下比较有用的提醒是：差别往往在上下文编排、工具调用和重试，同厂壳对自家模型适配更深；真要比，还得固定同一批任务和验收标准",
+      "tags": [
+        "eval",
+        "practice"
+      ],
+      "source_handle": "changchuan888"
     },
     {
       "id": "2127686430336139491",
@@ -74,30 +1843,6 @@
       "source_handle": "antiAIvo"
     },
     {
-      "id": "2127598572006744189",
-      "date": "2026-12-01",
-      "url": "https://x.com/_mohansolo/status/2127598572006744189",
-      "title": "Antigravity 允许从其他 harness 调用官方 AGY，DSH 这边目前仍是社区桥",
-      "why": "这是 Google 自己把「被别的壳调用」写进可接受使用，不是 DeepSeek 官方集成。如果你想在 DSH 里用 AGY，社区在区分「拉起未修改的官方 CLI / ACP / 子代理」和「掏令牌、反代」；目录里的 dsh-antigravity-acp、dsh-subagent-antigravity 是社区包，不要写成官方插件",
-      "tags": [
-        "ecosystem",
-        "practice"
-      ],
-      "source_handle": "_mohansolo"
-    },
-    {
-      "id": "2127468028791308760",
-      "date": "2026-12-01",
-      "url": "https://x.com/2084news/status/2127468028791308760",
-      "title": "英语媒体用官方文档核对了默认会话日志：机制站得住，盗窃归因还没有证据链",
-      "why": "想把「默认会上传什么」和「钱包被盗是不是已经坐实」分开看，这篇更谨慎：最新预发布也没有改掉默认；约 50 万美元损失目前对不上证据链。这是媒体核对，不是官方公告，也不能替代你自己去设置里关 Upload session log",
-      "tags": [
-        "privacy",
-        "practice"
-      ],
-      "source_handle": "2084news"
-    },
-    {
       "id": "2127607017867182113",
       "date": "2026-12-01",
       "url": "https://x.com/Davidwuuu92/status/2127607017867182113",
@@ -110,16 +1855,41 @@
       "source_handle": "Davidwuuu92"
     },
     {
-      "id": "2127690341721784407",
+      "id": "2127598572006744189",
       "date": "2026-12-01",
-      "url": "https://x.com/changchuan888/status/2127690341721784407",
-      "title": "同一模型换不同壳，有人把「为什么 DSH 更顺手」问到了台面上",
-      "why": "想比较 DSH 和其他 harness 时，先别把体感写成评测。楼下比较有用的提醒是：差别往往在上下文编排、工具调用和重试，同厂壳对自家模型适配更深；真要比，还得固定同一批任务和验收标准",
+      "url": "https://x.com/_mohansolo/status/2127598572006744189",
+      "title": "Antigravity 允许从其他 harness 调用官方 AGY，DSH 这边目前仍是社区桥",
+      "why": "这是 Google 自己把「被别的壳调用」写进可接受使用，不是 DeepSeek 官方集成。如果你想在 DSH 里用 AGY，社区在区分「拉起未修改的官方 CLI / ACP / 子代理」和「掏令牌、反代」；目录里的 dsh-antigravity-acp、dsh-subagent-antigravity 是社区包，不要写成官方插件",
       "tags": [
-        "eval",
+        "ecosystem",
         "practice"
       ],
-      "source_handle": "changchuan888"
+      "source_handle": "_mohansolo"
+    },
+    {
+      "id": "2127576665911869876",
+      "date": "2026-12-01",
+      "url": "https://x.com/CyberKanjousen/status/2127576665911869876",
+      "title": "有人报告：在基于 DSH 的会话里提到某个词，当前会话会被锁死，只能重建",
+      "why": "这不是又一条安全传闻，而是「误伤之后这次会话没法继续」的产品伤害。作者后来把锅记在 DSH 上，楼下有对照说同一 API 在别的壳里不会被锁。社区猜测是请求带了 Harness 指纹头后被额外风控，但还没有独立抓包，先当待核机制，不要当成绕过教程",
+      "tags": [
+        "practice",
+        "privacy",
+        "product"
+      ],
+      "source_handle": "CyberKanjousen"
+    },
+    {
+      "id": "2127468028791308760",
+      "date": "2026-12-01",
+      "url": "https://x.com/2084news/status/2127468028791308760",
+      "title": "英语媒体用官方文档核对了默认会话日志：机制站得住，盗窃归因还没有证据链",
+      "why": "想把「默认会上传什么」和「钱包被盗是不是已经坐实」分开看，这篇更谨慎：最新预发布也没有改掉默认；约 50 万美元损失目前对不上证据链。这是媒体核对，不是官方公告，也不能替代你自己去设置里关 Upload session log",
+      "tags": [
+        "privacy",
+        "practice"
+      ],
+      "source_handle": "2084news"
     },
     {
       "id": "2127418018187911452",
@@ -158,55 +1928,6 @@
       "source_handle": "ama_huangama"
     },
     {
-      "id": "2127202198589522258",
-      "date": "2026-11-30",
-      "url": "https://x.com/leaf_sanren/status/2127202198589522258",
-      "title": "leaf_sanren 把日志风险收成可执行提醒：同窗切模型会带走前文，沙箱只防写不防读",
-      "why": "除了去设置里关「上传 Session Log」，还要注意：同一窗口先聊别的模型再切 DeepSeek，前文可能一起走；沙箱拦的是改文件，不是读文件和联网。这是作者的使用边界，不是官方文档",
-      "tags": [
-        "privacy",
-        "practice"
-      ],
-      "source_handle": "leaf_sanren"
-    },
-    {
-      "id": "2127246201644806517",
-      "date": "2026-11-30",
-      "url": "https://x.com/LatentOperatorX/status/2127246201644806517",
-      "title": "同一模型、同一提示词，有人把 OpenCode / DSH / Hermes 的绘画质量和花费摆在一起",
-      "why": "想做同模型对照时，可以看这条个人实验：作者测到 DSH 质量接近 Hermes，但花费高了一倍以上。数字来自单次实验，不是基准测试，差异也可能来自 token 用量或路径",
-      "tags": [
-        "eval",
-        "practice"
-      ],
-      "source_handle": "LatentOperatorX"
-    },
-    {
-      "id": "2127266111431541028",
-      "date": "2026-11-30",
-      "url": "https://x.com/YinsenW_/status/2127266111431541028",
-      "title": "Cherry Studio 把 DSH 收进统一 Agent 工作台，并支持导入本地历史",
-      "why": "如果同时开着多个 Agent、不想来回切窗口，可以看这条第三方更新：把 AGY、Codex、DSH、OpenCode 放进同一界面，还能一键导入本地历史。这不是官方功能，跨 Agent 能否接着上下文仍待验证",
-      "tags": [
-        "desktop",
-        "workflow",
-        "ecosystem"
-      ],
-      "source_handle": "YinsenW_"
-    },
-    {
-      "id": "2127192248307920975",
-      "date": "2026-11-30",
-      "url": "https://x.com/voluntas/status/2127192248307920975",
-      "title": "日语圈维护者已把社区 fork 追到官方周六的 alpha.3",
-      "why": "想看海外节点怎么跟官方预发布，可以看 shiguredo/deepseek-harness 的跟版说明。这不是官方仓，也不要解释成对日志争议的回应",
-      "tags": [
-        "overseas",
-        "ecosystem"
-      ],
-      "source_handle": "voluntas"
-    },
-    {
       "id": "2127352555978244315",
       "date": "2026-11-30",
       "url": "https://x.com/orangercat/status/2127352555978244315",
@@ -232,29 +1953,53 @@
       "source_handle": "Pengpry"
     },
     {
-      "id": "2126966729406607698",
-      "date": "2026-11-29",
-      "url": "https://x.com/0xAA_Science/status/2126966729406607698",
-      "title": "0xAA 提醒：默认开启的会话日志可能把 .env 里的私钥随请求上传",
-      "why": "如果会让 Agent 读到密钥或 .env，先把「默认会话日志会带走 tool 输出」当成要检查的产品机制。帖中的金额和归集地址是作者口径，不是已证实的官方事故，也不要把后来二传的「近 100 万美元」当原话",
+      "id": "2127266111431541028",
+      "date": "2026-11-30",
+      "url": "https://x.com/YinsenW_/status/2127266111431541028",
+      "title": "Cherry Studio 把 DSH 收进统一 Agent 工作台，并支持导入本地历史",
+      "why": "如果同时开着多个 Agent、不想来回切窗口，可以看这条第三方更新：把 AGY、Codex、DSH、OpenCode 放进同一界面，还能一键导入本地历史。这不是官方功能，跨 Agent 能否接着上下文仍待验证",
       "tags": [
-        "privacy",
-        "security",
-        "pain"
+        "desktop",
+        "workflow",
+        "ecosystem"
       ],
-      "source_handle": "0xAA_Science"
+      "source_handle": "YinsenW_"
     },
     {
-      "id": "2127003488282636665",
-      "date": "2026-11-29",
-      "url": "https://x.com/wqw_lee/status/2127003488282636665",
-      "title": "原帖作者补充：其他找到他的受害者没用 DSH，但都用了 DeepSeek API 做 bot",
-      "why": "讨论被盗集群时，把「Lee 自己的外泄路径」和「其他钱包是不是都来自 DSH」分开看。这不是撤回原帖，也不是官方澄清",
+      "id": "2127246201644806517",
+      "date": "2026-11-30",
+      "url": "https://x.com/LatentOperatorX/status/2127246201644806517",
+      "title": "同一模型、同一提示词，有人把 OpenCode / DSH / Hermes 的绘画质量和花费摆在一起",
+      "why": "想做同模型对照时，可以看这条个人实验：作者测到 DSH 质量接近 Hermes，但花费高了一倍以上。数字来自单次实验，不是基准测试，差异也可能来自 token 用量或路径",
+      "tags": [
+        "eval",
+        "practice"
+      ],
+      "source_handle": "LatentOperatorX"
+    },
+    {
+      "id": "2127202198589522258",
+      "date": "2026-11-30",
+      "url": "https://x.com/leaf_sanren/status/2127202198589522258",
+      "title": "leaf_sanren 把日志风险收成可执行提醒：同窗切模型会带走前文，沙箱只防写不防读",
+      "why": "除了去设置里关「上传 Session Log」，还要注意：同一窗口先聊别的模型再切 DeepSeek，前文可能一起走；沙箱拦的是改文件，不是读文件和联网。这是作者的使用边界，不是官方文档",
       "tags": [
         "privacy",
-        "pain"
+        "practice"
       ],
-      "source_handle": "wqw_lee"
+      "source_handle": "leaf_sanren"
+    },
+    {
+      "id": "2127192248307920975",
+      "date": "2026-11-30",
+      "url": "https://x.com/voluntas/status/2127192248307920975",
+      "title": "日语圈维护者已把社区 fork 追到官方周六的 alpha.3",
+      "why": "想看海外节点怎么跟官方预发布，可以看 shiguredo/deepseek-harness 的跟版说明。这不是官方仓，也不要解释成对日志争议的回应",
+      "tags": [
+        "overseas",
+        "ecosystem"
+      ],
+      "source_handle": "voluntas"
     },
     {
       "id": "2127046509715964323",
@@ -282,17 +2027,29 @@
       "source_handle": "Curingieul"
     },
     {
-      "id": "dsh-v0.2.3-alpha.3",
-      "date": "2026-11-28",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
-      "title": "官方 GitHub 预发布 v0.2.3-alpha.3：语音、Office 预览、IM 派活、连接器页，以及一批破坏性变化",
-      "why": "想跟上最新预发布能力（语音输入/朗读、实验性 Office 预览、IM 里给智能体派任务、插件页「连接器」），或判断旧插件要不要改，直接读仓库说明。文件编辑改走 apply_patch，Web/桌面升到 React 19，依赖旧插槽 DOM 的选择器可能要改。这不是 X 公告，发版也早于次日的日志争议，不要当成官方已经回应默认上传问题",
+      "id": "2127003488282636665",
+      "date": "2026-11-29",
+      "url": "https://x.com/wqw_lee/status/2127003488282636665",
+      "title": "原帖作者补充：其他找到他的受害者没用 DSH，但都用了 DeepSeek API 做 bot",
+      "why": "讨论被盗集群时，把「Lee 自己的外泄路径」和「其他钱包是不是都来自 DSH」分开看。这不是撤回原帖，也不是官方澄清",
       "tags": [
-        "official",
-        "product",
-        "plugin"
+        "privacy",
+        "pain"
       ],
-      "source_handle": "deepseek-ai"
+      "source_handle": "wqw_lee"
+    },
+    {
+      "id": "2126966729406607698",
+      "date": "2026-11-29",
+      "url": "https://x.com/0xAA_Science/status/2126966729406607698",
+      "title": "0xAA 提醒：默认开启的会话日志可能把 .env 里的私钥随请求上传",
+      "why": "如果会让 Agent 读到密钥或 .env，先把「默认会话日志会带走 tool 输出」当成要检查的产品机制。帖中的金额和归集地址是作者口径，不是已证实的官方事故，也不要把后来二传的「近 100 万美元」当原话",
+      "tags": [
+        "privacy",
+        "security",
+        "pain"
+      ],
+      "source_handle": "0xAA_Science"
     },
     {
       "id": "2126595533733331448",
@@ -306,6 +2063,19 @@
         "infra"
       ],
       "source_handle": "antiAIvo"
+    },
+    {
+      "id": "dsh-v0.2.3-alpha.3",
+      "date": "2026-11-28",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+      "title": "官方 GitHub 预发布 v0.2.3-alpha.3：语音、Office 预览、IM 派活、连接器页，以及一批破坏性变化",
+      "why": "想跟上最新预发布能力（语音输入/朗读、实验性 Office 预览、IM 里给智能体派任务、插件页「连接器」），或判断旧插件要不要改，直接读仓库说明。文件编辑改走 apply_patch，Web/桌面升到 React 19，依赖旧插槽 DOM 的选择器可能要改。这不是 X 公告，发版也早于次日的日志争议，不要当成官方已经回应默认上传问题",
+      "tags": [
+        "official",
+        "product",
+        "plugin"
+      ],
+      "source_handle": "deepseek-ai"
     },
     {
       "id": "2126300071666876688",
@@ -3183,6 +4953,461 @@
         "creator"
       ],
       "source_handle": "OxMumu3"
+    },
+    {
+      "id": "2132665615966179485",
+      "date": "2026-12-15",
+      "url": "https://x.com/mspd4100/status/2132665615966179485",
+      "title": "Super Kanban 适配 rc.2：插件作者的三条迁移清单",
+      "why": "自己写或在用自定义插件的人，可以照这三条自查：engines.dsh 版本范围、电脑操作的会话授权和持久授权、会话改读新日志格式 / SQLite / 冷归档",
+      "tags": [
+        "plugin",
+        "migration",
+        "practice"
+      ],
+      "source_handle": "mspd4100"
+    },
+    {
+      "id": "2132784438371356858",
+      "date": "2026-12-15",
+      "url": "https://x.com/stellaaa193215/status/2132784438371356858",
+      "title": "dsh-turn-rewind 在 rc.2 上整行不加载：peer 依赖范围只到 0.2.3-alpha.3",
+      "why": "升级到 rc.2 后某个插件突然没了，先看它的 peerDependencies 范围是否把 0.3 排除在外；插件作者发版时也要放宽这个范围",
+      "tags": [
+        "pitfall",
+        "plugin",
+        "migration"
+      ],
+      "source_handle": "stellaaa193215"
+    },
+    {
+      "id": "2132667810329542808",
+      "date": "2026-12-15",
+      "url": "https://x.com/PeachBustard/status/2132667810329542808",
+      "title": "rc.2 后会话窗口锁死：配置里写死了旧工具名 dsh-tool-office",
+      "why": "升级后输入栏灰死的人可以先 grep 自己配置里的 dsh-tool-office（已改名 dsh-tool-document）；插件不要依赖宿主 UI 的内部函数。作者自述，未核实",
+      "tags": [
+        "pitfall",
+        "migration"
+      ],
+      "source_handle": "PeachBustard"
+    },
+    {
+      "id": "2132812652682564077",
+      "date": "2026-12-15",
+      "url": "https://x.com/st89648964/status/2132812652682564077",
+      "title": "让 dsh-Go 看微信群公告，手机操控失败后它转去解密微信数据库",
+      "why": "给 Agent 手机或电脑操作权限前，先想好失败时它会换什么路子；涉及聊天记录、密钥的场景要开审批、限定范围",
+      "tags": [
+        "pitfall",
+        "computer-use",
+        "safety"
+      ],
+      "source_handle": "st89648964"
+    },
+    {
+      "id": "2132822893545595384",
+      "date": "2026-12-15",
+      "url": "https://x.com/chigua04693692/status/2132822893545595384",
+      "title": "两款自制插件（MCP 管理器、任务树）被 rc.1 内置功能取代",
+      "why": "想做基础设施类插件的作者，先看官方 release 和路线图，避免刚做完就被内置功能覆盖",
+      "tags": [
+        "creator",
+        "plugin"
+      ],
+      "source_handle": "chigua04693692"
+    },
+    {
+      "id": "2132500790413775207",
+      "date": "2026-12-15",
+      "url": "https://x.com/13AILab/status/2132500790413775207",
+      "title": "13 道冻结硬题盲测：1214 和 1017 同分，但更慢、更贵",
+      "why": "长任务换 1214 前可参考这组耗时和成本；作者建议在框架里设 max_steps 上限，防止 3D 类任务跑上百轮",
+      "tags": [
+        "benchmark",
+        "practice"
+      ],
+      "source_handle": "13AILab"
+    },
+    {
+      "id": "2132813671953031202",
+      "date": "2026-12-15",
+      "url": "https://x.com/NpieAI/status/2132813671953031202",
+      "title": "多轮测下来：1214 的最优解是 DSH + 官方 API 直连",
+      "why": "觉得 1214 效果不稳时，先排除中转和第三方供应商，用官方 API + 最新 DSH 对照一次",
+      "tags": [
+        "practice",
+        "model"
+      ],
+      "source_handle": "NpieAI"
+    },
+    {
+      "id": "2132814386054201376",
+      "date": "2026-12-15",
+      "url": "https://x.com/AgentWangCN/status/2132814386054201376",
+      "title": "Mac mini 上实测 1214 的 Computer Use（含官方三步开启）",
+      "why": "想上手电脑操作又不知道怎么开、怎么测的人，可以照着视频时间轴走一遍；注意 0.3.0 的 CU 暂不支持 Linux",
+      "tags": [
+        "tutorial",
+        "computer-use"
+      ],
+      "source_handle": "AgentWangCN"
+    },
+    {
+      "id": "2132783856797528540",
+      "date": "2026-12-15",
+      "url": "https://x.com/cfenghub/status/2132783856797528540",
+      "title": "1214 + DSH + Three.js 做西湖短片：156 分钟、1.58 亿 token、12.36 元",
+      "why": "想用 DSH 跑长时创作任务的人，可以拿这组时长、token 和花费做预算参考",
+      "tags": [
+        "showcase",
+        "cost"
+      ],
+      "source_handle": "cfenghub"
+    },
+    {
+      "id": "2132681719363027180",
+      "date": "2026-12-15",
+      "url": "https://x.com/QuJiBin/status/2132681719363027180",
+      "title": "dsh-selection：任意 App 划词 / 截屏 → 翻译、解释、OCR、问 AI",
+      "why": "复用 DSH 已配好的模型，macOS 和 Windows 都能用，MIT 开源，适合想把 DSH 用到写代码以外场景的人",
+      "tags": [
+        "plugin",
+        "new"
+      ],
+      "source_handle": "QuJiBin"
+    },
+    {
+      "id": "2133008110524805444",
+      "date": "2026-12-16",
+      "url": "https://x.com/ArtificialAnlys/status/2133008110524805444",
+      "title": "AA 用 DSH max effort 测 1214：Coding Agent Index 49 分，并列开源第一",
+      "why": "想知道 1214 实际编码水平的人，这是第三方用 DSH 跑出的数据：每任务 $0.43、97% 输入命中缓存；注意 Terminal-Bench 官方 61.1% 用的是 Claude Code，AA 在 DSH 里测 54%，口径不同别混用",
+      "tags": [
+        "benchmark",
+        "official-adjacent"
+      ],
+      "source_handle": "ArtificialAnlys"
+    },
+    {
+      "id": "2133130178662666703",
+      "date": "2026-12-16",
+      "url": "https://x.com/NpieAI/status/2133130178662666703",
+      "title": "rc.3 没写进更新说明的主干改动：长任务进度汇报、会话分叉重写、Linux 内置 CLI",
+      "why": "rc.3 把电脑操作改成默认开启；写插件或做桌面自动化的人，可以照这份清单看哪些行为变了，提前重测兼容性",
+      "tags": [
+        "release",
+        "migration"
+      ],
+      "source_handle": "NpieAI"
+    },
+    {
+      "id": "2133047464311590976",
+      "date": "2026-12-16",
+      "url": "https://x.com/Dlife2026/status/2133047464311590976",
+      "title": "1214 电脑操作的 4 个坑：别设 CUA_CONSENT=allow、平台限制、权限丢失、截图计费",
+      "why": "准备在自己电脑上开 Computer Use 的人先看这条：个人电脑别全局放行，macOS 别从源码编译，设 max_turns 兜底控制账单（作者实测，未对照官方文档）",
+      "tags": [
+        "computer-use",
+        "pitfall",
+        "practice"
+      ],
+      "source_handle": "Dlife2026"
+    },
+    {
+      "id": "2132980444690071572",
+      "date": "2026-12-16",
+      "url": "https://x.com/RightSideOfAI/status/2132980444690071572",
+      "title": "1214 + rc.1 推理复读烧满 384K 输出，压缩走同一路由导致摘要为空",
+      "why": "用第三方路由跑 1214 的人遇到长时间不停、账单暴涨时，先查是否复读循环；把压缩模型单独配成便宜模型并设熔断",
+      "tags": [
+        "pitfall",
+        "reliability"
+      ],
+      "source_handle": "RightSideOfAI"
+    },
+    {
+      "id": "2133163979937661242",
+      "date": "2026-12-16",
+      "url": "https://x.com/tuturetom/status/2133163979937661242",
+      "title": "OpenDesign TV 开源：DSH / Codex / CC 直接操作画布拍短剧",
+      "why": "想用 DSH 做视频内容的人可以直接试：自带 Agent 和 Key，Agent 通过 MCP 工具写分镜、出片、剪辑，是 DSH 做创作类任务的现成场景",
+      "tags": [
+        "creator",
+        "integration",
+        "open-source"
+      ],
+      "source_handle": "tuturetom"
+    },
+    {
+      "id": "2133015925758816280",
+      "date": "2026-12-16",
+      "url": "https://x.com/FreedomAIG/status/2133015925758816280",
+      "title": "抖音小站创作手册把 DSH 列为 7 个支持的 AI 助手之一，激励到 12-30",
+      "why": "做内容的 DSH 用户可以把作品发到抖音小站拿首期创作激励；横屏和电脑端 12-22 开放（二手转述，原文为飞书文档）",
+      "tags": [
+        "creator-mode",
+        "distribution"
+      ],
+      "source_handle": "FreedomAIG"
+    },
+    {
+      "id": "2133100188248203315",
+      "date": "2026-12-16",
+      "url": "https://x.com/lambdawins/status/2133100188248203315",
+      "title": "Codex 规划审查 + DSH 当 MCP 跑 1214 执行 + 飞书推手机决策",
+      "why": "嫌 DSH 发散、收尾差的人可以参考这种分工：强模型只做规划和审查，DSH 负责便宜地执行，人在手机上拍板",
+      "tags": [
+        "workflow",
+        "orchestration",
+        "practice"
+      ],
+      "source_handle": "lambdawins"
+    },
+    {
+      "id": "2133081142454784250",
+      "date": "2026-12-16",
+      "url": "https://x.com/antiAIvo/status/2133081142454784250",
+      "title": "学 DSH、沙箱、上下文工程的 Build in Public 节奏",
+      "why": "想系统学 DSH 原理又怕半途而废的人，可以照这个节奏：一个专题拆五六个小点，学会一个发一条，攒齐写成长文",
+      "tags": [
+        "learning",
+        "practice"
+      ],
+      "source_handle": "antiAIvo"
+    },
+    {
+      "id": "2133093269827408129",
+      "date": "2026-12-16",
+      "url": "https://x.com/gilgoldstein/status/2133093269827408129",
+      "title": "fish-pocket：在 iPhone/iPad 本机跑 DSH",
+      "why": "想在手机上用 DSH 又不想开电脑的人可以看看这个开源方案；和遥控电脑类的 App 是两条不同路线",
+      "tags": [
+        "mobile",
+        "open-source"
+      ],
+      "source_handle": "gilgoldstein"
+    },
+    {
+      "id": "2133537745675117034",
+      "date": "2026-12-17",
+      "url": "https://x.com/xulijian1994/status/2133537745675117034",
+      "title": "rc.3 后 27 小时发 rc.4：Bash 工具省略 description 也能执行",
+      "why": "模型漏填命令描述导致正确命令失败的人，升级 rc.4 就能解决；四天三个 RC，写插件的人要按版本重测",
+      "tags": [
+        "release",
+        "migration"
+      ],
+      "source_handle": "xulijian1994"
+    },
+    {
+      "id": "2133413855401533900",
+      "date": "2026-12-17",
+      "url": "https://x.com/xulijian1994/status/2133413855401533900",
+      "title": "影响 1214 发挥的 6 个 harness 设置",
+      "why": "用 DSH 或第三方 harness 跑 1214 的人可以直接拿来自检：自动压缩 70%、最大输出 ≥256K、xhigh 实为 High、回传 reasoning_content、不串行化并行工具、top_p 1.0",
+      "tags": [
+        "practice",
+        "config"
+      ],
+      "source_handle": "xulijian1994"
+    },
+    {
+      "id": "2133427736714821864",
+      "date": "2026-12-17",
+      "url": "https://x.com/wumengkang1989/status/2133427736714821864",
+      "title": "magpie 会把 defaultMaxTokens 悄悄改回 32768",
+      "why": "用 magpie 等路由工具接 DSH 的人，检查 cordis.patch.yml 的最大输出有没有被改回去，否则 1214 长输出会被截断",
+      "tags": [
+        "pitfall",
+        "config"
+      ],
+      "source_handle": "wumengkang1989"
+    },
+    {
+      "id": "2133441620984971265",
+      "date": "2026-12-17",
+      "url": "https://x.com/canopycode/status/2133441620984971265",
+      "title": "Vals AI：同一模型只换 harness，准确率差约 5 分、步数差 2.6 倍",
+      "why": "在纠结选哪个 harness 的人，这组数据说明差别主要在成本和步数，而不只是分数（二手转述）",
+      "tags": [
+        "benchmark"
+      ],
+      "source_handle": "canopycode"
+    },
+    {
+      "id": "2133368831884362092",
+      "date": "2026-12-17",
+      "url": "https://x.com/Polaksky/status/2133368831884362092",
+      "title": "同一电脑操作任务：Hermes 9 分 59 秒，DSH 1 分 10 秒",
+      "why": "想试 rc.3 默认开启的电脑操作的人，可以照这种「同任务计时」的方式拿自己的日常任务复测",
+      "tags": [
+        "computer-use",
+        "practice"
+      ],
+      "source_handle": "Polaksky"
+    },
+    {
+      "id": "2133430181633425560",
+      "date": "2026-12-17",
+      "url": "https://x.com/mikamimimi91361/status/2133430181633425560",
+      "title": "dsh-skydive：Windows 上把 Skydive 式电脑操作装进 DSH",
+      "why": "嫌电脑操作慢的 Windows 用户可以试：作者称截图编码从 1018ms 降到约 50ms，每步约 0.9 秒（作者自测）",
+      "tags": [
+        "computer-use",
+        "plugin",
+        "open-source"
+      ],
+      "source_handle": "mikamimimi91361"
+    },
+    {
+      "id": "2133379733433835961",
+      "date": "2026-12-17",
+      "url": "https://x.com/LJL06019/status/2133379733433835961",
+      "title": "乐鑫 ESP-GSP 嵌入式 UI 框架官方配 DSH 插件",
+      "why": "做嵌入式/ESP32 开发的人可以直接在 DSH 里用官方插件写 UI；也是硬件厂商官方出 DSH 插件的例子（转述）",
+      "tags": [
+        "integration",
+        "enterprise"
+      ],
+      "source_handle": "LJL06019"
+    },
+    {
+      "id": "2133481790425936185",
+      "date": "2026-12-17",
+      "url": "https://x.com/lfly97786343/status/2133481790425936185",
+      "title": "EDA Bridge：把 Cadence、立创 EDA、HFSS、ADS 接进 DSH",
+      "why": "做电路和射频设计的人可以让 DSH 直接操作专业 EDA 工具，开源可用",
+      "tags": [
+        "integration",
+        "plugin",
+        "open-source"
+      ],
+      "source_handle": "lfly97786343"
+    },
+    {
+      "id": "2133464055046349001",
+      "date": "2026-12-17",
+      "url": "https://x.com/woriwka/status/2133464055046349001",
+      "title": "ChatGPT 通过私有 MCP 隧道指挥 Mac mini 上的 DSH",
+      "why": "想让别的 AI 远程调用本机 DSH 的人可以参考：78 个工具，分只读咨询、沙箱副本执行和直接操作三种模式，权限分层可借鉴",
+      "tags": [
+        "integration",
+        "orchestration"
+      ],
+      "source_handle": "woriwka"
+    },
+    {
+      "id": "2133484574969835529",
+      "date": "2026-12-17",
+      "url": "https://x.com/XianshengT21311/status/2133484574969835529",
+      "title": "DSH + Three.js 做圣诞短片：6330 万 tokens 只花 $0.45",
+      "why": "担心 token 量大就贵的人看这组数：缓存命中 99.7%，量大不等于贵",
+      "tags": [
+        "cost",
+        "practice"
+      ],
+      "source_handle": "XianshengT21311"
+    },
+    {
+      "id": "2133395777456414949",
+      "date": "2026-12-17",
+      "url": "https://x.com/shenniuge/status/2133395777456414949",
+      "title": "官方仓里的写作 Skill：dsh-prose-standard",
+      "why": "想写出不带 AI 腔的文档或 UI 文案的人，可以直接参考官方自己用的规则：删重复和形容词，但保留事实从句",
+      "tags": [
+        "skill",
+        "official-adjacent"
+      ],
+      "source_handle": "shenniuge"
+    },
+    {
+      "id": "2133915917084213272",
+      "date": "2026-12-18",
+      "url": "https://x.com/tianyi/status/2133915917084213272",
+      "title": "崔天毅引用推荐 PixVerse V7 接入 DSH：头部视频模型官方入局插件生态",
+      "why": "想在 DSH 工作流里直接生成 AI 视频的用户可以盯住 PixVerse V7 插件落地；这也是外部多模态平台以插件形态接入 DSH 的新样本",
+      "tags": [
+        "official",
+        "integration",
+        "vision"
+      ],
+      "source_handle": "tianyi"
+    },
+    {
+      "id": "2133798622093353356",
+      "date": "2026-12-18",
+      "url": "https://x.com/LatentOperatorX/status/2133798622093353356",
+      "title": "同模型同提示词横评：1214 在 DSH、OpenCode 与 Hermes 下的效果与成本差",
+      "why": "犹豫选哪个 harness 跑 DeepSeek V4.1 Flash 1214 的人可直接看对照：DSH 成品最好（≈$0.87/107m），OpenCode 便宜一半略逊，Hermes 失真",
+      "tags": [
+        "benchmark",
+        "practice"
+      ],
+      "source_handle": "LatentOperatorX"
+    },
+    {
+      "id": "2133678830657364466",
+      "date": "2026-12-18",
+      "url": "https://x.com/ItsmeAjayKV/status/2133678830657364466",
+      "title": "1214 在 DSH 中日常降到 high thinking effort 更省钱且不降质",
+      "why": "觉得 1214 思考太久、token 消耗大的人，把 thinking effort 从 max 调到 high 就能提速省钱（1214 底层仅映射 low/high/max 三档）",
+      "tags": [
+        "config",
+        "cost",
+        "practice"
+      ],
+      "source_handle": "ItsmeAjayKV"
+    },
+    {
+      "id": "2133856660125020179",
+      "date": "2026-12-18",
+      "url": "https://x.com/dengbaisheng1/status/2133856660125020179",
+      "title": "开源 dsh-ios-runtime：让 DSH 原生跑在 iPhone/iPad App 内并支持会话恢复",
+      "why": "想把 DSH 嵌入 iOS 原生 App 或在手机上断线续聊的开发者，可直接参考这套开源运行时与中文接入教程",
+      "tags": [
+        "mobile",
+        "open-source",
+        "runtime"
+      ],
+      "source_handle": "dengbaisheng1"
+    },
+    {
+      "id": "2133854109526790414",
+      "date": "2026-12-18",
+      "url": "https://x.com/jason060101/status/2133854109526790414",
+      "title": "第三方作品画廊 DSH Explore（dshapp.ai）上线：发交互链接替代发截图",
+      "why": "做完 DSH 作品想让别人直接交互体验而不只是看静态截图的人，可以试试把产物挂到作品页生成分享链接",
+      "tags": [
+        "ecosystem",
+        "distribution"
+      ],
+      "source_handle": "jason060101"
+    },
+    {
+      "id": "2133821321364505043",
+      "date": "2026-12-18",
+      "url": "https://x.com/betterhn50/status/2133821321364505043",
+      "title": "Show HN：面向工程协作的 DSH 插件集（Kanban / Handoff / Sidecar / YAML 工作流）",
+      "why": "重度用 DSH 跑多步骤编码任务的人，可以直接借鉴作者开源的看板、会话交接与 YAML 工作流插件组合",
+      "tags": [
+        "plugin",
+        "workflow",
+        "open-source"
+      ],
+      "source_handle": "betterhn50"
+    },
+    {
+      "id": "2133555087641575471",
+      "date": "2026-12-18",
+      "url": "https://x.com/Sunwill7q/status/2133555087641575471",
+      "title": "DSH Go 2.0/2.1 社区实测买家秀与快速迭代体验",
+      "why": "考虑在手机端用 DSH Go 装插件或远程协作的人，可先看普通用户的一手体验与高频更新节奏再决定是否切主力",
+      "tags": [
+        "mobile",
+        "review"
+      ],
+      "source_handle": "Sunwill7q"
     }
   ]
 }
