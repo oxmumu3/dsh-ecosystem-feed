@@ -2,13 +2,13 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-31T15:24:51+08:00",
+  "updated_at": "2027-01-01T03:03:57+08:00",
   "source_status": {
-    "awesome_dsh": {
+    "dsh_host": {
       "ok": true,
       "fallbackUsed": false
     },
-    "dsh_host": {
+    "awesome_dsh": {
       "ok": true,
       "fallbackUsed": false
     },
@@ -21,135 +21,10 @@
       "fallbackUsed": false
     }
   },
-  "awesome_dsh": {
-    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2026-12-30",
-    "total_count": 18430,
-    "top_categories": [
-      {
-        "category": "ui",
-        "count": 3655
-      },
-      {
-        "category": "tools",
-        "count": 2683
-      },
-      {
-        "category": "session",
-        "count": 1452
-      },
-      {
-        "category": "workflow",
-        "count": 1266
-      },
-      {
-        "category": "dev",
-        "count": 990
-      },
-      {
-        "category": "usage",
-        "count": 949
-      }
-    ],
-    "daily_added_7d": {
-      "dates": [
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "counts": [
-        232,
-        175,
-        117,
-        230,
-        213,
-        179,
-        151
-      ],
-      "sum_7d": 1297,
-      "avg_7d": 185,
-      "peak": {
-        "date": "2026-12-24",
-        "count": 232
-      }
-    },
-    "rising_standalone_7d": [
-      {
-        "name": "100x-engineer-skill",
-        "owner": "DeadInternetStudios",
-        "added": "2026-12-25",
-        "stars": 12178,
-        "downloads": null,
-        "category": "skill",
-        "summary_zh": "为 DeepSeek Harness 引入 14 项 100x 工程技能，将 100x CLI 加入工具 PATH，并按 DSH 规范适配子智能体委派与模型配置指引（因 DSH 不暴露校验日志，审查…",
-        "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-        "page": "https://awesome-dsh-plugin.com/p/DeadInternetStudios/100x-engineer-skill/"
-      },
-      {
-        "name": "dsh-agent-quota",
-        "owner": "fuleiwww-ctrl",
-        "added": "2026-12-24",
-        "stars": 1,
-        "downloads": 21609,
-        "category": "usage",
-        "summary_zh": "独立的多来源余额与额度监控 Dock，自动识别已接入的供应商与 OpenRouter 实际模型，并用独立本地账本记录用量，按模型厂商显示健康档角色头像。已支持 OpenCode Go / Zen 额…",
-        "url": "https://github.com/fuleiwww-ctrl/dsh-agent-quota",
-        "page": "https://awesome-dsh-plugin.com/p/fuleiwww-ctrl/dsh-agent-quota/"
-      },
-      {
-        "name": "agent-plugin",
-        "owner": "ChatCut-Inc",
-        "added": "2026-12-25",
-        "stars": 1243,
-        "downloads": null,
-        "category": "tools",
-        "summary_zh": "直连本机 ChatCut Desktop MCP（`mcp__chatcut_desktop__*`），在 DeepSeek Harness 中完成可编辑多轨视频剪辑、口播精剪、字幕、MG 动效、爆…",
-        "url": "https://github.com/ChatCut-Inc/agent-plugin",
-        "page": "https://awesome-dsh-plugin.com/p/ChatCut-Inc/agent-plugin/"
-      },
-      {
-        "name": "dsh-ai-data-dashboard",
-        "owner": "data-ai-platform",
-        "added": "2026-12-24",
-        "stars": 0,
-        "downloads": 19614,
-        "category": "tools",
-        "summary_zh": "在 DeepSeek Harness 中管理数据平台语义库、知识项与数据连接，并把分析结论或问题生成动态 HTML 看板，支持在 DSH 内预览。注：注册了显式匿名（auth: 'anonymous…",
-        "url": "https://github.com/data-ai-platform/dsh-ai-data-dashboard",
-        "page": "https://awesome-dsh-plugin.com/p/data-ai-platform/dsh-ai-data-dashboard/"
-      },
-      {
-        "name": "dsh-comfyui-workbench",
-        "owner": "YuChenLiao",
-        "added": "2026-12-28",
-        "stars": 90,
-        "downloads": null,
-        "category": "vision",
-        "summary_zh": "DeepSeek Harness 的 ComfyUI 工作台：提供 6 页签管理面板、工作流 IO 自动反推、WebSocket 实时潜空间预览、本地与托管云（Comfy Cloud / Runni…",
-        "url": "https://github.com/YuChenLiao/dsh-comfyui-workbench",
-        "page": "https://awesome-dsh-plugin.com/p/YuChenLiao/dsh-comfyui-workbench/"
-      },
-      {
-        "name": "dsh-ai-html-report",
-        "owner": "data-ai-platform",
-        "added": "2026-12-24",
-        "stars": 2,
-        "downloads": 18902,
-        "category": "tools",
-        "summary_zh": "把已有的数据报告、报表或分析结论生成 HTML 报告、网页或数据看板：在 DeepSeek Harness 中发起 HTML 报告生成、等待完成、定位产物、预览网页，并到数据平台查看或编辑报告。注：…",
-        "url": "https://github.com/data-ai-platform/dsh-ai-html-report",
-        "page": "https://awesome-dsh-plugin.com/p/data-ai-platform/dsh-ai-html-report/"
-      }
-    ]
-  },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 303138,
+    "github_stars": 303343,
     "npm_latest": "0.4.0-rc.2",
     "npm_latest_at": "2026-12-29T11:51:58.925Z",
     "npm_alpha": "0.4.1-alpha.1",
@@ -205,9 +80,144 @@
       }
     ]
   },
+  "awesome_dsh": {
+    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
+    "updated": "2026-12-31",
+    "total_count": 18500,
+    "top_categories": [
+      {
+        "category": "ui",
+        "count": 3672
+      },
+      {
+        "category": "tools",
+        "count": 2690
+      },
+      {
+        "category": "session",
+        "count": 1460
+      },
+      {
+        "category": "workflow",
+        "count": 1272
+      },
+      {
+        "category": "dev",
+        "count": 996
+      },
+      {
+        "category": "usage",
+        "count": 953
+      }
+    ],
+    "daily_added_7d": {
+      "dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "counts": [
+        175,
+        117,
+        230,
+        213,
+        179,
+        151,
+        71
+      ],
+      "sum_7d": 1136,
+      "avg_7d": 162,
+      "peak": {
+        "date": "2026-12-27",
+        "count": 230
+      }
+    },
+    "rising_standalone_7d": [
+      {
+        "name": "100x-engineer-skill",
+        "owner": "DeadInternetStudios",
+        "added": "2026-12-25",
+        "stars": 12647,
+        "downloads": null,
+        "category": "skill",
+        "summary_zh": "为 DeepSeek Harness 引入 14 项 100x 工程技能，将 100x CLI 加入工具 PATH，并按 DSH 规范适配子智能体委派与模型配置指引（因 DSH 不暴露校验日志，审查…",
+        "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+        "page": "https://awesome-dsh-plugin.com/p/DeadInternetStudios/100x-engineer-skill/"
+      },
+      {
+        "name": "dsh-desktop-pilot",
+        "owner": "linkpain",
+        "added": "2026-12-25",
+        "stars": 0,
+        "downloads": 26989,
+        "category": "tools",
+        "summary_zh": "面向 DeepSeek Harness 的 Windows 桌面操控：用语音或文字下达指令，把截图交给已配置的视觉模型，由模型逐步执行鼠标或键盘动作，在悬浮 HUD 显示进度，按 F9 急停。注：注…",
+        "url": "https://github.com/linkpain/dsh-desktop-pilot",
+        "page": "https://awesome-dsh-plugin.com/p/linkpain/dsh-desktop-pilot/"
+      },
+      {
+        "name": "agent-plugin",
+        "owner": "ChatCut-Inc",
+        "added": "2026-12-25",
+        "stars": 1248,
+        "downloads": null,
+        "category": "tools",
+        "summary_zh": "直连本机 ChatCut Desktop MCP（`mcp__chatcut_desktop__*`），在 DeepSeek Harness 中完成可编辑多轨视频剪辑、口播精剪、字幕、MG 动效、爆…",
+        "url": "https://github.com/ChatCut-Inc/agent-plugin",
+        "page": "https://awesome-dsh-plugin.com/p/ChatCut-Inc/agent-plugin/"
+      },
+      {
+        "name": "dsh-free-balance-display",
+        "owner": "ningqi24",
+        "added": "2026-12-27",
+        "stars": 0,
+        "downloads": 10302,
+        "category": "usage",
+        "summary_zh": "在 dsh-go 输入框上方显示「余额」胶囊，一页看 Our Free Model 各渠道、DeepSeek 账号与 API 余额，并支持一键签到领积分。",
+        "url": "https://github.com/ningqi24/dsh-free-balance-display",
+        "page": "https://awesome-dsh-plugin.com/p/ningqi24/dsh-free-balance-display/"
+      },
+      {
+        "name": "dsh-comfyui-workbench",
+        "owner": "YuChenLiao",
+        "added": "2026-12-28",
+        "stars": 91,
+        "downloads": null,
+        "category": "vision",
+        "summary_zh": "DeepSeek Harness 的 ComfyUI 工作台：提供 6 页签管理面板、工作流 IO 自动反推、WebSocket 实时潜空间预览、本地与托管云（Comfy Cloud / Runni…",
+        "url": "https://github.com/YuChenLiao/dsh-comfyui-workbench",
+        "page": "https://awesome-dsh-plugin.com/p/YuChenLiao/dsh-comfyui-workbench/"
+      },
+      {
+        "name": "dsh-metaontic-cgi",
+        "owner": "wxsimon2022",
+        "added": "2026-12-27",
+        "stars": 0,
+        "downloads": 6995,
+        "category": "workflow",
+        "summary_zh": "根据商品简报设计 CGI 广告分镜、核对商品声明依据并生成 Seedance 逐镜提示词（需 DSH ≥ 0.2.0、Node.js ≥ 22.12.0）。",
+        "url": "https://github.com/wxsimon2022/dsh-metaontic-cgi",
+        "page": "https://awesome-dsh-plugin.com/p/wxsimon2022/dsh-metaontic-cgi/"
+      }
+    ]
+  },
   "deepseek_opensource": {
     "org": "deepseek-ai",
     "repos": [
+      {
+        "name": "3FS",
+        "stars": 13115,
+        "default_branch": "vnext",
+        "pushed_at": "2026-12-31T08:36:53Z",
+        "default_branch_commit_at": "2026-12-31T08:36:52Z",
+        "commit_message": "fix(common): fix DownwardBytes move-assignment leak and null memcpy UB (#554)",
+        "commit_sha": "660f87d",
+        "is_ref_only_push": false
+      },
       {
         "name": "DeepJIT",
         "stars": 514,
@@ -220,22 +230,12 @@
       },
       {
         "name": "deepseek-harness",
-        "stars": 303138,
+        "stars": 303343,
         "default_branch": "master",
         "pushed_at": "2026-12-29T13:05:22Z",
         "default_branch_commit_at": "2026-12-29T12:29:57Z",
         "commit_message": "Merge pull request #11485 from deepseek-harness/worktree-release-vendor-0.4.1-alpha.1",
         "commit_sha": "c66d095",
-        "is_ref_only_push": false
-      },
-      {
-        "name": "3FS",
-        "stars": 13103,
-        "default_branch": "vnext",
-        "pushed_at": "2026-12-25T06:24:54Z",
-        "default_branch_commit_at": "2026-12-25T06:24:54Z",
-        "commit_message": "fix(fdb): handle FDB 7.3 retryable error codes (#545)",
-        "commit_sha": "20e7166",
         "is_ref_only_push": false
       },
       {
@@ -250,7 +250,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28313,
+        "stars": 28319,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
