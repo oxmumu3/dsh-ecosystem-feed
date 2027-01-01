@@ -1,8 +1,8 @@
 {
   "name": "dsh-ecosystem-feed",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-31T21:25:00+08:00",
-  "latest_day": "2026-12-31",
+  "updated_at": "2027-01-01T21:30:00+08:00",
+  "latest_day": "2027-01-01",
   "days": [
     "2026-10-25",
     "2026-11-01",
@@ -55,15 +55,16 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "coverage": {
     "note": "MVP backfill from Creator Mode packs + monitor; not full X history; ongoing via evening routine.",
     "range": [
       "2026-10-25",
-      "2026-12-31"
+      "2027-01-01"
     ],
-    "item_count": 439
+    "item_count": 449
   },
   "mvp": {
     "public_pull": true,
@@ -73,6 +74,140 @@
     ]
   },
   "items": [
+    {
+      "id": "2138984019119538640",
+      "date": "2027-01-01",
+      "url": "https://x.com/Wavequester/status/2138984019119538640",
+      "title": "DSH v0.4.1-alpha.2 元旦发布：支持以文/以图搜图、原生会话删除与侧栏编辑文件",
+      "why": "经常需要清理旧会话或边聊边改侧栏文件的用户，更新到 0.4.1-alpha.2 后可少装好几个替代插件，还能在网页搜索里直接按图找图看缩略图",
+      "tags": [
+        "release",
+        "official",
+        "feature"
+      ],
+      "source_handle": "Wavequester"
+    },
+    {
+      "id": "2138857486665039946",
+      "date": "2027-01-01",
+      "url": "https://x.com/InnaLyceyum/status/2138857486665039946",
+      "title": "深度架构拆解《451 个包没有核心：DSH 的 233 个插件位》",
+      "why": "想搞懂 DSH 底层插件扩展机制或自己写插件的开发者，这篇按源码包与插件位拆解的长文能省去大量翻仓摸索时间",
+      "tags": [
+        "architecture",
+        "plugin",
+        "deep-dive"
+      ],
+      "source_handle": "InnaLyceyum"
+    },
+    {
+      "id": "2138981062428475552",
+      "date": "2027-01-01",
+      "url": "https://x.com/ahuangchat/status/2138981062428475552",
+      "title": "前腾讯 LLM 专家王琰团队开源 DSH 记忆管理与技能按需调度插件",
+      "why": "装了十几个 Skill 觉得上下文越跑越钝的重度用户，可以用这套按需加载与长程记忆方案减少无关信息干扰（公开实验均提 11.6%）",
+      "tags": [
+        "plugin",
+        "memory",
+        "skill",
+        "open-source"
+      ],
+      "source_handle": "ahuangchat"
+    },
+    {
+      "id": "2138885891431260530",
+      "date": "2027-01-01",
+      "url": "https://x.com/ywsldxk75575/status/2138885891431260530",
+      "title": "开源「小脑」插件：专门缓解 DSH 长任务上下文压缩后的「失忆」问题",
+      "why": "跑长任务一触发压缩就忘掉前文约定和进度的人，可以把「小脑」装上做独立记忆兜底",
+      "tags": [
+        "plugin",
+        "memory",
+        "compaction",
+        "open-source"
+      ],
+      "source_handle": "ywsldxk75575"
+    },
+    {
+      "id": "2138820190481625378",
+      "date": "2027-01-01",
+      "url": "https://x.com/_ExploreAI/status/2138820190481625378",
+      "title": "FUEL Free 开源：DSH 实时 Token 成本与 Prompt 缓存命中观测插件",
+      "why": "想知道每轮对话到底烧了多少 Token、缓存有没有命中的按量付费用户，可以直接装这个免费开源面板盯账单",
+      "tags": [
+        "plugin",
+        "cost",
+        "observability",
+        "open-source"
+      ],
+      "source_handle": "_ExploreAI"
+    },
+    {
+      "id": "2138874997498343688",
+      "date": "2027-01-01",
+      "url": "https://x.com/_ltstudio_/status/2138874997498343688",
+      "title": "DSH-Local-Voice-Mode 开源：完全在本地运行的 DSH 语音交互插件",
+      "why": "习惯动口不动手、又不想把语音上传云端的用户，可以用它给 DSH 加上纯本地语音对话模式",
+      "tags": [
+        "plugin",
+        "voice",
+        "local",
+        "open-source"
+      ],
+      "source_handle": "_ltstudio_"
+    },
+    {
+      "id": "2138989091161297348",
+      "date": "2027-01-01",
+      "url": "https://x.com/BenYan1/status/2138989091161297348",
+      "title": "aboard 开源 DSH 原生插件（Apache-2.0）：独立于模型与会话的持久化工作账本",
+      "why": "跨多个会话或多个模型推进同一个长期项目时，可以用它沉淀一份不随会话消失的客观工作账本",
+      "tags": [
+        "plugin",
+        "workflow",
+        "open-source"
+      ],
+      "source_handle": "BenYan1"
+    },
+    {
+      "id": "2138951771141591478",
+      "date": "2027-01-01",
+      "url": "https://x.com/eflyingxp/status/2138951771141591478",
+      "title": "DSH Computer Use + V4.1 Flash 实测：Final Cut Pro 自动备份快照并去干扰物",
+      "why": "想看 Computer Use 在真实专业桌面软件里靠不靠谱的人，这个零打断完成剪辑遮盖且会先自动建快照备份的案例很有参考价值",
+      "tags": [
+        "computer-use",
+        "case-study",
+        "video"
+      ],
+      "source_handle": "eflyingxp"
+    },
+    {
+      "id": "2138874142032359747",
+      "date": "2027-01-01",
+      "url": "https://x.com/huishu96225748/status/2138874142032359747",
+      "title": "腾讯网盘推出面向 Agent 的云存储并支持接入 DeepSeek Harness",
+      "why": "需要跨设备让 DSH 存取大文件或沉淀产物的用户，多了一个主流云盘官方适配的挂载选项",
+      "tags": [
+        "ecosystem",
+        "storage",
+        "integration"
+      ],
+      "source_handle": "huishu96225748"
+    },
+    {
+      "id": "2138891911377379711",
+      "date": "2027-01-01",
+      "url": "https://x.com/tr88to/status/2138891911377379711",
+      "title": "DSH 自定义模型 Provider 报错 404 的 3 条实操排查清单",
+      "why": "自己接中转站或第三方 API 时老遇到 404 的人，照着这 3 条路径与协议检查项能快速定位修好",
+      "tags": [
+        "guide",
+        "troubleshooting",
+        "provider"
+      ],
+      "source_handle": "tr88to"
+    },
     {
       "id": "2138566059380666743",
       "date": "2026-12-31",
