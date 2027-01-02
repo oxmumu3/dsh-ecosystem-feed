@@ -2,13 +2,13 @@
   "schema_version": 1,
   "name": "dsh-ecosystem-radar",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2027-01-02T03:04:39+08:00",
+  "updated_at": "2027-01-02T15:11:36+08:00",
   "source_status": {
-    "awesome_dsh": {
+    "dsh_host": {
       "ok": true,
       "fallbackUsed": false
     },
-    "dsh_host": {
+    "awesome_dsh": {
       "ok": true,
       "fallbackUsed": false
     },
@@ -21,135 +21,10 @@
       "fallbackUsed": false
     }
   },
-  "awesome_dsh": {
-    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
-    "updated": "2027-01-01",
-    "total_count": 18658,
-    "top_categories": [
-      {
-        "category": "ui",
-        "count": 3707
-      },
-      {
-        "category": "tools",
-        "count": 2713
-      },
-      {
-        "category": "session",
-        "count": 1468
-      },
-      {
-        "category": "workflow",
-        "count": 1288
-      },
-      {
-        "category": "dev",
-        "count": 998
-      },
-      {
-        "category": "usage",
-        "count": 956
-      }
-    ],
-    "daily_added_7d": {
-      "dates": [
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "counts": [
-        117,
-        230,
-        211,
-        179,
-        151,
-        127,
-        113
-      ],
-      "sum_7d": 1128,
-      "avg_7d": 161,
-      "peak": {
-        "date": "2026-12-27",
-        "count": 230
-      }
-    },
-    "rising_standalone_7d": [
-      {
-        "name": "dsh-comfyui-workbench",
-        "owner": "YuChenLiao",
-        "added": "2026-12-28",
-        "stars": 91,
-        "downloads": null,
-        "category": "vision",
-        "summary_zh": "DeepSeek Harness 的 ComfyUI 工作台：提供 6 页签管理面板、工作流 IO 自动反推、WebSocket 实时潜空间预览、本地与托管云（Comfy Cloud / Runni…",
-        "url": "https://github.com/YuChenLiao/dsh-comfyui-workbench",
-        "page": "https://awesome-dsh-plugin.com/p/YuChenLiao/dsh-comfyui-workbench/"
-      },
-      {
-        "name": "dsh-ai-global-llm-usage-ranking",
-        "owner": "data-ai-platform",
-        "added": "2026-12-28",
-        "stars": 0,
-        "downloads": 15874,
-        "category": "tools",
-        "summary_zh": "大模型用量排行：在所选数据集和时段内，按 Token 用量或模型调用次数（请求数）查看大模型排名，对比各模型份额、环比变化和每日趋势。需登录云端账号。",
-        "url": "https://github.com/data-ai-platform/dsh-ai-global-llm-usage-ranking",
-        "page": "https://awesome-dsh-plugin.com/p/data-ai-platform/dsh-ai-global-llm-usage-ranking/"
-      },
-      {
-        "name": "Agent-Memory-CREMATOR",
-        "owner": "zman406986",
-        "added": "2026-12-29",
-        "stars": 49,
-        "downloads": 4625,
-        "category": "session",
-        "summary_zh": "让模型自主烧掉记忆中的垃圾，实现千轮上下文无需压缩，节省token。如需可恢复已移除的结果。",
-        "url": "https://github.com/zman406986/Agent-Memory-CREMATOR",
-        "page": "https://awesome-dsh-plugin.com/p/zman406986/Agent-Memory-CREMATOR/"
-      },
-      {
-        "name": "dsh-free-balance-display",
-        "owner": "ningqi24",
-        "added": "2026-12-27",
-        "stars": 0,
-        "downloads": 11277,
-        "category": "usage",
-        "summary_zh": "在 dsh-go 输入框上方显示「余额」胶囊，一页看 Our Free Model 各渠道、DeepSeek 账号与 API 余额，并支持一键签到领积分。",
-        "url": "https://github.com/ningqi24/dsh-free-balance-display",
-        "page": "https://awesome-dsh-plugin.com/p/ningqi24/dsh-free-balance-display/"
-      },
-      {
-        "name": "dsh-plugin-wps-office-next",
-        "owner": "sueccku",
-        "added": "2026-12-28",
-        "stars": 39,
-        "downloads": 3612,
-        "category": "tools",
-        "summary_zh": "在 Windows 上通过 COM 自动化驱动 WPS 表格 / 文字 / 演示：读写文档、设置格式与公式、生成图表与透视表、编辑幻灯片、导出 PDF 或图片。以 DSH bundle 形式自带 M…",
-        "url": "https://github.com/sueccku/dsh-plugin-wps-office-next",
-        "page": "https://awesome-dsh-plugin.com/p/sueccku/dsh-plugin-wps-office-next/"
-      },
-      {
-        "name": "dsh-metaontic-cgi",
-        "owner": "wxsimon2022",
-        "added": "2026-12-27",
-        "stars": 0,
-        "downloads": 8362,
-        "category": "workflow",
-        "summary_zh": "根据商品简报设计 CGI 广告分镜、核对商品声明依据并生成 Seedance 逐镜提示词（需 DSH ≥ 0.2.0、Node.js ≥ 22.12.0）。",
-        "url": "https://github.com/wxsimon2022/dsh-metaontic-cgi",
-        "page": "https://awesome-dsh-plugin.com/p/wxsimon2022/dsh-metaontic-cgi/"
-      }
-    ]
-  },
   "dsh_host": {
     "package": "@deepseek-ai/dsh",
     "repo": "deepseek-ai/deepseek-harness",
-    "github_stars": 303677,
+    "github_stars": 303884,
     "npm_latest": "0.4.0-rc.2",
     "npm_latest_at": "2026-12-29T11:51:58.925Z",
     "npm_alpha": "0.4.1-alpha.2",
@@ -205,12 +80,137 @@
       }
     ]
   },
+  "awesome_dsh": {
+    "source_url": "https://awesome-dsh-plugin.com/plugins.json",
+    "updated": "2027-01-01",
+    "total_count": 18686,
+    "top_categories": [
+      {
+        "category": "ui",
+        "count": 3710
+      },
+      {
+        "category": "tools",
+        "count": 2716
+      },
+      {
+        "category": "session",
+        "count": 1470
+      },
+      {
+        "category": "workflow",
+        "count": 1289
+      },
+      {
+        "category": "dev",
+        "count": 999
+      },
+      {
+        "category": "usage",
+        "count": 957
+      }
+    ],
+    "daily_added_7d": {
+      "dates": [
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "counts": [
+        117,
+        230,
+        211,
+        179,
+        151,
+        127,
+        141
+      ],
+      "sum_7d": 1156,
+      "avg_7d": 165,
+      "peak": {
+        "date": "2026-12-27",
+        "count": 230
+      }
+    },
+    "rising_standalone_7d": [
+      {
+        "name": "awesome-requirements-writer",
+        "owner": "muchengracedriver",
+        "added": "2027-01-01",
+        "stars": 103,
+        "downloads": 229,
+        "category": "skill",
+        "summary_zh": "把工程笔记、标准和测试预期整理成原子化、可测试的技术产品需求的技能，含编号、命名静态变量与验收标准；输出语言跟随请求，不添加工具。",
+        "url": "https://github.com/muchengracedriver/awesome-requirements-writer",
+        "page": "https://awesome-dsh-plugin.com/p/muchengracedriver/awesome-requirements-writer/"
+      },
+      {
+        "name": "dsh-ai-global-llm-usage-ranking",
+        "owner": "data-ai-platform",
+        "added": "2026-12-28",
+        "stars": 0,
+        "downloads": 24280,
+        "category": "tools",
+        "summary_zh": "大模型用量排行：在所选数据集和时段内，按 Token 用量或模型调用次数（请求数）查看大模型排名，对比各模型份额、环比变化和每日趋势。需登录云端账号。",
+        "url": "https://github.com/data-ai-platform/dsh-ai-global-llm-usage-ranking",
+        "page": "https://awesome-dsh-plugin.com/p/data-ai-platform/dsh-ai-global-llm-usage-ranking/"
+      },
+      {
+        "name": "dsh-comfyui-workbench",
+        "owner": "YuChenLiao",
+        "added": "2026-12-28",
+        "stars": 92,
+        "downloads": null,
+        "category": "vision",
+        "summary_zh": "DeepSeek Harness 的 ComfyUI 工作台：提供 6 页签管理面板、工作流 IO 自动反推、WebSocket 实时潜空间预览、本地与托管云（Comfy Cloud / Runni…",
+        "url": "https://github.com/YuChenLiao/dsh-comfyui-workbench",
+        "page": "https://awesome-dsh-plugin.com/p/YuChenLiao/dsh-comfyui-workbench/"
+      },
+      {
+        "name": "dsh-free-balance-display",
+        "owner": "ningqi24",
+        "added": "2026-12-27",
+        "stars": 1,
+        "downloads": 12119,
+        "category": "usage",
+        "summary_zh": "在 dsh-go 输入框上方显示「余额」胶囊，一页看 Our Free Model 各渠道、DeepSeek 账号与 API 余额，并支持一键签到领积分。",
+        "url": "https://github.com/ningqi24/dsh-free-balance-display",
+        "page": "https://awesome-dsh-plugin.com/p/ningqi24/dsh-free-balance-display/"
+      },
+      {
+        "name": "Agent-Memory-CREMATOR",
+        "owner": "zman406986",
+        "added": "2026-12-29",
+        "stars": 49,
+        "downloads": 4658,
+        "category": "session",
+        "summary_zh": "让模型自主烧掉记忆中的垃圾，实现千轮上下文无需压缩，节省token。如需可恢复已移除的结果。",
+        "url": "https://github.com/zman406986/Agent-Memory-CREMATOR",
+        "page": "https://awesome-dsh-plugin.com/p/zman406986/Agent-Memory-CREMATOR/"
+      },
+      {
+        "name": "dsh-metaontic-cgi",
+        "owner": "wxsimon2022",
+        "added": "2026-12-27",
+        "stars": 1,
+        "downloads": 11610,
+        "category": "workflow",
+        "summary_zh": "根据商品简报设计 CGI 广告分镜、核对商品声明依据并生成 Seedance 逐镜提示词（需 DSH ≥ 0.2.0、Node.js ≥ 22.12.0）。",
+        "url": "https://github.com/wxsimon2022/dsh-metaontic-cgi",
+        "page": "https://awesome-dsh-plugin.com/p/wxsimon2022/dsh-metaontic-cgi/"
+      }
+    ]
+  },
   "deepseek_opensource": {
     "org": "deepseek-ai",
     "repos": [
       {
         "name": "deepseek-harness",
-        "stars": 303677,
+        "stars": 303884,
         "default_branch": "master",
         "pushed_at": "2027-01-01T09:58:27Z",
         "default_branch_commit_at": "2027-01-01T09:17:34Z",
@@ -220,7 +220,7 @@
       },
       {
         "name": "3FS",
-        "stars": 13121,
+        "stars": 13123,
         "default_branch": "vnext",
         "pushed_at": "2026-12-31T08:36:53Z",
         "default_branch_commit_at": "2026-12-31T08:36:52Z",
@@ -250,7 +250,7 @@
       },
       {
         "name": "DeepInfer",
-        "stars": 28326,
+        "stars": 28331,
         "default_branch": "main",
         "pushed_at": "2026-12-16T04:18:04Z",
         "default_branch_commit_at": "2026-12-16T04:16:08Z",
@@ -260,7 +260,7 @@
       },
       {
         "name": "DeepEP",
-        "stars": 10566,
+        "stars": 10568,
         "default_branch": "main",
         "pushed_at": "2026-12-14T05:49:25Z",
         "default_branch_commit_at": "2026-12-14T05:40:35Z",
@@ -270,7 +270,7 @@
       },
       {
         "name": "FlashMLA",
-        "stars": 13398,
+        "stars": 13399,
         "default_branch": "main",
         "pushed_at": "2026-12-02T08:27:58Z",
         "default_branch_commit_at": "2026-12-02T08:27:57Z",
